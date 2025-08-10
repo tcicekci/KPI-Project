@@ -1,0 +1,1001 @@
+ProjectID,ClientName,TeamID,StartDate,EndDate,Budget,ActualCost,AssignedHours,WorkedHours,Status,DeliverableType,SLA_Days,Category,TurnAroundTime,BudgetVariance,UtilizationRate,SLA_Met,CostStatus
+PJT-1677,Blake-Wilson,Ops Beta,2024-01-01,2024-03-15,7827,9134,72,68,Completed,Training Deck,14,Audit,74,1307,0.9444444444444444,No,Overrun
+PJT-1434,Thompson PLC,Ops Alpha,2024-01-02,2024-06-22,17632,22374,90,90,Completed,Dashboard,30,Tech Advisory,172,4742,1.0,No,Overrun
+PJT-1751,"Bowers, Dyer and White",Ops Delta,2024-01-02,2026-04-01,7169,7000,45,71,In Progress,Report,14,Tech Advisory,820,-169,1.5777777777777775,No,On Budget
+PJT-1557,Shelton-Brown,Ops Delta,2024-01-02,2023-12-25,9694,12887,41,63,Cancelled,Dashboard,60,Strategy,-8,3193,1.5365853658536586,Yes,Overrun
+PJT-1206,Johnston Group,Ops Gamma,2024-01-03,2024-04-29,24311,24618,101,113,Completed,Dashboard,30,Audit,117,307,1.1188118811881187,No,Overrun
+PJT-1019,Garcia-Doyle,Ops Beta,2024-01-03,2024-04-08,20683,20328,134,130,Completed,Dashboard,30,Operations Design,96,-355,0.9701492537313432,No,On Budget
+PJT-1528,"Skinner, Walton and Le",Ops Alpha,2024-01-05,2024-02-29,13471,18684,70,98,Completed,Training Deck,45,Audit,55,5213,1.4,No,Overrun
+PJT-1369,Cervantes-Stewart,Ops Alpha,2024-01-05,2024-05-22,19026,18041,86,119,Completed,Training Deck,45,Tech Advisory,138,-985,1.3837209302325582,No,On Budget
+PJT-1956,Gonzales-Gardner,Ops Alpha,2024-01-06,2024-03-12,22137,22465,102,141,Completed,Training Deck,21,Strategy,66,328,1.3823529411764706,No,Overrun
+PJT-1319,Smith and Sons,Ops Beta,2024-01-08,2025-12-14,19639,16987,64,88,In Progress,Process Map,30,Audit,706,-2652,1.375,No,On Budget
+PJT-1332,Barrett LLC,Ops Alpha,2024-01-08,2024-06-23,13261,15839,132,131,Completed,Dashboard,30,Audit,167,2578,0.9924242424242424,No,Overrun
+PJT-1881,"Burton, Mccall and Jones",Ops Beta,2024-01-08,2024-02-08,19402,20190,112,117,Completed,Process Map,21,Strategy,31,788,1.0446428571428572,No,Overrun
+PJT-1444,Peters-Young,Ops Gamma,2024-01-08,2024-05-21,15133,13670,155,149,Completed,Report,21,Operations Design,134,-1463,0.9612903225806452,No,On Budget
+PJT-1375,"Kidd, Kim and Wong",Ops Beta,2024-01-09,2026-05-25,17177,14896,141,139,In Progress,Process Map,45,Operations Design,867,-2281,0.9858156028368794,No,On Budget
+PJT-1938,"Harris, Jackson and Edwards",Ops Gamma,2024-01-09,2026-03-12,10158,9297,134,147,In Progress,Training Deck,60,Strategy,793,-861,1.0970149253731345,No,On Budget
+PJT-1838,Williams-Friedman,Ops Alpha,2024-01-10,2024-03-01,14676,15846,43,83,Completed,Report,45,Audit,51,1170,1.930232558139535,No,Overrun
+PJT-1920,"Williams, Wagner and Mcdonald",Ops Beta,2024-01-10,2026-03-20,18503,21096,74,83,In Progress,Dashboard,14,Operations Design,800,2593,1.1216216216216215,No,Overrun
+PJT-1961,Horne-Rodriguez,Ops Delta,2024-01-13,2024-06-26,21017,18705,41,47,Completed,Process Map,21,Audit,165,-2312,1.146341463414634,No,On Budget
+PJT-1721,Hicks LLC,Ops Gamma,2024-01-13,2024-04-15,22770,28404,48,59,Completed,Process Map,60,Audit,93,5634,1.2291666666666667,No,Overrun
+PJT-1692,Cooke-Woods,Ops Delta,2024-01-13,2024-03-12,8577,12213,158,189,Completed,Report,14,Tech Advisory,59,3636,1.1962025316455696,No,Overrun
+PJT-1469,Mcbride PLC,Ops Alpha,2024-01-14,2024-06-09,8617,7031,125,132,Completed,Training Deck,21,Audit,147,-1586,1.056,No,On Budget
+PJT-1871,Hoffman PLC,Ops Beta,2024-01-15,2026-04-04,24482,29557,147,146,In Progress,Dashboard,60,Audit,810,5075,0.9931972789115646,No,Overrun
+PJT-1413,Gross-Duncan,Ops Delta,2024-01-15,2026-05-30,15813,13944,107,136,In Progress,Report,45,Strategy,866,-1869,1.2710280373831775,No,On Budget
+PJT-1581,Galloway-Riley,Ops Alpha,2024-01-16,2024-03-28,13300,17609,90,96,Completed,Report,30,Strategy,72,4309,1.0666666666666669,No,Overrun
+PJT-1314,Garcia Inc,Ops Alpha,2024-01-16,2025-11-15,11279,16063,109,99,In Progress,Dashboard,45,Operations Design,669,4784,0.908256880733945,No,Overrun
+PJT-1562,King Inc,Ops Beta,2024-01-17,2025-12-11,11619,10418,155,190,In Progress,Dashboard,21,Operations Design,694,-1201,1.2258064516129032,No,On Budget
+PJT-1624,Hernandez-Houston,Ops Beta,2024-01-17,2024-05-10,6481,4708,114,140,Completed,Training Deck,21,Strategy,114,-1773,1.2280701754385963,No,On Budget
+PJT-1151,"Terry, Wiggins and Mcconnell",Ops Beta,2024-01-18,2024-07-15,14448,12332,107,99,Completed,Process Map,14,Audit,179,-2116,0.925233644859813,No,On Budget
+PJT-1531,Nguyen PLC,Ops Gamma,2024-01-18,2026-03-06,15039,12950,80,93,In Progress,Training Deck,45,Audit,778,-2089,1.1625,No,On Budget
+PJT-1333,"Richardson, Hamilton and Ortega",Ops Beta,2024-01-19,2026-06-06,16697,20713,85,94,In Progress,Report,60,Tech Advisory,869,4016,1.1058823529411763,No,Overrun
+PJT-1904,Norman PLC,Ops Delta,2024-01-19,2024-04-26,9249,6326,67,91,Completed,Report,21,Audit,98,-2923,1.3582089552238803,No,On Budget
+PJT-1865,Brown-Harmon,Ops Alpha,2024-01-19,2026-01-03,6204,5254,44,37,In Progress,Dashboard,60,Tech Advisory,715,-950,0.8409090909090909,No,On Budget
+PJT-1044,Ray-Cherry,Ops Beta,2024-01-19,2024-06-15,19869,17058,150,137,Completed,Process Map,30,Operations Design,148,-2811,0.9133333333333332,No,On Budget
+PJT-1977,"Griffith, Mcpherson and Ball",Ops Delta,2024-01-20,2024-05-06,5691,11343,154,181,Completed,Process Map,60,Operations Design,107,5652,1.175324675324675,No,Overrun
+PJT-1878,Greer-Ellis,Ops Gamma,2024-01-20,2024-05-07,24384,30063,68,52,Completed,Report,14,Audit,108,5679,0.7647058823529411,No,Overrun
+PJT-1311,"Roy, Ross and Rodriguez",Ops Beta,2024-01-20,2024-06-11,8743,9466,90,86,Completed,Dashboard,45,Audit,143,723,0.9555555555555556,No,Overrun
+PJT-1148,"Harrison, Schneider and Graham",Ops Gamma,2024-01-21,2024-06-21,5685,8434,94,90,Completed,Training Deck,30,Audit,152,2749,0.9574468085106383,No,Overrun
+PJT-1963,Hale-Lewis,Ops Delta,2024-01-22,2024-02-29,18984,20823,50,75,Completed,Report,60,Tech Advisory,38,1839,1.5,Yes,Overrun
+PJT-1216,"Estrada, Beck and Yang",Ops Alpha,2024-01-22,2024-04-20,17781,16814,87,83,Completed,Process Map,30,Strategy,89,-967,0.954022988505747,No,On Budget
+PJT-1384,"Kerr, Martinez and Sweeney",Ops Gamma,2024-01-23,2024-03-27,14790,18258,89,85,Completed,Process Map,30,Audit,64,3468,0.9550561797752808,No,Overrun
+PJT-1067,Burns-Payne,Ops Beta,2024-01-23,2024-07-06,8961,11389,88,88,Completed,Training Deck,30,Tech Advisory,165,2428,1.0,No,Overrun
+PJT-1505,"Larson, Garcia and Rodriguez",Ops Delta,2024-01-25,2026-01-16,5752,8878,92,114,In Progress,Dashboard,30,Audit,722,3126,1.2391304347826086,No,Overrun
+PJT-1759,Morales-Reynolds,Ops Delta,2024-01-26,2024-07-19,23033,23463,140,161,Completed,Report,45,Tech Advisory,175,430,1.15,No,Overrun
+PJT-1796,Howard-Stevens,Ops Alpha,2024-01-27,2024-02-28,10956,16441,144,178,Completed,Report,60,Operations Design,32,5485,1.2361111111111112,Yes,Overrun
+PJT-1454,"Oneill, George and Wiley",Ops Beta,2024-01-27,2025-10-31,8449,6173,85,84,In Progress,Training Deck,30,Tech Advisory,643,-2276,0.9882352941176472,No,On Budget
+PJT-1980,Ramirez-Mendez,Ops Alpha,2024-01-28,2026-02-24,13644,10759,60,52,In Progress,Dashboard,14,Operations Design,758,-2885,0.8666666666666667,No,On Budget
+PJT-1518,Gray LLC,Ops Beta,2024-01-28,2024-04-03,10273,13728,126,149,Completed,Training Deck,14,Strategy,66,3455,1.1825396825396826,No,Overrun
+PJT-1800,Contreras-Mathis,Ops Delta,2024-01-29,2026-01-11,10682,14155,132,133,In Progress,Training Deck,21,Tech Advisory,713,3473,1.0075757575757576,No,Overrun
+PJT-1400,"Spencer, Clark and Smith",Ops Beta,2024-01-30,2026-06-09,14772,12909,62,49,In Progress,Process Map,30,Audit,861,-1863,0.7903225806451613,No,On Budget
+PJT-1112,Walker PLC,Ops Delta,2024-01-31,2024-06-15,16920,17150,150,179,Completed,Process Map,14,Strategy,136,230,1.1933333333333334,No,Overrun
+PJT-1149,Schwartz-Morgan,Ops Gamma,2024-01-31,2026-02-27,14425,11932,104,114,In Progress,Report,60,Tech Advisory,758,-2493,1.0961538461538465,No,On Budget
+PJT-1680,Young and Sons,Ops Delta,2024-02-01,2024-03-14,15239,19086,90,84,Completed,Process Map,60,Tech Advisory,42,3847,0.9333333333333332,Yes,Overrun
+PJT-1928,"Landry, Diaz and Proctor",Ops Gamma,2024-02-01,2024-06-06,20242,25310,144,156,Completed,Report,60,Operations Design,126,5068,1.0833333333333333,No,Overrun
+PJT-1259,Brown LLC,Ops Alpha,2024-02-03,2026-05-01,23393,22919,104,109,Delayed,Process Map,30,Tech Advisory,818,-474,1.0480769230769231,No,On Budget
+PJT-1172,"May, White and Sutton",Ops Beta,2024-02-03,2024-05-23,7257,7421,158,187,Completed,Dashboard,21,Strategy,110,164,1.1835443037974684,No,Overrun
+PJT-1588,"Lopez, Orozco and Cardenas",Ops Delta,2024-02-04,2024-07-21,14636,19952,93,131,Completed,Report,60,Audit,168,5316,1.4086021505376345,No,Overrun
+PJT-1835,Wright LLC,Ops Beta,2024-02-06,2024-03-31,7065,11629,115,149,Completed,Training Deck,14,Strategy,54,4564,1.2956521739130435,No,Overrun
+PJT-1868,"Suarez, Brady and Snyder",Ops Gamma,2024-02-08,2024-06-02,9151,7355,133,147,Completed,Dashboard,14,Strategy,115,-1796,1.1052631578947367,No,On Budget
+PJT-1817,"Alvarez, Logan and Burnett",Ops Gamma,2024-02-09,2024-07-01,8207,6860,42,56,Completed,Process Map,45,Operations Design,143,-1347,1.3333333333333333,No,On Budget
+PJT-1260,Lucero and Sons,Ops Delta,2024-02-09,2026-04-24,16248,21933,155,172,In Progress,Report,60,Strategy,805,5685,1.1096774193548389,No,Overrun
+PJT-1695,Waters and Sons,Ops Alpha,2024-02-10,2024-04-02,18376,20378,109,149,Completed,Report,14,Audit,52,2002,1.3669724770642202,No,Overrun
+PJT-1857,Gates PLC,Ops Alpha,2024-02-11,2024-04-13,13752,19469,80,96,Completed,Training Deck,45,Operations Design,62,5717,1.2,No,Overrun
+PJT-1988,Craig-Jennings,Ops Alpha,2024-02-11,2026-02-28,21224,25926,130,143,In Progress,Training Deck,14,Tech Advisory,748,4702,1.1,No,Overrun
+PJT-1775,Moses-Myers,Ops Alpha,2024-02-11,2026-11-16,6420,8287,136,150,Delayed,Process Map,14,Tech Advisory,1009,1867,1.1029411764705883,No,Overrun
+PJT-1513,Harris-Moore,Ops Gamma,2024-02-12,2026-06-02,20456,20934,119,142,In Progress,Report,14,Tech Advisory,841,478,1.1932773109243695,No,Overrun
+PJT-1275,"Bowen, Carson and Gonzalez",Ops Delta,2024-02-12,2024-05-06,12771,16907,76,78,Completed,Report,45,Operations Design,84,4136,1.0263157894736843,No,Overrun
+PJT-1523,"Hall, Figueroa and Williams",Ops Gamma,2024-02-12,2024-08-08,13471,15927,135,145,Completed,Report,45,Operations Design,178,2456,1.0740740740740742,No,Overrun
+PJT-1556,Skinner Ltd,Ops Delta,2024-02-12,2024-04-26,11610,13971,159,165,Completed,Training Deck,14,Strategy,74,2361,1.0377358490566038,No,Overrun
+PJT-1229,"Norris, Green and Mitchell",Ops Gamma,2024-02-13,2024-05-21,21155,19634,147,167,Completed,Process Map,30,Strategy,98,-1521,1.1360544217687074,No,On Budget
+PJT-1545,Smith Group,Ops Gamma,2024-02-13,2024-06-02,16563,20025,78,81,Completed,Report,30,Strategy,110,3462,1.0384615384615383,No,Overrun
+PJT-1040,Romero-Singh,Ops Delta,2024-02-14,2024-04-19,21785,19838,119,117,Completed,Dashboard,60,Audit,65,-1947,0.9831932773109244,No,On Budget
+PJT-1725,Garza-Frye,Ops Alpha,2024-02-15,2024-06-27,24014,23410,152,167,Completed,Process Map,45,Operations Design,133,-604,1.0986842105263157,No,On Budget
+PJT-1942,Contreras-Smith,Ops Gamma,2024-02-15,2024-05-05,9623,9995,128,138,Completed,Report,60,Tech Advisory,80,372,1.078125,No,Overrun
+PJT-1407,"Miranda, Delgado and George",Ops Alpha,2024-02-16,2026-01-04,23691,24146,141,171,In Progress,Dashboard,45,Audit,688,455,1.2127659574468086,No,Overrun
+PJT-1802,Anthony-Martinez,Ops Gamma,2024-02-18,2026-05-20,9428,8533,74,106,Delayed,Training Deck,45,Tech Advisory,822,-895,1.4324324324324325,No,On Budget
+PJT-1425,King-Rodriguez,Ops Gamma,2024-02-19,2024-04-25,15850,20126,105,124,Completed,Training Deck,14,Operations Design,66,4276,1.180952380952381,No,Overrun
+PJT-1798,Graham LLC,Ops Alpha,2024-02-19,2024-04-06,15030,20808,66,56,Completed,Training Deck,60,Operations Design,47,5778,0.8484848484848485,Yes,Overrun
+PJT-1497,"Austin, Lane and Tran",Ops Delta,2024-02-19,2024-04-03,19844,22051,49,80,Completed,Training Deck,21,Operations Design,44,2207,1.6326530612244898,No,Overrun
+PJT-1846,"Chandler, Fowler and Mendez",Ops Delta,2024-02-20,2026-05-19,18182,22898,159,149,In Progress,Training Deck,45,Tech Advisory,819,4716,0.9371069182389936,No,Overrun
+PJT-1984,Reyes PLC,Ops Alpha,2024-02-20,2024-04-30,12813,16465,104,106,Completed,Training Deck,30,Strategy,70,3652,1.0192307692307692,No,Overrun
+PJT-1167,Jones and Sons,Ops Alpha,2024-02-20,2024-05-28,10270,10543,109,102,Completed,Report,30,Tech Advisory,98,273,0.9357798165137616,No,Overrun
+PJT-1336,Fields Ltd,Ops Beta,2024-02-20,2026-01-31,7598,5801,116,99,In Progress,Training Deck,21,Strategy,711,-1797,0.853448275862069,No,On Budget
+PJT-1264,Wilson and Sons,Ops Gamma,2024-02-20,2024-05-08,18027,16640,157,156,Completed,Report,14,Strategy,78,-1387,0.9936305732484076,No,On Budget
+PJT-1813,Anderson Ltd,Ops Beta,2024-02-23,2026-07-09,8553,13851,77,109,In Progress,Process Map,30,Strategy,867,5298,1.4155844155844155,No,Overrun
+PJT-1310,"Levine, White and Mendoza",Ops Beta,2024-02-26,2024-07-18,23975,27070,58,80,Completed,Process Map,14,Operations Design,143,3095,1.3793103448275863,No,Overrun
+PJT-1485,"Bullock, Martin and Maxwell",Ops Gamma,2024-02-26,2026-05-03,12413,11159,43,47,Delayed,Training Deck,21,Operations Design,797,-1254,1.0930232558139534,No,On Budget
+PJT-1356,"Jackson, Smith and Lloyd",Ops Beta,2024-02-28,2024-06-21,21540,22335,44,32,Completed,Report,14,Audit,114,795,0.7272727272727272,No,Overrun
+PJT-1522,Powell-Bennett,Ops Alpha,2024-02-29,2024-05-24,11499,10933,159,144,Completed,Report,14,Operations Design,85,-566,0.9056603773584904,No,On Budget
+PJT-1764,"Vang, Martinez and Ramsey",Ops Gamma,2024-02-29,2026-05-20,12517,14776,68,69,In Progress,Process Map,14,Operations Design,811,2259,1.0147058823529411,No,Overrun
+PJT-1228,Ortiz-Rodriguez,Ops Beta,2024-03-01,2024-08-15,11628,8792,114,113,Completed,Process Map,21,Audit,167,-2836,0.9912280701754383,No,On Budget
+PJT-1788,Livingston LLC,Ops Gamma,2024-03-01,2024-05-24,18797,16675,103,119,Completed,Process Map,14,Tech Advisory,84,-2122,1.1553398058252426,No,On Budget
+PJT-1783,"Hall, Campbell and Gallagher",Ops Gamma,2024-03-02,2026-03-14,16925,15529,54,63,Delayed,Dashboard,21,Strategy,742,-1396,1.1666666666666667,No,On Budget
+PJT-1916,Mendoza Ltd,Ops Delta,2024-03-02,2024-08-02,14217,11735,106,108,Completed,Process Map,14,Tech Advisory,153,-2482,1.018867924528302,No,On Budget
+PJT-1139,Carroll LLC,Ops Alpha,2024-03-03,2024-06-10,8449,9732,62,56,Completed,Report,45,Audit,99,1283,0.9032258064516128,No,Overrun
+PJT-1854,Downs-Carroll,Ops Gamma,2024-03-04,2026-10-26,11314,17192,123,142,Delayed,Dashboard,30,Audit,966,5878,1.1544715447154472,No,Overrun
+PJT-1638,Garza Inc,Ops Alpha,2024-03-04,2026-03-23,11301,10796,94,101,In Progress,Training Deck,14,Audit,749,-505,1.074468085106383,No,On Budget
+PJT-1960,"Lee, Chang and Chambers",Ops Beta,2024-03-04,2026-06-23,17739,15096,104,85,In Progress,Dashboard,60,Audit,841,-2643,0.8173076923076922,No,On Budget
+PJT-1608,Marquez-Snyder,Ops Delta,2024-03-05,2026-07-16,18908,17718,116,149,In Progress,Training Deck,14,Strategy,863,-1190,1.2844827586206895,No,On Budget
+PJT-1766,Stevens-Warren,Ops Gamma,2024-03-05,2024-07-13,18998,20095,105,96,Completed,Process Map,14,Tech Advisory,130,1097,0.914285714285714,No,Overrun
+PJT-1199,Frey PLC,Ops Beta,2024-03-06,2024-07-19,10374,14221,86,107,Completed,Process Map,14,Operations Design,135,3847,1.244186046511628,No,Overrun
+PJT-1809,Mccoy PLC,Ops Alpha,2024-03-06,2026-03-15,23821,23879,88,90,In Progress,Training Deck,60,Operations Design,739,58,1.0227272727272727,No,Overrun
+PJT-1409,Hoffman-Ortega,Ops Beta,2024-03-07,2025-12-09,21808,19826,116,145,In Progress,Report,21,Operations Design,642,-1982,1.25,No,On Budget
+PJT-1034,Hatfield Inc,Ops Delta,2024-03-09,2025-10-28,21782,22049,104,122,In Progress,Process Map,60,Tech Advisory,598,267,1.1730769230769231,No,Overrun
+PJT-1138,"Bell, Thomas and Ramirez",Ops Gamma,2024-03-10,2024-07-27,20660,26481,120,103,Completed,Process Map,30,Tech Advisory,139,5821,0.8583333333333332,No,Overrun
+PJT-1860,"Williamson, Terrell and Moore",Ops Beta,2024-03-12,2026-07-22,22007,25806,117,97,In Progress,Dashboard,30,Audit,862,3799,0.8290598290598291,No,Overrun
+PJT-1087,"Romero, Sanders and Parker",Ops Gamma,2024-03-12,2026-06-07,11567,13674,66,77,In Progress,Dashboard,14,Strategy,817,2107,1.1666666666666667,No,Overrun
+PJT-1111,"Bond, Martinez and Collins",Ops Beta,2024-03-12,2024-03-31,15079,18924,92,90,Cancelled,Training Deck,30,Operations Design,19,3845,0.9782608695652174,Yes,Overrun
+PJT-1738,Melendez-Anderson,Ops Delta,2024-03-12,2026-07-01,19274,21956,70,87,In Progress,Training Deck,21,Strategy,841,2682,1.2428571428571429,No,Overrun
+PJT-1231,"Espinoza, Miller and Parker",Ops Gamma,2024-03-13,2026-04-18,8957,11801,106,90,In Progress,Training Deck,45,Tech Advisory,766,2844,0.8490566037735849,No,Overrun
+PJT-1258,Miller Group,Ops Delta,2024-03-13,2026-04-23,16505,20928,45,63,Delayed,Report,30,Strategy,771,4423,1.4,No,Overrun
+PJT-1852,Ryan-Olson,Ops Delta,2024-03-13,2024-08-05,20356,17380,120,159,Completed,Report,45,Tech Advisory,145,-2976,1.325,No,On Budget
+PJT-1278,Adams-Vasquez,Ops Delta,2024-03-14,2026-05-13,19833,18978,69,103,Delayed,Training Deck,21,Tech Advisory,790,-855,1.4927536231884058,No,On Budget
+PJT-1706,Vazquez and Sons,Ops Beta,2024-03-14,2024-06-10,10101,15786,61,46,Completed,Training Deck,21,Audit,88,5685,0.7540983606557377,No,Overrun
+PJT-1038,Haynes and Sons,Ops Delta,2024-03-15,2024-06-21,19140,24587,60,85,Completed,Process Map,21,Strategy,98,5447,1.4166666666666667,No,Overrun
+PJT-1592,Johnson Ltd,Ops Gamma,2024-03-15,2024-05-22,9747,11583,55,37,Completed,Dashboard,45,Operations Design,68,1836,0.6727272727272727,No,Overrun
+PJT-1471,Powers LLC,Ops Delta,2024-03-16,2024-05-25,11292,8405,82,111,Completed,Report,60,Audit,70,-2887,1.353658536585366,No,On Budget
+PJT-1215,Ross-Willis,Ops Delta,2024-03-16,2026-05-15,5189,5448,58,58,In Progress,Training Deck,14,Tech Advisory,790,259,1.0,No,Overrun
+PJT-1578,Waller-Rojas,Ops Delta,2024-03-17,2024-08-20,17640,21557,135,146,Completed,Dashboard,14,Strategy,156,3917,1.0814814814814817,No,Overrun
+PJT-1952,Rivera and Sons,Ops Beta,2024-03-17,2024-03-10,21690,22585,127,163,Cancelled,Process Map,14,Strategy,-7,895,1.2834645669291338,Yes,Overrun
+PJT-1477,Perez-Thompson,Ops Alpha,2024-03-17,2024-05-21,15278,19241,53,35,Completed,Training Deck,21,Audit,65,3963,0.660377358490566,No,Overrun
+PJT-1056,Becker Ltd,Ops Gamma,2024-03-18,2025-11-08,21809,25841,45,77,In Progress,Dashboard,21,Audit,600,4032,1.711111111111111,No,Overrun
+PJT-1970,"Manning, Osborne and Underwood",Ops Delta,2024-03-19,2024-09-15,20378,20437,58,92,Completed,Dashboard,45,Tech Advisory,180,59,1.5862068965517242,No,Overrun
+PJT-1948,Patterson-Sanders,Ops Alpha,2024-03-19,2024-08-12,16446,16457,101,90,Completed,Training Deck,14,Strategy,146,11,0.8910891089108911,No,Overrun
+PJT-1836,Blanchard-Harrison,Ops Alpha,2024-03-20,2024-04-18,22526,23752,67,73,Cancelled,Training Deck,30,Audit,29,1226,1.0895522388059702,Yes,Overrun
+PJT-1935,"Shelton, Lowery and Hubbard",Ops Gamma,2024-03-20,2024-07-06,7255,7751,149,144,Completed,Process Map,60,Operations Design,108,496,0.9664429530201342,No,Overrun
+PJT-1027,"Watson, Vaughan and Mckinney",Ops Beta,2024-03-20,2026-05-24,9789,14560,143,164,In Progress,Training Deck,45,Strategy,795,4771,1.1468531468531469,No,Overrun
+PJT-1081,Watts-Wood,Ops Alpha,2024-03-20,2024-06-06,9117,9927,40,70,Completed,Report,14,Operations Design,78,810,1.75,No,Overrun
+PJT-1549,"Oconnor, Harris and Mills",Ops Delta,2024-03-20,2024-09-01,12016,14593,140,149,Completed,Report,45,Audit,165,2577,1.0642857142857145,No,Overrun
+PJT-1580,Miller PLC,Ops Delta,2024-03-21,2025-10-31,24964,27828,63,55,In Progress,Dashboard,14,Operations Design,589,2864,0.873015873015873,No,Overrun
+PJT-1113,Acosta-Flores,Ops Alpha,2024-03-21,2024-06-09,7965,11620,94,81,Completed,Training Deck,21,Tech Advisory,80,3655,0.8617021276595744,No,Overrun
+PJT-1698,Phillips Ltd,Ops Delta,2024-03-22,2026-02-06,15374,20709,87,74,In Progress,Training Deck,21,Operations Design,686,5335,0.8505747126436781,No,Overrun
+PJT-1506,Anderson-Campos,Ops Beta,2024-03-22,2026-03-12,20566,26542,117,126,In Progress,Dashboard,30,Operations Design,720,5976,1.0769230769230769,No,Overrun
+PJT-1668,Thomas-Barrett,Ops Beta,2024-03-24,2024-06-07,8091,9411,143,180,Completed,Report,60,Tech Advisory,75,1320,1.2587412587412588,No,Overrun
+PJT-1390,Harris-Ward,Ops Beta,2024-03-24,2024-07-10,5465,5154,103,94,Completed,Training Deck,60,Strategy,108,-311,0.912621359223301,No,On Budget
+PJT-1403,"Floyd, Roman and Heath",Ops Beta,2024-03-25,2024-06-27,20736,22706,40,73,Completed,Report,30,Audit,94,1970,1.825,No,Overrun
+PJT-1146,Parks Ltd,Ops Beta,2024-03-25,2024-05-27,17577,16331,152,187,Completed,Dashboard,14,Audit,63,-1246,1.2302631578947367,No,On Budget
+PJT-1965,"Underwood, Hernandez and Silva",Ops Beta,2024-03-25,2026-09-07,20917,25363,145,125,Delayed,Training Deck,60,Tech Advisory,896,4446,0.8620689655172413,No,Overrun
+PJT-1525,"Stone, Stone and Smith",Ops Delta,2024-03-25,2025-12-03,23362,21201,117,156,In Progress,Process Map,21,Tech Advisory,618,-2161,1.3333333333333333,No,On Budget
+PJT-1630,Lynn Inc,Ops Beta,2024-03-26,2024-08-16,24588,24626,93,100,Completed,Training Deck,14,Operations Design,143,38,1.075268817204301,No,Overrun
+PJT-1591,Richardson-Porter,Ops Gamma,2024-03-27,2025-11-17,22269,26260,160,172,In Progress,Training Deck,60,Tech Advisory,600,3991,1.075,No,Overrun
+PJT-1973,"Roman, Miranda and Fowler",Ops Beta,2024-03-27,2024-08-24,10012,8492,66,68,Completed,Report,14,Operations Design,150,-1520,1.0303030303030305,No,On Budget
+PJT-1357,"Harris, Baldwin and Hart",Ops Alpha,2024-03-27,2024-04-09,8947,13931,152,139,Cancelled,Process Map,14,Audit,13,4984,0.9144736842105264,Yes,Overrun
+PJT-1364,Durham-Robinson,Ops Beta,2024-03-27,2024-09-06,6102,3913,147,166,Completed,Training Deck,14,Tech Advisory,163,-2189,1.129251700680272,No,On Budget
+PJT-1188,Love LLC,Ops Alpha,2024-03-28,2024-07-14,18304,24239,132,147,Completed,Process Map,45,Operations Design,108,5935,1.1136363636363635,No,Overrun
+PJT-1134,Turner Inc,Ops Delta,2024-03-28,2024-09-05,12981,12427,41,80,Completed,Report,21,Strategy,161,-554,1.9512195121951217,No,On Budget
+PJT-1015,Rowland-Smith,Ops Delta,2024-03-28,2024-07-21,20778,24338,90,76,Completed,Report,45,Strategy,115,3560,0.8444444444444444,No,Overrun
+PJT-1882,"Smith, Rogers and Ruiz",Ops Alpha,2024-03-29,2024-03-06,13793,15734,92,117,Cancelled,Process Map,45,Operations Design,-23,1941,1.2717391304347827,Yes,Overrun
+PJT-1457,Keller Group,Ops Beta,2024-03-30,2026-02-13,11327,12886,124,105,Delayed,Process Map,30,Tech Advisory,685,1559,0.8467741935483871,No,Overrun
+PJT-1421,Williams Group,Ops Beta,2024-03-31,2026-06-21,6360,9514,127,147,In Progress,Dashboard,21,Tech Advisory,812,3154,1.15748031496063,No,Overrun
+PJT-1242,Chapman-Porter,Ops Gamma,2024-04-01,2024-09-05,6172,4818,120,134,Completed,Report,30,Tech Advisory,157,-1354,1.1166666666666667,No,On Budget
+PJT-1735,Wu-Ramsey,Ops Beta,2024-04-01,2026-01-25,8216,9833,79,79,Delayed,Process Map,14,Strategy,664,1617,1.0,No,Overrun
+PJT-1491,Turner-Freeman,Ops Gamma,2024-04-01,2024-07-18,17367,20418,52,74,Completed,Report,14,Tech Advisory,108,3051,1.4230769230769231,No,Overrun
+PJT-1080,Jimenez-Simmons,Ops Delta,2024-04-02,2024-04-15,9982,15540,68,57,Cancelled,Report,14,Tech Advisory,13,5558,0.838235294117647,Yes,Overrun
+PJT-1058,Brown Ltd,Ops Alpha,2024-04-03,2024-07-03,21033,22354,127,122,Completed,Report,60,Audit,91,1321,0.9606299212598424,No,Overrun
+PJT-1091,Kennedy-Good,Ops Alpha,2024-04-04,2024-09-27,22196,26857,64,55,Completed,Process Map,30,Operations Design,176,4661,0.859375,No,Overrun
+PJT-1923,Fuller Group,Ops Gamma,2024-04-05,2026-05-05,10676,16510,81,106,In Progress,Dashboard,14,Tech Advisory,760,5834,1.308641975308642,No,Overrun
+PJT-1755,Sims Ltd,Ops Alpha,2024-04-05,2024-05-29,13961,19685,86,109,Completed,Report,30,Operations Design,54,5724,1.2674418604651163,No,Overrun
+PJT-1949,Hawkins-Sanchez,Ops Beta,2024-04-05,2024-07-29,23953,25070,99,88,Completed,Report,21,Tech Advisory,115,1117,0.8888888888888888,No,Overrun
+PJT-1250,Middleton Ltd,Ops Delta,2024-04-07,2024-06-30,10063,13891,106,100,Completed,Training Deck,14,Strategy,84,3828,0.9433962264150944,No,Overrun
+PJT-1440,"David, Cook and Smith",Ops Delta,2024-04-07,2024-08-01,11086,10435,84,119,Completed,Process Map,30,Operations Design,116,-651,1.4166666666666667,No,On Budget
+PJT-1223,Mcgee-Hardy,Ops Delta,2024-04-07,2024-09-04,11606,14574,72,100,Completed,Training Deck,14,Strategy,150,2968,1.3888888888888888,No,Overrun
+PJT-1286,"Ball, Wood and Pena",Ops Beta,2024-04-07,2024-05-10,6285,8379,88,115,Completed,Dashboard,21,Strategy,33,2094,1.306818181818182,No,Overrun
+PJT-1137,"Johnson, Kim and Harris",Ops Alpha,2024-04-08,2024-07-30,11463,10793,118,133,Completed,Process Map,14,Strategy,113,-670,1.1271186440677967,No,On Budget
+PJT-1779,Cochran-Gallagher,Ops Gamma,2024-04-09,2026-05-23,20116,20511,74,62,In Progress,Dashboard,14,Strategy,774,395,0.8378378378378378,No,Overrun
+PJT-1397,Anderson LLC,Ops Gamma,2024-04-09,2024-05-18,21270,19793,42,70,Completed,Training Deck,30,Operations Design,39,-1477,1.6666666666666667,No,On Budget
+PJT-1930,Turner-Bryant,Ops Delta,2024-04-10,2025-12-04,13762,15593,117,144,In Progress,Dashboard,21,Operations Design,603,1831,1.2307692307692308,No,Overrun
+PJT-1360,Miranda-Richard,Ops Gamma,2024-04-11,2024-09-02,21670,19454,45,37,Completed,Training Deck,14,Operations Design,144,-2216,0.8222222222222221,No,On Budget
+PJT-1685,Hickman-Brown,Ops Gamma,2024-04-11,2024-06-02,7588,9289,46,68,Completed,Training Deck,21,Operations Design,52,1701,1.4782608695652173,No,Overrun
+PJT-1979,"Pena, Martin and Clark",Ops Gamma,2024-04-11,2026-02-28,23357,20970,156,196,In Progress,Dashboard,30,Strategy,688,-2387,1.2564102564102564,No,On Budget
+PJT-1050,Anderson-Sloan,Ops Alpha,2024-04-11,2026-03-22,6815,5199,95,85,In Progress,Process Map,30,Operations Design,710,-1616,0.894736842105263,No,On Budget
+PJT-1903,"Cook, Mcdaniel and Moss",Ops Gamma,2024-04-12,2024-06-26,16577,15615,46,47,Completed,Process Map,60,Strategy,75,-962,1.0217391304347827,No,On Budget
+PJT-1546,Gutierrez Ltd,Ops Alpha,2024-04-13,2024-04-14,13007,10862,136,174,Cancelled,Dashboard,60,Strategy,1,-2145,1.2794117647058822,Yes,On Budget
+PJT-1248,Hall LLC,Ops Gamma,2024-04-15,2024-09-17,15665,20716,81,96,Completed,Dashboard,21,Operations Design,155,5051,1.1851851851851851,No,Overrun
+PJT-1691,Hicks-Randolph,Ops Beta,2024-04-15,2024-09-01,5545,9364,55,70,Completed,Process Map,21,Operations Design,139,3819,1.2727272727272727,No,Overrun
+PJT-1419,Hernandez-Ellis,Ops Delta,2024-04-15,2024-08-07,15990,21925,98,87,Completed,Training Deck,30,Tech Advisory,114,5935,0.8877551020408163,No,Overrun
+PJT-1902,"Hunt, Cameron and Johnson",Ops Gamma,2024-04-16,2024-07-16,8943,12502,128,113,Completed,Report,30,Strategy,91,3559,0.8828125,No,Overrun
+PJT-1245,Rosales Inc,Ops Gamma,2024-04-16,2026-01-26,22901,24605,134,119,In Progress,Dashboard,21,Tech Advisory,650,1704,0.8880597014925373,No,Overrun
+PJT-1330,"Manning, Osborne and Patel",Ops Alpha,2024-04-17,2024-08-10,20776,26029,153,183,Completed,Dashboard,30,Strategy,115,5253,1.196078431372549,No,Overrun
+PJT-1042,Nolan-Ellison,Ops Delta,2024-04-18,2026-02-03,23697,28800,157,169,In Progress,Report,60,Operations Design,656,5103,1.0764331210191085,No,Overrun
+PJT-1479,Joseph-Coleman,Ops Beta,2024-04-18,2024-10-11,5446,6708,136,174,Completed,Report,30,Strategy,176,1262,1.2794117647058822,No,Overrun
+PJT-1225,"Hernandez, Castillo and Lane",Ops Alpha,2024-04-19,2024-07-04,9592,13850,83,95,Completed,Training Deck,60,Strategy,76,4258,1.144578313253012,No,Overrun
+PJT-1432,Carpenter and Sons,Ops Alpha,2024-04-19,2026-08-28,10592,12703,134,147,Delayed,Training Deck,30,Tech Advisory,861,2111,1.0970149253731345,No,Overrun
+PJT-1253,"Everett, Rose and Dixon",Ops Gamma,2024-04-19,2024-08-13,19820,24322,54,58,Completed,Training Deck,60,Operations Design,116,4502,1.0740740740740742,No,Overrun
+PJT-1100,Shepard-Noble,Ops Alpha,2024-04-22,2024-08-13,22845,25182,101,116,Completed,Process Map,14,Audit,113,2337,1.1485148514851484,No,Overrun
+PJT-1383,"Fernandez, Adams and Jones",Ops Alpha,2024-04-22,2024-03-30,11234,16724,81,82,Cancelled,Dashboard,21,Operations Design,-23,5490,1.0123456790123455,Yes,Overrun
+PJT-1012,Decker-Collier,Ops Beta,2024-04-22,2026-06-27,18608,21486,75,100,In Progress,Process Map,60,Strategy,796,2878,1.3333333333333333,No,Overrun
+PJT-1921,Mclean-Harper,Ops Alpha,2024-04-23,2024-08-29,19432,18155,159,174,Completed,Training Deck,14,Strategy,128,-1277,1.0943396226415094,No,On Budget
+PJT-1263,Stephens-Johnson,Ops Beta,2024-04-23,2026-04-23,16573,14266,117,103,In Progress,Report,60,Audit,730,-2307,0.8803418803418803,No,On Budget
+PJT-1408,Mccullough-Franklin,Ops Beta,2024-04-23,2024-09-16,17886,23374,43,50,Completed,Report,30,Audit,146,5488,1.162790697674419,No,Overrun
+PJT-1619,Wilson-Evans,Ops Delta,2024-04-23,2025-12-29,5116,5765,155,164,In Progress,Report,21,Strategy,615,649,1.0580645161290323,No,Overrun
+PJT-1849,"Sherman, Lyons and Hebert",Ops Beta,2024-04-23,2024-08-29,20192,21907,103,94,Completed,Dashboard,45,Operations Design,128,1715,0.912621359223301,No,Overrun
+PJT-1544,Howe Group,Ops Beta,2024-04-24,2026-03-28,13333,10977,41,71,Delayed,Training Deck,30,Strategy,703,-2356,1.7317073170731707,No,On Budget
+PJT-1438,"Moore, Beck and Hoffman",Ops Beta,2024-04-24,2026-06-22,24751,28513,52,80,In Progress,Report,60,Operations Design,789,3762,1.5384615384615383,No,Overrun
+PJT-1981,"Benitez, Abbott and Olson",Ops Gamma,2024-04-24,2025-12-04,16340,20608,100,88,In Progress,Process Map,60,Audit,589,4268,0.88,No,Overrun
+PJT-1181,"Bradley, Walker and Hubbard",Ops Delta,2024-04-25,2024-10-11,10394,16233,71,82,Completed,Report,45,Strategy,169,5839,1.1549295774647887,No,Overrun
+PJT-1470,"Harris, Matthews and Oconnor",Ops Alpha,2024-04-26,2024-09-03,13978,15937,51,54,Completed,Training Deck,14,Strategy,130,1959,1.0588235294117647,No,Overrun
+PJT-1022,Thompson LLC,Ops Delta,2024-04-26,2024-05-01,16651,14125,106,117,Cancelled,Training Deck,21,Tech Advisory,5,-2526,1.1037735849056605,Yes,On Budget
+PJT-1696,Wilson-Garcia,Ops Delta,2024-04-28,2026-04-30,24254,25805,128,121,In Progress,Training Deck,60,Strategy,732,1551,0.9453125,No,Overrun
+PJT-1676,Evans-Johnson,Ops Gamma,2024-04-29,2026-01-07,8312,6293,110,141,In Progress,Report,30,Strategy,618,-2019,1.2818181818181815,No,On Budget
+PJT-1595,"Owen, Green and Wolf",Ops Alpha,2024-04-30,2024-07-24,13528,16038,147,159,Completed,Dashboard,21,Tech Advisory,85,2510,1.0816326530612246,No,Overrun
+PJT-1976,Bailey Ltd,Ops Delta,2024-04-30,2024-08-26,9937,7961,130,157,Completed,Report,14,Operations Design,118,-1976,1.2076923076923076,No,On Budget
+PJT-1947,Robertson and Sons,Ops Gamma,2024-04-30,2026-04-12,23254,26054,98,115,In Progress,Process Map,21,Tech Advisory,712,2800,1.173469387755102,No,Overrun
+PJT-1994,"Daniels, James and Jones",Ops Alpha,2024-05-01,2024-09-16,9181,10393,142,148,Completed,Process Map,60,Operations Design,138,1212,1.0422535211267605,No,Overrun
+PJT-1173,Hall PLC,Ops Gamma,2024-05-01,2026-04-02,22965,22015,99,97,In Progress,Process Map,45,Operations Design,701,-950,0.9797979797979796,No,On Budget
+PJT-1399,Lewis Inc,Ops Gamma,2024-05-01,2024-10-12,6640,6457,124,123,Completed,Process Map,21,Tech Advisory,164,-183,0.9919354838709676,No,On Budget
+PJT-1361,Miller Group,Ops Alpha,2024-05-02,2024-07-30,22824,24446,123,132,Completed,Process Map,14,Operations Design,89,1622,1.0731707317073171,No,Overrun
+PJT-1828,Duran-Price,Ops Beta,2024-05-02,2026-04-05,19572,25403,122,107,In Progress,Process Map,45,Operations Design,703,5831,0.8770491803278688,No,Overrun
+PJT-1934,Adams Inc,Ops Alpha,2024-05-02,2024-05-09,21436,20437,49,63,Cancelled,Dashboard,30,Operations Design,7,-999,1.2857142857142858,Yes,On Budget
+PJT-1344,Silva Inc,Ops Beta,2024-05-04,2024-08-22,8269,11208,111,121,Completed,Dashboard,14,Tech Advisory,110,2939,1.09009009009009,No,Overrun
+PJT-1661,"Smith, Osborne and Montes",Ops Beta,2024-05-06,2024-09-12,7364,4732,48,86,Completed,Report,30,Audit,129,-2632,1.7916666666666667,No,On Budget
+PJT-1037,Cooper LLC,Ops Beta,2024-05-06,2024-09-07,9497,14160,58,54,Completed,Report,30,Tech Advisory,124,4663,0.9310344827586206,No,Overrun
+PJT-1379,Cooper-Russell,Ops Delta,2024-05-07,2024-10-26,7133,11339,62,98,Completed,Dashboard,45,Audit,172,4206,1.5806451612903225,No,Overrun
+PJT-1402,Schultz Ltd,Ops Beta,2024-05-07,2026-03-11,7498,10637,147,149,In Progress,Dashboard,60,Operations Design,673,3139,1.0136054421768708,No,Overrun
+PJT-1575,"Walters, Stone and Jones",Ops Gamma,2024-05-08,2026-01-06,15891,17608,41,38,In Progress,Dashboard,60,Tech Advisory,608,1717,0.926829268292683,No,Overrun
+PJT-1483,Marsh-Richardson,Ops Alpha,2024-05-09,2024-07-27,13960,18333,128,164,Completed,Report,60,Operations Design,79,4373,1.28125,No,Overrun
+PJT-1392,"Richardson, Kelly and Reynolds",Ops Delta,2024-05-09,2024-08-11,19496,23452,130,167,Completed,Report,30,Strategy,94,3956,1.2846153846153847,No,Overrun
+PJT-1826,Reed-Cook,Ops Delta,2024-05-09,2025-10-24,16064,20896,59,39,In Progress,Process Map,60,Operations Design,533,4832,0.6610169491525423,No,Overrun
+PJT-1124,Mcneil PLC,Ops Alpha,2024-05-09,2024-09-21,8590,8763,133,157,Completed,Process Map,60,Operations Design,135,173,1.1804511278195489,No,Overrun
+PJT-1110,"Pittman, Mason and Keith",Ops Alpha,2024-05-11,2025-11-28,18374,17035,101,85,In Progress,Dashboard,60,Audit,566,-1339,0.8415841584158416,No,On Budget
+PJT-1276,"Torres, Jacobs and Le",Ops Beta,2024-05-12,2026-03-14,13836,19763,51,43,In Progress,Dashboard,21,Tech Advisory,671,5927,0.8431372549019607,No,Overrun
+PJT-1687,Robertson Group,Ops Delta,2024-05-13,2024-09-06,9009,7938,134,140,Completed,Training Deck,60,Tech Advisory,116,-1071,1.044776119402985,No,On Budget
+PJT-1583,"Williams, Lewis and Martinez",Ops Alpha,2024-05-13,2025-10-23,24693,27214,152,133,In Progress,Dashboard,45,Audit,528,2521,0.875,No,Overrun
+PJT-1601,"Baker, Lopez and Fowler",Ops Delta,2024-05-14,2024-09-02,14260,16670,103,120,Completed,Dashboard,21,Operations Design,111,2410,1.1650485436893203,No,Overrun
+PJT-1552,"Carpenter, Garza and Hernandez",Ops Gamma,2024-05-15,2024-10-31,16543,15277,134,169,Completed,Report,30,Tech Advisory,169,-1266,1.2611940298507462,No,On Budget
+PJT-1519,Juarez Ltd,Ops Beta,2024-05-16,2024-10-25,14858,16048,87,116,Completed,Report,21,Tech Advisory,162,1190,1.3333333333333333,No,Overrun
+PJT-1914,Snyder and Sons,Ops Delta,2024-05-17,2025-12-04,16960,17721,60,64,In Progress,Process Map,30,Audit,566,761,1.0666666666666669,No,Overrun
+PJT-1955,Edwards-Bell,Ops Gamma,2024-05-19,2026-02-02,7435,7859,45,78,In Progress,Dashboard,30,Operations Design,624,424,1.7333333333333334,No,Overrun
+PJT-1414,Hughes and Sons,Ops Alpha,2024-05-19,2025-12-31,16442,16099,51,72,In Progress,Process Map,45,Tech Advisory,591,-343,1.411764705882353,No,On Budget
+PJT-1385,Rivera-Owens,Ops Gamma,2024-05-20,2024-09-17,19290,25130,150,154,Completed,Dashboard,21,Strategy,120,5840,1.0266666666666666,No,Overrun
+PJT-1847,Mcneil Ltd,Ops Delta,2024-05-20,2024-07-22,8169,12589,52,75,Completed,Process Map,60,Audit,63,4420,1.4423076923076923,No,Overrun
+PJT-1658,Hernandez Inc,Ops Gamma,2024-05-20,2024-09-21,6946,5690,110,100,Completed,Report,45,Strategy,124,-1256,0.909090909090909,No,On Budget
+PJT-1251,Manning-Stout,Ops Beta,2024-05-21,2026-01-19,21966,20523,148,145,In Progress,Process Map,60,Operations Design,608,-1443,0.9797297297297296,No,On Budget
+PJT-1839,Erickson-Mason,Ops Beta,2024-05-21,2024-09-06,8114,10656,123,132,Completed,Training Deck,60,Operations Design,108,2542,1.0731707317073171,No,Overrun
+PJT-1126,Smith-Chandler,Ops Beta,2024-05-22,2024-08-18,11826,13132,157,167,Completed,Dashboard,60,Operations Design,88,1306,1.0636942675159236,No,Overrun
+PJT-1679,Martin-Gonzalez,Ops Gamma,2024-05-22,2024-10-15,5756,6450,129,140,Completed,Report,45,Operations Design,146,694,1.0852713178294573,No,Overrun
+PJT-1962,"Caldwell, Williams and Hill",Ops Beta,2024-05-22,2024-07-21,24212,28811,141,125,Completed,Process Map,45,Strategy,60,4599,0.8865248226950354,No,Overrun
+PJT-1690,Irwin-Mueller,Ops Beta,2024-05-24,2024-09-29,24973,26497,89,117,Completed,Dashboard,45,Tech Advisory,128,1524,1.3146067415730338,No,Overrun
+PJT-1884,Austin-Erickson,Ops Gamma,2024-05-25,2024-09-10,7312,7124,101,85,Completed,Training Deck,45,Tech Advisory,108,-188,0.8415841584158416,No,On Budget
+PJT-1570,Smith-Duncan,Ops Delta,2024-05-26,2026-02-26,23160,20224,78,68,Delayed,Dashboard,60,Operations Design,641,-2936,0.8717948717948718,No,On Budget
+PJT-1257,"Johnson, Ortega and Hunter",Ops Alpha,2024-05-26,2026-06-05,14824,20613,154,165,In Progress,Process Map,60,Tech Advisory,740,5789,1.0714285714285714,No,Overrun
+PJT-1723,Murphy Ltd,Ops Alpha,2024-05-28,2026-04-04,14062,11107,125,143,In Progress,Dashboard,45,Operations Design,676,-2955,1.144,No,On Budget
+PJT-1688,Morrison-White,Ops Delta,2024-05-29,2024-05-24,12472,15699,95,134,Cancelled,Training Deck,14,Tech Advisory,-5,3227,1.4105263157894736,Yes,Overrun
+PJT-1219,Adams and Sons,Ops Alpha,2024-06-01,2024-11-23,15569,16400,97,98,Completed,Training Deck,14,Strategy,175,831,1.0103092783505154,No,Overrun
+PJT-1269,"Cohen, Smith and Taylor",Ops Beta,2024-06-03,2026-07-02,6791,7396,89,70,Delayed,Report,60,Tech Advisory,759,605,0.7865168539325843,No,Overrun
+PJT-1866,Henry-Rogers,Ops Delta,2024-06-05,2026-06-19,16124,20615,84,73,Delayed,Dashboard,30,Tech Advisory,744,4491,0.869047619047619,No,Overrun
+PJT-1128,Johnson Ltd,Ops Gamma,2024-06-06,2024-10-15,16789,21211,46,66,Completed,Report,60,Operations Design,131,4422,1.434782608695652,No,Overrun
+PJT-1352,"Haas, Ramirez and Graham",Ops Beta,2024-06-07,2024-10-13,24581,29003,127,146,Completed,Report,30,Strategy,128,4422,1.1496062992125984,No,Overrun
+PJT-1511,"Mullins, Powell and Rodriguez",Ops Beta,2024-06-08,2024-06-19,17109,22659,115,138,Cancelled,Dashboard,60,Tech Advisory,11,5550,1.2,Yes,Overrun
+PJT-1388,Murphy and Sons,Ops Delta,2024-06-09,2024-10-26,12198,16392,44,41,Completed,Dashboard,30,Tech Advisory,139,4194,0.9318181818181815,No,Overrun
+PJT-1765,Weaver-Thomas,Ops Gamma,2024-06-09,2024-08-01,21806,23267,76,56,Completed,Training Deck,30,Audit,53,1461,0.7368421052631579,No,Overrun
+PJT-1579,"Anderson, Mcmillan and Salazar",Ops Gamma,2024-06-09,2024-11-26,9070,6709,47,37,Completed,Dashboard,14,Audit,170,-2361,0.7872340425531915,No,On Budget
+PJT-1305,Macdonald Ltd,Ops Alpha,2024-06-09,2026-04-15,14281,12460,94,83,In Progress,Process Map,60,Operations Design,675,-1821,0.8829787234042553,No,On Budget
+PJT-1466,Freeman-Mcgee,Ops Alpha,2024-06-10,2024-08-21,22337,22004,58,89,Completed,Training Deck,21,Audit,72,-333,1.5344827586206895,No,On Budget
+PJT-1844,"Bruce, Williams and Young",Ops Gamma,2024-06-12,2024-10-08,12770,13729,95,91,Completed,Process Map,14,Strategy,118,959,0.9578947368421052,No,Overrun
+PJT-1455,Cunningham PLC,Ops Alpha,2024-06-12,2026-07-24,10042,13003,83,69,In Progress,Process Map,14,Tech Advisory,772,2961,0.8313253012048192,No,Overrun
+PJT-1496,Carter PLC,Ops Beta,2024-06-13,2024-10-13,15363,15842,105,140,Completed,Process Map,21,Operations Design,122,479,1.3333333333333333,No,Overrun
+PJT-1736,Meza-Jones,Ops Delta,2024-06-13,2024-08-18,10893,10544,84,89,Completed,Report,14,Audit,66,-349,1.0595238095238095,No,On Budget
+PJT-1266,Buck Group,Ops Alpha,2024-06-14,2024-11-08,21694,20441,106,134,Completed,Report,21,Strategy,147,-1253,1.2641509433962264,No,On Budget
+PJT-1481,Brown LLC,Ops Alpha,2024-06-14,2026-01-20,24370,23696,119,140,In Progress,Report,30,Tech Advisory,585,-674,1.1764705882352942,No,On Budget
+PJT-1740,"Reynolds, Dean and Conrad",Ops Gamma,2024-06-16,2024-07-31,7935,6879,78,82,Completed,Process Map,45,Tech Advisory,45,-1056,1.051282051282051,Yes,On Budget
+PJT-1623,"Schwartz, Montoya and Small",Ops Gamma,2024-06-16,2024-09-10,20516,19595,144,181,Completed,Process Map,60,Tech Advisory,86,-921,1.2569444444444444,No,On Budget
+PJT-1117,Copeland-Hughes,Ops Beta,2024-06-16,2024-11-15,11426,16174,119,124,Completed,Dashboard,21,Audit,152,4748,1.0420168067226891,No,Overrun
+PJT-1232,"Anderson, Kennedy and Houston",Ops Alpha,2024-06-16,2024-10-07,19628,25038,133,144,Completed,Dashboard,14,Audit,113,5410,1.0827067669172932,No,Overrun
+PJT-1121,Cherry Group,Ops Beta,2024-06-16,2026-02-18,20017,19959,139,171,In Progress,Process Map,60,Audit,612,-58,1.2302158273381294,No,On Budget
+PJT-1416,Sanchez Group,Ops Alpha,2024-06-18,2024-11-15,24255,28757,70,62,Completed,Process Map,21,Audit,150,4502,0.8857142857142856,No,Overrun
+PJT-1453,Berry Ltd,Ops Alpha,2024-06-19,2024-07-19,11738,15585,48,50,Completed,Training Deck,14,Operations Design,30,3847,1.0416666666666667,No,Overrun
+PJT-1089,Kerr and Sons,Ops Beta,2024-06-19,2026-12-07,6848,6246,156,178,Delayed,Report,45,Strategy,901,-602,1.141025641025641,No,On Budget
+PJT-1927,"Pratt, Wright and Mcdonald",Ops Delta,2024-06-19,2026-04-02,10996,9198,106,123,In Progress,Dashboard,21,Operations Design,652,-1798,1.160377358490566,No,On Budget
+PJT-1294,Hood Ltd,Ops Gamma,2024-06-21,2024-11-25,9649,10593,153,178,Completed,Report,21,Tech Advisory,157,944,1.1633986928104576,No,Overrun
+PJT-1189,"Davis, Wilson and Flores",Ops Alpha,2024-06-22,2026-06-27,20566,18551,64,96,In Progress,Process Map,14,Strategy,735,-2015,1.5,No,On Budget
+PJT-1301,"Brown, Baker and Richard",Ops Alpha,2024-06-23,2024-09-25,11047,13883,81,85,Completed,Training Deck,60,Strategy,94,2836,1.0493827160493827,No,Overrun
+PJT-1652,"Nelson, Coleman and Fuller",Ops Alpha,2024-06-25,2024-10-19,16824,17465,93,74,Completed,Dashboard,21,Strategy,116,641,0.7956989247311828,No,Overrun
+PJT-1382,Harrison-Gonzalez,Ops Alpha,2024-06-25,2026-05-17,6794,10641,101,136,In Progress,Dashboard,30,Tech Advisory,691,3847,1.3465346534653466,No,Overrun
+PJT-1431,Castaneda Inc,Ops Gamma,2024-06-28,2024-12-10,6583,12305,103,135,Completed,Dashboard,60,Strategy,165,5722,1.3106796116504855,No,Overrun
+PJT-1724,Gonzales LLC,Ops Delta,2024-06-29,2024-08-22,24770,22630,77,97,Completed,Dashboard,14,Tech Advisory,54,-2140,1.2597402597402598,No,On Budget
+PJT-1125,Good-Young,Ops Beta,2024-06-29,2024-10-17,13264,12865,146,148,Completed,Training Deck,14,Tech Advisory,110,-399,1.0136986301369864,No,On Budget
+PJT-1359,"Smith, Wells and Thompson",Ops Alpha,2024-06-29,2024-09-09,12338,10524,149,185,Completed,Dashboard,21,Audit,72,-1814,1.2416107382550337,No,On Budget
+PJT-1767,"Buchanan, Hunter and Knight",Ops Gamma,2024-06-30,2024-11-14,6392,9020,106,135,Completed,Training Deck,60,Strategy,137,2628,1.2735849056603774,No,Overrun
+PJT-1610,Morse Ltd,Ops Gamma,2024-06-30,2024-11-15,17126,18305,85,123,Completed,Dashboard,21,Strategy,138,1179,1.4470588235294115,No,Overrun
+PJT-1261,Schwartz Ltd,Ops Gamma,2024-07-02,2024-09-20,15178,20576,49,81,Completed,Training Deck,30,Operations Design,80,5398,1.653061224489796,No,Overrun
+PJT-1529,"Bennett, Knight and Weber",Ops Alpha,2024-07-03,2024-08-10,14529,14993,68,80,Completed,Process Map,14,Strategy,38,464,1.1764705882352942,No,Overrun
+PJT-1859,Anderson-Lloyd,Ops Alpha,2024-07-03,2026-06-07,8042,13747,41,45,In Progress,Dashboard,30,Tech Advisory,704,5705,1.0975609756097562,No,Overrun
+PJT-1913,"Carter, Nguyen and Knox",Ops Gamma,2024-07-04,2026-08-07,5810,3237,120,139,Delayed,Training Deck,60,Operations Design,764,-2573,1.1583333333333334,No,On Budget
+PJT-1147,Patterson and Sons,Ops Alpha,2024-07-04,2024-08-03,14416,19233,145,173,Completed,Report,14,Strategy,30,4817,1.193103448275862,No,Overrun
+PJT-1474,Williams Inc,Ops Gamma,2024-07-05,2024-08-17,16419,13883,140,139,Completed,Report,30,Strategy,43,-2536,0.9928571428571428,No,On Budget
+PJT-1551,"King, Patterson and Chavez",Ops Alpha,2024-07-05,2024-06-15,15195,20004,121,126,Cancelled,Training Deck,45,Tech Advisory,-20,4809,1.0413223140495869,Yes,Overrun
+PJT-1077,Mcdowell LLC,Ops Delta,2024-07-05,2024-11-13,16082,14098,88,85,Completed,Training Deck,21,Strategy,131,-1984,0.9659090909090908,No,On Budget
+PJT-1814,Mclaughlin and Sons,Ops Gamma,2024-07-05,2024-12-29,10397,14693,57,65,Completed,Dashboard,21,Operations Design,177,4296,1.1403508771929824,No,Overrun
+PJT-1666,"Smith, Santos and Moses",Ops Gamma,2024-07-06,2024-10-28,16696,20269,43,62,Completed,Training Deck,45,Tech Advisory,114,3573,1.441860465116279,No,Overrun
+PJT-1279,"Davidson, Avila and Wheeler",Ops Gamma,2024-07-09,2024-09-17,21718,22200,91,109,Completed,Report,21,Audit,70,482,1.1978021978021978,No,Overrun
+PJT-1032,Daniels-Gray,Ops Beta,2024-07-09,2024-11-03,23234,21245,132,119,Completed,Process Map,60,Audit,117,-1989,0.9015151515151514,No,On Budget
+PJT-1824,Swanson-Smith,Ops Delta,2024-07-10,2024-08-22,12604,14780,40,73,Completed,Process Map,30,Audit,43,2176,1.825,No,Overrun
+PJT-1959,Johnson-Grant,Ops Gamma,2024-07-10,2024-09-02,17400,15284,160,151,Completed,Dashboard,30,Audit,54,-2116,0.94375,No,On Budget
+PJT-1803,"Long, Lee and Briggs",Ops Beta,2024-07-12,2024-09-24,22804,24148,122,123,Completed,Process Map,21,Strategy,74,1344,1.0081967213114753,No,Overrun
+PJT-1717,"Gardner, Gutierrez and Keith",Ops Alpha,2024-07-13,2026-03-22,18554,19354,104,89,In Progress,Report,45,Tech Advisory,617,800,0.8557692307692307,No,Overrun
+PJT-1864,"Ramirez, Smith and Peterson",Ops Beta,2024-07-14,2024-08-14,7990,6580,89,73,Completed,Report,60,Tech Advisory,31,-1410,0.8202247191011236,Yes,On Budget
+PJT-1169,"Hamilton, Brooks and Kim",Ops Beta,2024-07-15,2024-11-20,9010,11834,137,176,Completed,Training Deck,60,Operations Design,128,2824,1.284671532846715,No,Overrun
+PJT-1465,"Miller, King and Myers",Ops Alpha,2024-07-16,2024-10-12,13616,11293,157,163,Completed,Report,60,Tech Advisory,88,-2323,1.038216560509554,No,On Budget
+PJT-1635,Diaz-Ellis,Ops Beta,2024-07-17,2024-11-12,11095,16084,100,86,Completed,Dashboard,30,Operations Design,118,4989,0.86,No,Overrun
+PJT-1564,Dougherty PLC,Ops Beta,2024-07-17,2024-09-28,12092,17988,61,81,Completed,Dashboard,45,Strategy,73,5896,1.3278688524590163,No,Overrun
+PJT-1654,Davis Ltd,Ops Alpha,2024-07-18,2024-11-06,18155,15846,153,153,Completed,Process Map,21,Strategy,111,-2309,1.0,No,On Budget
+PJT-1727,Nelson-Rice,Ops Beta,2024-07-18,2024-11-07,22327,24659,135,160,Completed,Dashboard,21,Audit,112,2332,1.1851851851851851,No,Overrun
+PJT-1387,Robbins-Woodward,Ops Gamma,2024-07-18,2026-03-25,23223,21061,157,182,In Progress,Report,45,Audit,615,-2162,1.1592356687898089,No,On Budget
+PJT-1501,Pitts LLC,Ops Delta,2024-07-19,2024-12-14,9603,9741,76,84,Completed,Training Deck,14,Strategy,148,138,1.1052631578947367,No,Overrun
+PJT-1415,George PLC,Ops Beta,2024-07-21,2024-09-27,20274,19972,155,138,Completed,Training Deck,30,Audit,68,-302,0.8903225806451613,No,On Budget
+PJT-1140,"Lee, Petersen and Odonnell",Ops Gamma,2024-07-21,2026-06-25,23146,27290,74,94,In Progress,Training Deck,14,Operations Design,704,4144,1.2702702702702702,No,Overrun
+PJT-1550,"Graham, Walker and Kline",Ops Alpha,2024-07-22,2024-08-25,5837,6557,155,185,Completed,Report,14,Tech Advisory,34,720,1.1935483870967742,No,Overrun
+PJT-1894,"Serrano, Peters and Ellis",Ops Beta,2024-07-22,2024-09-09,8482,10256,76,111,Completed,Report,60,Operations Design,49,1774,1.4605263157894737,Yes,Overrun
+PJT-1538,Page-Jefferson,Ops Delta,2024-07-23,2024-12-12,9425,15108,44,42,Completed,Report,14,Operations Design,142,5683,0.9545454545454544,No,Overrun
+PJT-1182,"Hayes, Walker and Collier",Ops Gamma,2024-07-23,2024-11-17,14726,19357,103,125,Completed,Process Map,60,Audit,117,4631,1.2135922330097086,No,Overrun
+PJT-1900,"Morgan, Meadows and Dillon",Ops Beta,2024-07-24,2024-08-27,6562,8862,69,64,Completed,Report,14,Tech Advisory,34,2300,0.927536231884058,No,Overrun
+PJT-1368,James PLC,Ops Beta,2024-07-24,2024-10-08,12819,12642,144,147,Completed,Process Map,21,Strategy,76,-177,1.0208333333333333,No,On Budget
+PJT-1919,Paul-Manning,Ops Delta,2024-07-25,2024-09-02,24723,24127,146,127,Completed,Report,60,Audit,39,-596,0.8698630136986301,Yes,On Budget
+PJT-1235,"Chapman, Johnson and Jacobs",Ops Gamma,2024-07-25,2024-11-10,9032,13648,45,42,Completed,Training Deck,21,Audit,108,4616,0.9333333333333332,No,Overrun
+PJT-1350,"Freeman, Guerrero and Clark",Ops Gamma,2024-07-26,2026-01-30,14131,16020,137,144,Delayed,Process Map,30,Strategy,553,1889,1.051094890510949,No,Overrun
+PJT-1726,"Anderson, Adkins and Jackson",Ops Alpha,2024-07-26,2024-10-02,6954,7957,58,58,Completed,Dashboard,14,Operations Design,68,1003,1.0,No,Overrun
+PJT-1082,Foster Group,Ops Beta,2024-07-28,2024-12-30,19333,18170,107,127,Completed,Training Deck,30,Strategy,155,-1163,1.1869158878504673,No,On Budget
+PJT-1097,"Costa, Hughes and Hall",Ops Alpha,2024-07-28,2025-11-21,20261,23593,53,63,In Progress,Process Map,21,Tech Advisory,481,3332,1.1886792452830188,No,Overrun
+PJT-1574,"Hawkins, Williams and Arnold",Ops Alpha,2024-07-29,2024-09-06,24960,26229,89,108,Completed,Process Map,30,Audit,39,1269,1.2134831460674158,No,Overrun
+PJT-1066,"Walsh, King and Green",Ops Delta,2024-07-29,2026-01-06,5117,10172,43,33,In Progress,Process Map,45,Operations Design,526,5055,0.7674418604651163,No,Overrun
+PJT-1464,Martin-Kramer,Ops Beta,2024-07-30,2024-10-03,6247,10890,142,122,Completed,Dashboard,21,Strategy,65,4643,0.8591549295774648,No,Overrun
+PJT-1105,"Bruce, Lopez and Burke",Ops Beta,2024-07-31,2024-07-19,8294,12894,69,90,Cancelled,Report,60,Audit,-12,4600,1.3043478260869563,Yes,Overrun
+PJT-1335,Hopkins-Duran,Ops Alpha,2024-08-02,2026-08-19,11564,13194,91,99,Delayed,Report,14,Strategy,747,1630,1.0879120879120878,No,Overrun
+PJT-1093,Wilson and Sons,Ops Beta,2024-08-02,2024-11-19,15115,19200,138,170,Completed,Process Map,30,Strategy,109,4085,1.2318840579710144,No,Overrun
+PJT-1548,"Smith, Bryant and Kelly",Ops Gamma,2024-08-04,2026-12-24,10657,12895,154,188,Delayed,Dashboard,30,Audit,872,2238,1.2207792207792207,No,Overrun
+PJT-1298,Peters-Wolfe,Ops Alpha,2024-08-04,2024-12-30,15869,17201,50,77,Completed,Process Map,45,Tech Advisory,148,1332,1.54,No,Overrun
+PJT-1558,Russell-Brandt,Ops Alpha,2024-08-05,2024-09-16,8696,11622,152,180,Completed,Report,60,Strategy,42,2926,1.1842105263157894,Yes,Overrun
+PJT-1648,Kelly Inc,Ops Alpha,2024-08-05,2024-12-26,5157,9244,63,66,Completed,Process Map,14,Operations Design,143,4087,1.0476190476190477,No,Overrun
+PJT-1620,"Lane, Gomez and Lin",Ops Delta,2024-08-05,2024-11-01,16938,19426,127,125,Completed,Training Deck,60,Strategy,88,2488,0.984251968503937,No,Overrun
+PJT-1787,Watson-Ingram,Ops Delta,2024-08-05,2026-04-10,15953,21474,132,159,In Progress,Dashboard,14,Audit,613,5521,1.2045454545454546,No,Overrun
+PJT-1616,Warren-Peterson,Ops Beta,2024-08-06,2024-12-19,8478,13891,95,95,Completed,Dashboard,30,Audit,135,5413,1.0,No,Overrun
+PJT-1300,"Murphy, Martinez and Reyes",Ops Alpha,2024-08-07,2024-11-18,17952,17329,43,72,Completed,Dashboard,14,Strategy,103,-623,1.6744186046511629,No,On Budget
+PJT-1473,"Kelly, Perry and Bailey",Ops Alpha,2024-08-07,2024-09-26,19115,17013,148,186,Completed,Training Deck,21,Tech Advisory,50,-2102,1.2567567567567568,No,On Budget
+PJT-1372,Melendez-Lee,Ops Alpha,2024-08-08,2024-09-09,12786,15860,102,115,Completed,Process Map,30,Operations Design,32,3074,1.1274509803921569,No,Overrun
+PJT-1946,"Williams, Williamson and White",Ops Gamma,2024-08-09,2025-01-08,22479,21451,80,94,Completed,Process Map,21,Tech Advisory,152,-1028,1.175,No,On Budget
+PJT-1025,Lee PLC,Ops Alpha,2024-08-09,2026-02-23,10849,14958,101,137,In Progress,Training Deck,21,Audit,563,4109,1.3564356435643563,No,Overrun
+PJT-1048,Guerrero PLC,Ops Beta,2024-08-10,2025-01-20,19161,24271,124,156,Completed,Process Map,14,Operations Design,163,5110,1.2580645161290325,No,Overrun
+PJT-1908,"Juarez, Edwards and Miller",Ops Gamma,2024-08-10,2024-11-10,12819,10964,114,152,Completed,Report,14,Operations Design,92,-1855,1.3333333333333333,No,On Budget
+PJT-1613,Mitchell-Cunningham,Ops Beta,2024-08-11,2024-11-03,20645,23994,139,124,Completed,Process Map,21,Audit,84,3349,0.8920863309352518,No,Overrun
+PJT-1997,Williams and Sons,Ops Alpha,2024-08-11,2025-01-13,16137,16871,128,162,Completed,Training Deck,21,Tech Advisory,155,734,1.265625,No,Overrun
+PJT-1202,"Howell, Sanchez and Jacobs",Ops Gamma,2024-08-14,2024-10-31,18844,18420,73,70,Completed,Report,30,Operations Design,78,-424,0.958904109589041,No,On Budget
+PJT-1338,"Jacobs, Mcgee and Berry",Ops Gamma,2024-08-15,2025-01-16,16068,15927,91,110,Completed,Process Map,45,Audit,154,-141,1.2087912087912087,No,On Budget
+PJT-1985,Gonzales LLC,Ops Beta,2024-08-15,2026-04-28,22871,24243,59,79,In Progress,Training Deck,14,Audit,621,1372,1.3389830508474576,No,Overrun
+PJT-1003,"Davis, Brown and Williams",Ops Beta,2024-08-17,2025-02-09,8859,10913,58,72,Completed,Dashboard,45,Audit,176,2054,1.2413793103448276,No,Overrun
+PJT-1499,Wallace-Gill,Ops Alpha,2024-08-17,2026-07-20,24822,24104,138,149,In Progress,Dashboard,21,Tech Advisory,702,-718,1.079710144927536,No,On Budget
+PJT-1179,"Robertson, Herrera and Martin",Ops Gamma,2024-08-18,2025-11-03,22393,20681,128,121,In Progress,Process Map,45,Audit,442,-1712,0.9453125,No,On Budget
+PJT-1537,Edwards-Spence,Ops Delta,2024-08-18,2024-10-25,7245,9828,78,100,Completed,Report,14,Strategy,68,2583,1.2820512820512822,No,Overrun
+PJT-1380,Jones-Gray,Ops Beta,2024-08-18,2026-01-22,14633,17042,109,91,In Progress,Process Map,45,Audit,522,2409,0.8348623853211009,No,Overrun
+PJT-1051,Davidson Inc,Ops Beta,2024-08-18,2025-01-22,10162,11569,98,89,Completed,Training Deck,14,Operations Design,157,1407,0.9081632653061223,No,Overrun
+PJT-1161,Smith-Parsons,Ops Gamma,2024-08-18,2024-10-03,8501,10101,121,159,Completed,Process Map,14,Tech Advisory,46,1600,1.3140495867768596,No,Overrun
+PJT-1510,Martinez-Morgan,Ops Gamma,2024-08-20,2026-06-27,22346,25520,93,77,In Progress,Report,21,Tech Advisory,676,3174,0.8279569892473118,No,Overrun
+PJT-1201,Russell-Greene,Ops Gamma,2024-08-20,2026-07-05,17342,20688,153,148,In Progress,Dashboard,45,Tech Advisory,684,3346,0.9673202614379084,No,Overrun
+PJT-1933,Reilly PLC,Ops Alpha,2024-08-20,2024-10-31,16132,17663,159,178,Completed,Dashboard,14,Audit,72,1531,1.119496855345912,No,Overrun
+PJT-1771,"Adams, Thomas and Williams",Ops Alpha,2024-08-21,2025-02-04,16444,15372,50,47,Completed,Dashboard,14,Audit,167,-1072,0.94,No,On Budget
+PJT-1085,Kline-Leach,Ops Alpha,2024-08-21,2024-12-01,18763,17091,103,139,Completed,Process Map,21,Operations Design,102,-1672,1.3495145631067962,No,On Budget
+PJT-1837,Hawkins Ltd,Ops Alpha,2024-08-22,2024-11-08,16816,15010,129,144,Completed,Process Map,30,Operations Design,78,-1806,1.1162790697674418,No,On Budget
+PJT-1005,Flores PLC,Ops Gamma,2024-08-23,2025-01-01,16848,18759,158,167,Completed,Dashboard,60,Strategy,131,1911,1.0569620253164558,No,Overrun
+PJT-1325,Farley PLC,Ops Delta,2024-08-27,2025-02-17,23977,28897,40,41,Completed,Report,30,Strategy,174,4920,1.025,No,Overrun
+PJT-1992,Sosa PLC,Ops Gamma,2024-08-27,2025-11-07,23780,23740,105,125,In Progress,Report,14,Tech Advisory,437,-40,1.1904761904761905,No,On Budget
+PJT-1877,"Martin, Ellis and Perry",Ops Delta,2024-08-28,2025-02-04,11057,10464,66,61,Completed,Process Map,21,Operations Design,160,-593,0.9242424242424242,No,On Budget
+PJT-1567,Parker-Jefferson,Ops Delta,2024-08-28,2024-10-26,14079,18802,100,140,Completed,Process Map,45,Strategy,59,4723,1.4,No,Overrun
+PJT-1363,Collier PLC,Ops Beta,2024-08-28,2026-04-18,21418,22590,70,88,In Progress,Process Map,14,Strategy,598,1172,1.2571428571428571,No,Overrun
+PJT-1571,James PLC,Ops Delta,2024-08-29,2026-05-23,12198,14769,113,136,In Progress,Dashboard,60,Tech Advisory,632,2571,1.2035398230088497,No,Overrun
+PJT-1561,"Smith, Werner and Oliver",Ops Alpha,2024-08-30,2025-02-25,10420,11303,142,143,Completed,Dashboard,14,Strategy,179,883,1.0070422535211268,No,Overrun
+PJT-1461,Carr-Richardson,Ops Beta,2024-08-31,2026-04-20,24186,28388,98,114,In Progress,Report,45,Tech Advisory,597,4202,1.1632653061224487,No,Overrun
+PJT-1185,Wood and Sons,Ops Delta,2024-08-31,2024-11-21,11905,13560,138,176,Completed,Process Map,60,Operations Design,82,1655,1.2753623188405796,No,Overrun
+PJT-1573,"Ramsey, Medina and Wilkerson",Ops Gamma,2024-08-31,2024-12-29,16463,22457,154,135,Completed,Training Deck,60,Tech Advisory,120,5994,0.8766233766233766,No,Overrun
+PJT-1107,Taylor Inc,Ops Beta,2024-09-02,2024-12-30,10824,15182,105,140,Completed,Report,30,Audit,119,4358,1.3333333333333333,No,Overrun
+PJT-1589,Olsen-Ortiz,Ops Beta,2024-09-03,2025-02-21,8725,12858,75,111,Completed,Training Deck,45,Audit,171,4133,1.48,No,Overrun
+PJT-1629,"Warren, Leonard and Pierce",Ops Gamma,2024-09-04,2025-01-12,16055,15125,101,127,Completed,Dashboard,21,Operations Design,130,-930,1.2574257425742574,No,On Budget
+PJT-1307,Cole PLC,Ops Gamma,2024-09-04,2025-01-15,22783,25086,100,85,Completed,Process Map,21,Strategy,133,2303,0.85,No,Overrun
+PJT-1843,Bryan and Sons,Ops Beta,2024-09-04,2025-10-30,24412,24270,96,127,In Progress,Report,30,Operations Design,421,-142,1.3229166666666667,No,On Budget
+PJT-1530,King-York,Ops Beta,2024-09-04,2024-11-21,13545,12695,124,161,Completed,Dashboard,30,Tech Advisory,78,-850,1.2983870967741935,No,On Budget
+PJT-1504,"Gregory, Stevens and Zamora",Ops Delta,2024-09-05,2024-09-29,13879,14586,140,149,Cancelled,Training Deck,30,Audit,24,707,1.0642857142857145,Yes,Overrun
+PJT-1078,Norton-Powell,Ops Beta,2024-09-06,2024-11-24,17601,21150,154,149,Completed,Process Map,30,Operations Design,79,3549,0.9675324675324676,No,Overrun
+PJT-1776,Wagner LLC,Ops Delta,2024-09-06,2024-10-20,22862,20275,78,110,Completed,Dashboard,30,Audit,44,-2587,1.4102564102564104,No,On Budget
+PJT-1070,Howard-Lopez,Ops Beta,2024-09-06,2025-12-17,11220,14336,105,105,In Progress,Process Map,45,Audit,467,3116,1.0,No,Overrun
+PJT-1682,"Robbins, Ferguson and Jackson",Ops Beta,2024-09-07,2026-11-11,7616,10660,150,137,Delayed,Process Map,60,Audit,795,3044,0.9133333333333332,No,Overrun
+PJT-1272,Hernandez-Lopez,Ops Delta,2024-09-07,2024-12-15,18061,22997,92,91,Completed,Dashboard,21,Audit,99,4936,0.9891304347826086,No,Overrun
+PJT-1553,Castillo-Mendoza,Ops Delta,2024-09-07,2025-01-14,12441,12847,152,174,Completed,Training Deck,14,Audit,129,406,1.1447368421052633,No,Overrun
+PJT-1701,"Lee, Lopez and Horne",Ops Gamma,2024-09-08,2024-12-23,11356,14896,73,97,Completed,Report,30,Operations Design,106,3540,1.3287671232876712,No,Overrun
+PJT-1539,"Andrews, Hutchinson and Davis",Ops Beta,2024-09-08,2025-02-26,10541,11467,146,152,Completed,Process Map,60,Operations Design,171,926,1.0410958904109588,No,Overrun
+PJT-1940,"Lewis, Brown and Miranda",Ops Delta,2024-09-09,2024-12-12,6937,4798,101,115,Completed,Training Deck,30,Audit,94,-2139,1.1386138613861383,No,On Budget
+PJT-1586,"Barr, Hall and Blevins",Ops Delta,2024-09-09,2024-12-23,5140,7486,155,148,Completed,Training Deck,30,Operations Design,105,2346,0.9548387096774192,No,Overrun
+PJT-1086,Silva Group,Ops Beta,2024-09-09,2026-02-25,18780,21716,129,130,In Progress,Dashboard,14,Audit,534,2936,1.007751937984496,No,Overrun
+PJT-1153,Carlson-Salazar,Ops Beta,2024-09-10,2026-05-07,7650,12682,61,48,In Progress,Report,45,Operations Design,604,5032,0.7868852459016393,No,Overrun
+PJT-1155,Sandoval Ltd,Ops Beta,2024-09-11,2025-02-22,22856,28067,94,131,Completed,Dashboard,30,Tech Advisory,164,5211,1.3936170212765957,No,Overrun
+PJT-1797,Morrison-Hood,Ops Alpha,2024-09-11,2025-03-03,10740,15935,92,131,Completed,Report,30,Tech Advisory,173,5195,1.423913043478261,No,Overrun
+PJT-1395,Ford Inc,Ops Delta,2024-09-11,2024-10-12,22882,21415,68,89,Completed,Dashboard,30,Strategy,31,-1467,1.3088235294117647,No,On Budget
+PJT-1599,"Adams, Hess and Novak",Ops Alpha,2024-09-11,2026-09-23,10496,9742,91,127,Delayed,Process Map,30,Tech Advisory,742,-754,1.3956043956043955,No,On Budget
+PJT-1909,Torres Inc,Ops Delta,2024-09-11,2025-02-08,18856,18824,88,106,Completed,Training Deck,60,Tech Advisory,150,-32,1.2045454545454546,No,On Budget
+PJT-1639,Harper-Brown,Ops Alpha,2024-09-12,2024-09-02,24505,25687,105,110,Cancelled,Process Map,45,Tech Advisory,-10,1182,1.0476190476190477,Yes,Overrun
+PJT-1507,Jackson Ltd,Ops Beta,2024-09-12,2024-09-13,9887,9132,75,81,Cancelled,Dashboard,14,Operations Design,1,-755,1.08,Yes,On Budget
+PJT-1099,Ford Group,Ops Delta,2024-09-13,2025-12-10,11465,14882,50,62,In Progress,Dashboard,60,Tech Advisory,453,3417,1.24,No,Overrun
+PJT-1714,"Stanley, Moon and Duke",Ops Delta,2024-09-14,2026-10-12,20305,22510,97,106,Delayed,Dashboard,45,Audit,758,2205,1.0927835051546393,No,Overrun
+PJT-1084,Mejia Inc,Ops Gamma,2024-09-15,2025-01-25,12692,18654,100,113,Completed,Process Map,21,Operations Design,132,5962,1.13,No,Overrun
+PJT-1271,Fowler-Boyd,Ops Alpha,2024-09-16,2024-10-11,13256,18375,93,111,Cancelled,Report,30,Strategy,25,5119,1.1935483870967742,Yes,Overrun
+PJT-1834,Gardner LLC,Ops Delta,2024-09-19,2026-11-23,16077,18488,148,184,Delayed,Training Deck,14,Operations Design,795,2411,1.2432432432432432,No,Overrun
+PJT-1391,Murray-Stafford,Ops Beta,2024-09-22,2024-11-25,20258,18818,106,92,Completed,Report,21,Audit,64,-1440,0.8679245283018868,No,On Budget
+PJT-1719,"Jackson, Beltran and Houston",Ops Alpha,2024-09-25,2025-02-13,15998,13195,65,59,Completed,Report,45,Tech Advisory,141,-2803,0.9076923076923076,No,On Budget
+PJT-1694,Bailey-Neal,Ops Beta,2024-09-25,2025-01-25,14490,18319,49,37,Completed,Dashboard,60,Operations Design,122,3829,0.7551020408163264,No,Overrun
+PJT-1024,Washington LLC,Ops Delta,2024-09-27,2025-01-19,24997,22028,66,76,Completed,Training Deck,30,Audit,114,-2969,1.1515151515151516,No,On Budget
+PJT-1404,"Fisher, Williams and Daniels",Ops Beta,2024-09-28,2025-02-07,22563,28427,103,100,Completed,Process Map,21,Strategy,132,5864,0.970873786407767,No,Overrun
+PJT-1875,Walker-Parker,Ops Beta,2024-09-28,2025-01-25,18645,19473,113,100,Completed,Process Map,45,Audit,119,828,0.8849557522123894,No,Overrun
+PJT-1180,"Mckenzie, Buchanan and West",Ops Alpha,2024-09-28,2024-11-23,9565,14318,69,101,Completed,Report,45,Tech Advisory,56,4753,1.463768115942029,No,Overrun
+PJT-1982,Macias and Sons,Ops Beta,2024-09-29,2025-01-19,23513,29145,154,149,Completed,Dashboard,14,Operations Design,112,5632,0.9675324675324676,No,Overrun
+PJT-1587,Jackson-Hobbs,Ops Beta,2024-09-30,2025-02-06,14014,12373,102,142,Completed,Report,60,Strategy,129,-1641,1.392156862745098,No,On Budget
+PJT-1243,Harper-Jordan,Ops Beta,2024-09-30,2024-12-11,16388,16123,54,53,Completed,Training Deck,30,Audit,72,-265,0.9814814814814816,No,On Budget
+PJT-1905,Russell-Wheeler,Ops Alpha,2024-10-01,2024-11-09,11862,10686,113,109,Completed,Training Deck,30,Strategy,39,-1176,0.9646017699115044,No,On Budget
+PJT-1756,Carroll Inc,Ops Delta,2024-10-01,2024-11-09,5422,2577,147,147,Completed,Process Map,60,Operations Design,39,-2845,1.0,Yes,On Budget
+PJT-1861,Davis PLC,Ops Alpha,2024-10-02,2025-02-17,15636,18231,68,59,Completed,Report,21,Operations Design,138,2595,0.8676470588235294,No,Overrun
+PJT-1789,"Reyes, Castaneda and Buck",Ops Alpha,2024-10-03,2024-11-14,16852,22327,111,124,Completed,Process Map,21,Operations Design,42,5475,1.117117117117117,No,Overrun
+PJT-1366,Liu-Thomas,Ops Delta,2024-10-03,2025-03-07,13729,16006,90,103,Completed,Dashboard,14,Operations Design,155,2277,1.1444444444444444,No,Overrun
+PJT-1527,"Gordon, Castro and Smith",Ops Delta,2024-10-03,2025-03-20,20462,24596,119,104,Completed,Dashboard,21,Strategy,168,4134,0.8739495798319327,No,Overrun
+PJT-1699,"Matthews, Bishop and Pham",Ops Gamma,2024-10-04,2025-03-12,21812,23298,156,193,Completed,Dashboard,45,Tech Advisory,159,1486,1.2371794871794872,No,Overrun
+PJT-1192,"Davis, Flores and Ramos",Ops Beta,2024-10-04,2025-02-15,19112,17006,80,61,Completed,Report,14,Audit,134,-2106,0.7625,No,On Budget
+PJT-1101,Jacobs-Nicholson,Ops Alpha,2024-10-06,2025-01-30,8159,12057,50,43,Completed,Process Map,60,Strategy,116,3898,0.86,No,Overrun
+PJT-1194,"Lawrence, Wyatt and Smith",Ops Delta,2024-10-07,2026-09-03,20472,20949,50,71,Delayed,Report,14,Tech Advisory,696,477,1.42,No,Overrun
+PJT-1284,Rhodes-Gordon,Ops Delta,2024-10-08,2026-03-07,18124,20893,71,105,Delayed,Report,45,Strategy,515,2769,1.4788732394366195,No,Overrun
+PJT-1014,Robinson-Miller,Ops Gamma,2024-10-09,2024-10-04,17099,19319,93,107,Cancelled,Report,21,Tech Advisory,-5,2220,1.1505376344086022,Yes,Overrun
+PJT-1739,Kemp Ltd,Ops Delta,2024-10-10,2024-11-17,14567,13488,93,91,Completed,Training Deck,30,Tech Advisory,38,-1079,0.978494623655914,No,On Budget
+PJT-1000,"Peterson, King and Andrade",Ops Gamma,2024-10-12,2025-03-16,7373,13152,123,106,Completed,Report,45,Strategy,155,5779,0.8617886178861788,No,Overrun
+PJT-1041,Cordova-Stewart,Ops Alpha,2024-10-12,2025-12-17,10949,12379,45,82,In Progress,Process Map,30,Operations Design,431,1430,1.8222222222222224,No,Overrun
+PJT-1825,Owens-Wood,Ops Gamma,2024-10-13,2025-03-12,19766,18883,127,146,Completed,Training Deck,21,Audit,150,-883,1.1496062992125984,No,On Budget
+PJT-1175,"Rogers, Willis and Mckenzie",Ops Beta,2024-10-13,2025-02-26,20889,24909,81,91,Completed,Report,30,Operations Design,136,4020,1.123456790123457,No,Overrun
+PJT-1772,"Williams, Taylor and Patterson",Ops Beta,2024-10-13,2024-12-05,24092,26570,78,71,Completed,Process Map,21,Operations Design,53,2478,0.9102564102564102,No,Overrun
+PJT-1533,Robinson-Brown,Ops Alpha,2024-10-14,2026-07-25,21606,27146,55,85,Delayed,Process Map,30,Operations Design,649,5540,1.5454545454545454,No,Overrun
+PJT-1143,Ortiz LLC,Ops Alpha,2024-10-14,2026-05-31,23688,25730,132,126,In Progress,Process Map,45,Audit,594,2042,0.9545454545454544,No,Overrun
+PJT-1098,"Rodriguez, Lopez and Stone",Ops Beta,2024-10-15,2025-03-26,14939,14418,41,72,Completed,Training Deck,21,Operations Design,162,-521,1.7560975609756098,No,On Budget
+PJT-1029,"Edwards, Jones and Coleman",Ops Beta,2024-10-15,2025-03-09,14599,19810,72,65,Completed,Training Deck,14,Operations Design,145,5211,0.9027777777777776,No,Overrun
+PJT-1031,"Morrison, Smith and Simpson",Ops Beta,2024-10-15,2025-02-22,19422,19422,42,77,Completed,Dashboard,60,Strategy,130,0,1.8333333333333333,No,On Budget
+PJT-1958,Rogers-Murphy,Ops Alpha,2024-10-15,2025-01-07,17817,15428,80,120,Completed,Report,45,Tech Advisory,84,-2389,1.5,No,On Budget
+PJT-1233,Smith-Hernandez,Ops Beta,2024-10-16,2025-01-13,10501,9183,119,110,Completed,Report,21,Audit,89,-1318,0.9243697478991596,No,On Budget
+PJT-1422,"Delgado, Cole and Cooper",Ops Gamma,2024-10-18,2026-10-28,12346,15105,86,76,Delayed,Process Map,21,Operations Design,740,2759,0.8837209302325582,No,Overrun
+PJT-1722,Moore and Sons,Ops Delta,2024-10-18,2024-12-30,21535,18942,133,140,Completed,Process Map,45,Operations Design,73,-2593,1.0526315789473684,No,On Budget
+PJT-1645,Bowers and Sons,Ops Alpha,2024-10-20,2025-11-20,13820,18510,143,142,In Progress,Process Map,60,Tech Advisory,396,4690,0.993006993006993,No,Overrun
+PJT-1136,"Sosa, Fischer and Mitchell",Ops Beta,2024-10-20,2025-02-23,22417,19830,45,28,Completed,Dashboard,14,Strategy,126,-2587,0.6222222222222222,No,On Budget
+PJT-1227,"Jones, Esparza and Tyler",Ops Beta,2024-10-20,2026-05-13,7864,12981,116,101,In Progress,Dashboard,21,Strategy,570,5117,0.8706896551724138,No,Overrun
+PJT-1673,"King, Burns and Morales",Ops Beta,2024-10-20,2025-01-30,11328,15531,115,129,Completed,Process Map,45,Audit,102,4203,1.1217391304347826,No,Overrun
+PJT-1858,Miles-Walton,Ops Gamma,2024-10-20,2025-01-09,19477,16546,138,122,Completed,Report,14,Tech Advisory,81,-2931,0.8840579710144927,No,On Budget
+PJT-1132,"Glenn, Thompson and Delgado",Ops Delta,2024-10-21,2025-03-13,5730,3621,123,105,Completed,Training Deck,60,Operations Design,143,-2109,0.8536585365853658,No,On Budget
+PJT-1936,Rodriguez LLC,Ops Gamma,2024-10-21,2025-03-06,15701,16163,154,168,Completed,Report,30,Tech Advisory,136,462,1.0909090909090908,No,Overrun
+PJT-1910,Massey PLC,Ops Alpha,2024-10-24,2025-02-15,13554,15700,151,163,Completed,Process Map,14,Tech Advisory,114,2146,1.0794701986754969,No,Overrun
+PJT-1597,Hurst LLC,Ops Delta,2024-10-25,2025-02-16,11954,10565,149,157,Completed,Process Map,60,Operations Design,114,-1389,1.0536912751677852,No,On Budget
+PJT-1752,Diaz Group,Ops Beta,2024-10-26,2026-06-28,9640,11959,86,70,In Progress,Dashboard,30,Audit,610,2319,0.813953488372093,No,Overrun
+PJT-1267,Rivas Group,Ops Delta,2024-10-26,2026-05-02,7035,4239,95,126,In Progress,Training Deck,60,Strategy,553,-2796,1.326315789473684,No,On Budget
+PJT-1512,"Bennett, Roy and Smith",Ops Alpha,2024-10-30,2025-03-08,10948,12136,113,117,Completed,Process Map,30,Operations Design,129,1188,1.0353982300884956,No,Overrun
+PJT-1543,"Whitaker, Campbell and Black",Ops Gamma,2024-10-30,2025-10-23,16193,16265,133,160,In Progress,Report,21,Audit,358,72,1.2030075187969924,No,Overrun
+PJT-1886,"Douglas, Baker and Keller",Ops Gamma,2024-10-31,2025-03-03,15509,19261,139,139,Completed,Report,30,Strategy,123,3752,1.0,No,Overrun
+PJT-1449,Daniels-Rodriguez,Ops Delta,2024-10-31,2024-12-02,7933,6774,120,117,Completed,Process Map,14,Strategy,32,-1159,0.975,No,On Budget
+PJT-1780,"Moody, Anderson and Perez",Ops Beta,2024-11-01,2025-02-23,20948,24719,74,62,Completed,Report,60,Tech Advisory,114,3771,0.8378378378378378,No,Overrun
+PJT-1863,Thomas Inc,Ops Delta,2024-11-02,2025-04-01,12610,14677,129,168,Completed,Training Deck,45,Tech Advisory,150,2067,1.3023255813953487,No,Overrun
+PJT-1178,Davis-Malone,Ops Beta,2024-11-03,2026-04-04,11833,15427,140,129,In Progress,Dashboard,30,Audit,517,3594,0.9214285714285712,No,Overrun
+PJT-1555,Pacheco-Thompson,Ops Gamma,2024-11-04,2025-04-29,24784,22730,52,46,Completed,Process Map,30,Strategy,176,-2054,0.8846153846153845,No,On Budget
+PJT-1734,"Brewer, Foster and Jones",Ops Gamma,2024-11-05,2024-12-17,17189,16679,63,51,Completed,Report,60,Audit,42,-510,0.8095238095238095,Yes,On Budget
+PJT-1968,Case-Carpenter,Ops Alpha,2024-11-05,2025-11-20,18494,18507,99,90,In Progress,Report,45,Tech Advisory,380,13,0.909090909090909,No,Overrun
+PJT-1214,Best Ltd,Ops Alpha,2024-11-05,2026-05-17,23115,20570,47,84,In Progress,Report,30,Operations Design,558,-2545,1.7872340425531914,No,On Budget
+PJT-1741,Hicks-Meyer,Ops Gamma,2024-11-07,2026-02-07,12590,17814,90,76,In Progress,Dashboard,30,Tech Advisory,457,5224,0.8444444444444444,No,Overrun
+PJT-1609,Young Ltd,Ops Delta,2024-11-08,2026-07-06,19009,24714,43,26,In Progress,Dashboard,14,Operations Design,605,5705,0.6046511627906976,No,Overrun
+PJT-1637,Grimes-Perez,Ops Beta,2024-11-10,2025-04-21,16541,18143,131,121,Completed,Dashboard,21,Operations Design,162,1602,0.9236641221374045,No,Overrun
+PJT-1582,Wagner-Green,Ops Beta,2024-11-10,2024-12-12,6931,11230,141,143,Completed,Report,21,Tech Advisory,32,4299,1.0141843971631206,No,Overrun
+PJT-1246,Gonzalez PLC,Ops Beta,2024-11-14,2024-12-17,22957,24932,98,135,Completed,Process Map,30,Operations Design,33,1975,1.3775510204081634,No,Overrun
+PJT-1641,Yoder-Lee,Ops Beta,2024-11-14,2025-01-13,12593,14406,126,142,Completed,Dashboard,60,Strategy,60,1813,1.126984126984127,Yes,Overrun
+PJT-1060,Webb Group,Ops Delta,2024-11-14,2025-03-11,14414,12179,49,59,Completed,Dashboard,45,Audit,117,-2235,1.2040816326530612,No,On Budget
+PJT-1517,Adams Ltd,Ops Alpha,2024-11-16,2024-12-23,15880,21775,98,138,Completed,Process Map,60,Operations Design,37,5895,1.4081632653061225,Yes,Overrun
+PJT-1634,"Brown, Reynolds and Brennan",Ops Gamma,2024-11-16,2025-02-17,16198,19106,110,93,Completed,Process Map,30,Operations Design,93,2908,0.8454545454545453,No,Overrun
+PJT-1318,Nash-Gutierrez,Ops Alpha,2024-11-17,2026-07-23,22984,25347,52,54,In Progress,Report,30,Audit,613,2363,1.0384615384615383,No,Overrun
+PJT-1220,"Silva, Barrett and Lee",Ops Gamma,2024-11-20,2025-05-07,19790,19160,63,88,Completed,Dashboard,14,Operations Design,168,-630,1.3968253968253967,No,On Budget
+PJT-1210,Guzman-Elliott,Ops Gamma,2024-11-23,2025-04-26,19642,18786,52,92,Completed,Report,45,Operations Design,154,-856,1.7692307692307692,No,On Budget
+PJT-1998,Dunn Group,Ops Beta,2024-11-24,2024-12-27,20565,18876,70,108,Completed,Report,14,Audit,33,-1689,1.5428571428571427,No,On Budget
+PJT-1133,"Clark, Norton and Harris",Ops Alpha,2024-11-25,2025-03-04,18540,20474,108,102,Completed,Dashboard,30,Operations Design,99,1934,0.9444444444444444,No,Overrun
+PJT-1939,"Valdez, Peters and Wade",Ops Gamma,2024-11-26,2026-05-18,23275,23197,99,131,Delayed,Report,60,Operations Design,538,-78,1.323232323232323,No,On Budget
+PJT-1043,"Jones, Ritter and Mcintyre",Ops Alpha,2024-11-27,2025-02-18,13812,11087,154,138,Completed,Training Deck,45,Audit,83,-2725,0.896103896103896,No,On Budget
+PJT-1650,"Macias, Cantrell and Mcbride",Ops Gamma,2024-11-27,2026-04-21,17698,20559,68,104,In Progress,Training Deck,21,Operations Design,510,2861,1.5294117647058822,No,Overrun
+PJT-1378,"Carpenter, Lewis and Guzman",Ops Delta,2024-11-27,2025-05-25,5838,4604,93,104,Completed,Process Map,60,Tech Advisory,179,-1234,1.118279569892473,No,On Budget
+PJT-1770,Guzman-Campbell,Ops Delta,2024-11-28,2025-02-10,12557,16523,64,86,Completed,Process Map,14,Strategy,74,3966,1.34375,No,Overrun
+PJT-1951,Colon-Sims,Ops Alpha,2024-11-29,2025-04-02,17226,19321,139,123,Completed,Training Deck,45,Audit,124,2095,0.8848920863309353,No,Overrun
+PJT-1899,"French, Lewis and Alvarado",Ops Gamma,2024-11-29,2025-05-27,20831,19387,138,157,Completed,Report,14,Tech Advisory,179,-1444,1.1376811594202898,No,On Budget
+PJT-1377,Stevens-Ramos,Ops Beta,2024-11-29,2026-12-17,11656,14053,48,70,Delayed,Report,30,Tech Advisory,748,2397,1.4583333333333333,No,Overrun
+PJT-1816,"Dunn, Tran and Morgan",Ops Delta,2024-11-29,2025-03-22,23760,22686,110,140,Completed,Report,60,Strategy,113,-1074,1.2727272727272727,No,On Budget
+PJT-1683,"Smith, Bowers and Garcia",Ops Alpha,2024-11-30,2025-11-30,11312,16012,120,110,In Progress,Training Deck,45,Tech Advisory,365,4700,0.9166666666666666,No,Overrun
+PJT-1094,Evans Inc,Ops Gamma,2024-11-30,2025-01-08,16935,21709,64,64,Completed,Process Map,45,Strategy,39,4774,1.0,Yes,Overrun
+PJT-1135,"Garcia, Collins and Bridges",Ops Gamma,2024-12-01,2025-03-08,23426,26165,41,24,Completed,Process Map,30,Tech Advisory,97,2739,0.5853658536585366,No,Overrun
+PJT-1815,James-Roberts,Ops Delta,2024-12-01,2025-02-27,12868,16483,81,96,Completed,Report,60,Operations Design,88,3615,1.1851851851851851,No,Overrun
+PJT-1929,"Tran, Todd and Adams",Ops Delta,2024-12-01,2025-05-21,7361,10416,105,143,Completed,Dashboard,30,Operations Design,171,3055,1.361904761904762,No,Overrun
+PJT-1054,"Wagner, Wheeler and James",Ops Gamma,2024-12-01,2025-02-04,6365,9819,91,108,Completed,Training Deck,21,Strategy,65,3454,1.1868131868131868,No,Overrun
+PJT-1018,Sullivan PLC,Ops Gamma,2024-12-02,2025-05-03,20993,25627,54,88,Completed,Training Deck,14,Audit,152,4634,1.6296296296296295,No,Overrun
+PJT-1428,Kennedy-Lane,Ops Gamma,2024-12-02,2025-05-27,13895,13262,40,80,Completed,Report,21,Tech Advisory,176,-633,2.0,No,On Budget
+PJT-1442,"Reyes, Harper and Farley",Ops Delta,2024-12-03,2025-05-30,9340,8816,133,130,Completed,Dashboard,60,Audit,178,-524,0.9774436090225564,No,On Budget
+PJT-1490,Alvarado-Andrews,Ops Delta,2024-12-04,2026-02-14,12176,15470,123,115,Delayed,Dashboard,21,Tech Advisory,437,3294,0.934959349593496,No,Overrun
+PJT-1157,Vaughan-Tanner,Ops Delta,2024-12-05,2025-02-01,19378,20592,61,70,Completed,Dashboard,30,Operations Design,58,1214,1.147540983606557,No,Overrun
+PJT-1707,"Spence, Schwartz and Wood",Ops Beta,2024-12-06,2025-05-23,15783,17511,68,102,Completed,Training Deck,60,Strategy,168,1728,1.5,No,Overrun
+PJT-1560,Miller PLC,Ops Delta,2024-12-07,2025-03-28,24796,26318,128,124,Completed,Dashboard,60,Tech Advisory,111,1522,0.96875,No,Overrun
+PJT-1174,Valdez LLC,Ops Beta,2024-12-08,2025-01-19,18962,19007,127,123,Completed,Training Deck,45,Operations Design,42,45,0.968503937007874,Yes,Overrun
+PJT-1427,Ball-Gomez,Ops Alpha,2024-12-09,2026-01-19,21793,21288,97,96,In Progress,Process Map,45,Audit,406,-505,0.9896907216494844,No,On Budget
+PJT-1778,"Summers, Solomon and Reynolds",Ops Alpha,2024-12-09,2025-02-27,24497,25644,96,136,Completed,Report,45,Tech Advisory,80,1147,1.4166666666666667,No,Overrun
+PJT-1203,Allen PLC,Ops Beta,2024-12-10,2025-03-06,22951,28142,75,109,Completed,Report,21,Tech Advisory,86,5191,1.4533333333333334,No,Overrun
+PJT-1572,"Anderson, Davis and Kemp",Ops Beta,2024-12-11,2026-02-17,5876,8171,57,94,In Progress,Process Map,14,Tech Advisory,433,2295,1.649122807017544,No,Overrun
+PJT-1177,Mcguire-Jones,Ops Alpha,2024-12-11,2025-04-12,14600,15696,49,70,Completed,Dashboard,21,Strategy,122,1096,1.4285714285714286,No,Overrun
+PJT-1006,"Hernandez, Hickman and Moore",Ops Alpha,2024-12-13,2025-02-09,16255,20608,107,118,Completed,Report,30,Audit,58,4353,1.102803738317757,No,Overrun
+PJT-1805,Watson-Wilson,Ops Gamma,2024-12-14,2025-04-09,23541,22400,129,156,Completed,Report,14,Strategy,116,-1141,1.2093023255813953,No,On Budget
+PJT-1016,Cook-Walker,Ops Delta,2024-12-14,2025-01-19,6722,5399,83,101,Completed,Dashboard,14,Audit,36,-1323,1.216867469879518,No,On Budget
+PJT-1892,"Kennedy, Rodriguez and Castillo",Ops Alpha,2024-12-15,2025-04-18,9937,15071,72,106,Completed,Dashboard,30,Strategy,124,5134,1.4722222222222223,No,Overrun
+PJT-1509,"York, Rivera and Martinez",Ops Beta,2024-12-16,2024-12-29,19273,17978,52,35,Cancelled,Training Deck,45,Audit,13,-1295,0.6730769230769231,Yes,On Budget
+PJT-1656,Dorsey-Fleming,Ops Gamma,2024-12-16,2025-04-28,20839,19662,57,82,Completed,Training Deck,60,Operations Design,133,-1177,1.4385964912280702,No,On Budget
+PJT-1807,Oliver-Johnson,Ops Delta,2024-12-17,2026-04-22,8842,12356,72,106,In Progress,Training Deck,30,Operations Design,491,3514,1.4722222222222223,No,Overrun
+PJT-1731,"Cox, Jimenez and Ware",Ops Alpha,2024-12-17,2025-01-18,20964,19942,136,125,Completed,Dashboard,60,Operations Design,32,-1022,0.9191176470588234,Yes,On Budget
+PJT-1021,Long-Stout,Ops Beta,2024-12-17,2025-05-08,21472,23873,108,122,Completed,Dashboard,21,Strategy,142,2401,1.1296296296296295,No,Overrun
+PJT-1221,"Freeman, Gordon and Owen",Ops Delta,2024-12-20,2025-02-21,13883,15741,59,40,Completed,Dashboard,21,Operations Design,63,1858,0.6779661016949152,No,Overrun
+PJT-1832,White Ltd,Ops Delta,2024-12-21,2025-02-02,18148,15804,149,147,Completed,Training Deck,45,Strategy,43,-2344,0.9865771812080536,Yes,On Budget
+PJT-1559,Scott-Dickerson,Ops Alpha,2024-12-21,2025-06-16,10060,10556,105,114,Completed,Process Map,21,Audit,177,496,1.0857142857142856,No,Overrun
+PJT-1059,Fields PLC,Ops Alpha,2024-12-21,2026-04-08,13701,14547,143,127,In Progress,Dashboard,30,Strategy,473,846,0.8881118881118881,No,Overrun
+PJT-1716,Bryant Group,Ops Delta,2024-12-21,2025-06-07,10717,15024,144,127,Completed,Process Map,21,Audit,168,4307,0.8819444444444444,No,Overrun
+PJT-1885,Lewis Ltd,Ops Gamma,2024-12-22,2025-03-27,9376,13890,89,108,Completed,Report,30,Operations Design,95,4514,1.2134831460674158,No,Overrun
+PJT-1327,Hall PLC,Ops Gamma,2024-12-23,2026-10-08,9557,7115,107,124,Delayed,Report,60,Strategy,654,-2442,1.158878504672897,No,On Budget
+PJT-1053,Cohen-Williamson,Ops Delta,2024-12-24,2025-04-07,11585,12651,75,87,Completed,Report,45,Audit,104,1066,1.16,No,Overrun
+PJT-1750,"Mccann, Jones and Bryant",Ops Beta,2024-12-26,2025-03-04,7578,8108,78,108,Completed,Training Deck,30,Tech Advisory,68,530,1.3846153846153846,No,Overrun
+PJT-1773,"Hughes, Hurley and Quinn",Ops Delta,2024-12-26,2025-05-25,21001,21282,42,53,Completed,Report,30,Tech Advisory,150,281,1.261904761904762,No,Overrun
+PJT-1323,Giles-Robinson,Ops Beta,2024-12-27,2025-02-15,21940,20183,69,104,Completed,Dashboard,45,Operations Design,50,-1757,1.5072463768115942,No,On Budget
+PJT-1646,"Vargas, Jackson and Clark",Ops Alpha,2024-12-29,2026-04-19,24628,24498,99,93,In Progress,Process Map,45,Tech Advisory,476,-130,0.9393939393939394,No,On Budget
+PJT-1171,Carter-Santiago,Ops Alpha,2024-12-30,2024-12-03,22271,22857,134,139,Cancelled,Process Map,30,Tech Advisory,-27,586,1.037313432835821,Yes,Overrun
+PJT-1674,"Randolph, Jones and May",Ops Alpha,2024-12-31,2025-06-21,23676,22345,44,80,Completed,Dashboard,45,Operations Design,172,-1331,1.818181818181818,No,On Budget
+PJT-1853,"Smith, Christian and Pitts",Ops Beta,2024-12-31,2025-12-27,9140,9454,160,180,In Progress,Training Deck,60,Tech Advisory,361,314,1.125,No,Overrun
+PJT-1371,Campbell-Chambers,Ops Delta,2025-01-01,2026-07-12,19723,24560,128,115,In Progress,Dashboard,45,Strategy,557,4837,0.8984375,No,Overrun
+PJT-1039,"Holmes, Huerta and Little",Ops Gamma,2025-01-01,2025-06-11,5638,8175,132,135,Completed,Process Map,14,Audit,161,2537,1.0227272727272727,No,Overrun
+PJT-1103,Flores LLC,Ops Gamma,2025-01-02,2025-03-16,13324,14589,74,77,Completed,Dashboard,60,Strategy,73,1265,1.0405405405405406,No,Overrun
+PJT-1090,Oneal and Sons,Ops Alpha,2025-01-02,2025-05-09,6970,6986,93,76,Completed,Training Deck,21,Audit,127,16,0.8172043010752688,No,Overrun
+PJT-1806,Brooks-Rowland,Ops Gamma,2025-01-03,2025-02-18,24193,28233,145,165,Completed,Process Map,14,Operations Design,46,4040,1.137931034482759,No,Overrun
+PJT-1255,Carrillo Ltd,Ops Delta,2025-01-04,2025-02-28,9751,13888,108,107,Completed,Dashboard,21,Audit,55,4137,0.9907407407407408,No,Overrun
+PJT-1348,Brooks LLC,Ops Alpha,2025-01-04,2025-03-29,16491,14473,126,161,Completed,Process Map,45,Tech Advisory,84,-2018,1.2777777777777777,No,On Budget
+PJT-1901,Zuniga PLC,Ops Gamma,2025-01-06,2025-06-22,9097,14934,144,157,Completed,Process Map,14,Tech Advisory,167,5837,1.0902777777777777,No,Overrun
+PJT-1746,"Malone, Clark and Murray",Ops Beta,2025-01-06,2025-06-07,15163,18310,121,115,Completed,Training Deck,14,Tech Advisory,152,3147,0.950413223140496,No,Overrun
+PJT-1376,"Jones, Duffy and Cox",Ops Alpha,2025-01-08,2025-06-07,24904,26111,95,116,Completed,Process Map,45,Strategy,150,1207,1.2210526315789474,No,Overrun
+PJT-1487,Manning-Walsh,Ops Beta,2025-01-09,2025-05-09,6875,10150,101,87,Completed,Report,21,Strategy,120,3275,0.8613861386138613,No,Overrun
+PJT-1615,Mosley-Arellano,Ops Gamma,2025-01-09,2025-03-07,18880,20934,123,108,Completed,Process Map,30,Strategy,57,2054,0.8780487804878048,No,Overrun
+PJT-1283,Johnson-Johnson,Ops Gamma,2025-01-10,2025-02-14,9330,10860,139,159,Completed,Training Deck,45,Operations Design,35,1530,1.1438848920863307,Yes,Overrun
+PJT-1931,Lloyd Group,Ops Alpha,2025-01-11,2025-03-12,7523,8889,86,101,Completed,Process Map,30,Audit,60,1366,1.1744186046511629,No,Overrun
+PJT-1833,Morgan-Frederick,Ops Alpha,2025-01-12,2025-06-08,17098,15920,69,66,Completed,Training Deck,21,Operations Design,147,-1178,0.9565217391304348,No,On Budget
+PJT-1381,Price and Sons,Ops Alpha,2025-01-13,2025-06-22,5507,4173,113,145,Completed,Dashboard,14,Tech Advisory,160,-1334,1.2831858407079646,No,On Budget
+PJT-1207,Boyd-Shaw,Ops Beta,2025-01-13,2026-04-27,16760,20354,113,129,In Progress,Dashboard,30,Strategy,469,3594,1.1415929203539823,No,Overrun
+PJT-1626,Jones-Foster,Ops Gamma,2025-01-13,2025-06-16,5117,4280,96,87,Completed,Process Map,45,Strategy,154,-837,0.90625,No,On Budget
+PJT-1763,"Green, Fitzgerald and Berry",Ops Gamma,2025-01-14,2025-06-06,13248,18685,52,51,Completed,Process Map,21,Operations Design,143,5437,0.9807692307692308,No,Overrun
+PJT-1812,York Ltd,Ops Beta,2025-01-16,2026-01-21,5604,7813,146,131,In Progress,Report,30,Audit,370,2209,0.8972602739726027,No,Overrun
+PJT-1270,Miller-Yang,Ops Alpha,2025-01-17,2026-10-12,6441,6052,71,65,Delayed,Dashboard,21,Operations Design,633,-389,0.9154929577464788,No,On Budget
+PJT-1374,Ruiz PLC,Ops Gamma,2025-01-17,2025-07-15,19354,17850,73,106,Completed,Process Map,21,Audit,179,-1504,1.452054794520548,No,On Budget
+PJT-1898,"Sullivan, Hardy and Collins",Ops Beta,2025-01-17,2026-04-19,21960,25166,98,98,In Progress,Dashboard,30,Strategy,457,3206,1.0,No,Overrun
+PJT-1071,Davis-Jackson,Ops Delta,2025-01-18,2026-06-06,7640,5450,66,92,Delayed,Process Map,60,Tech Advisory,504,-2190,1.393939393939394,No,On Budget
+PJT-1168,Dixon-Fleming,Ops Beta,2025-01-18,2025-02-24,17121,22668,42,62,Completed,Process Map,60,Strategy,37,5547,1.4761904761904765,Yes,Overrun
+PJT-1605,Crosby-Johnson,Ops Alpha,2025-01-19,2025-06-02,24025,21054,64,87,Completed,Process Map,14,Audit,134,-2971,1.359375,No,On Budget
+PJT-1744,"Rodriguez, Davis and Hill",Ops Delta,2025-01-20,2026-07-09,13321,18517,57,48,Delayed,Process Map,60,Audit,535,5196,0.8421052631578946,No,Overrun
+PJT-1728,Hill Inc,Ops Beta,2025-01-20,2026-01-27,16340,15855,153,157,In Progress,Dashboard,60,Operations Design,372,-485,1.026143790849673,No,On Budget
+PJT-1808,"Acosta, Rodriguez and Freeman",Ops Alpha,2025-01-21,2025-05-17,15615,17236,122,147,Completed,Report,60,Strategy,116,1621,1.2049180327868851,No,Overrun
+PJT-1007,"Hall, Rodriguez and Anderson",Ops Delta,2025-01-22,2025-07-15,21022,24931,59,98,Completed,Report,30,Operations Design,174,3909,1.6610169491525424,No,Overrun
+PJT-1665,"Finley, Morrow and Ray",Ops Gamma,2025-01-22,2025-01-07,12119,16324,68,54,Cancelled,Training Deck,14,Tech Advisory,-15,4205,0.7941176470588234,Yes,Overrun
+PJT-1889,"Pearson, Kelly and Blevins",Ops Delta,2025-01-22,2025-04-15,21539,24581,76,80,Completed,Dashboard,45,Strategy,83,3042,1.0526315789473684,No,Overrun
+PJT-1211,Cain LLC,Ops Beta,2025-01-25,2025-07-13,6671,4241,50,31,Completed,Process Map,45,Tech Advisory,169,-2430,0.62,No,On Budget
+PJT-1193,Cruz-Adkins,Ops Delta,2025-01-26,2025-04-05,5463,8805,97,81,Completed,Dashboard,45,Tech Advisory,69,3342,0.8350515463917526,No,Overrun
+PJT-1747,"White, Ramirez and Flores",Ops Delta,2025-01-30,2025-03-02,7255,9309,53,47,Completed,Process Map,45,Tech Advisory,31,2054,0.8867924528301887,Yes,Overrun
+PJT-1996,Miles Ltd,Ops Alpha,2025-01-30,2026-06-23,11284,13494,111,132,In Progress,Report,21,Audit,509,2210,1.1891891891891893,No,Overrun
+PJT-1187,White Ltd,Ops Beta,2025-01-31,2025-07-24,15842,15992,141,128,Completed,Training Deck,45,Strategy,174,150,0.9078014184397162,No,Overrun
+PJT-1045,Diaz-Espinoza,Ops Beta,2025-02-01,2025-05-16,8586,8231,130,125,Completed,Dashboard,60,Strategy,104,-355,0.9615384615384616,No,On Budget
+PJT-1195,Wells-Stevens,Ops Alpha,2025-02-03,2025-07-11,12151,11139,149,134,Completed,Report,14,Operations Design,158,-1012,0.8993288590604027,No,On Budget
+PJT-1643,"Reyes, Lopez and Garcia",Ops Alpha,2025-02-03,2025-05-08,18646,21596,96,95,Completed,Dashboard,21,Audit,94,2950,0.9895833333333331,No,Overrun
+PJT-1141,Thomas-Harding,Ops Beta,2025-02-04,2026-06-27,13531,14399,41,31,In Progress,Dashboard,60,Strategy,508,868,0.7560975609756097,No,Overrun
+PJT-1010,Miller-Mendoza,Ops Delta,2025-02-04,2025-07-24,21177,19142,118,105,Completed,Training Deck,21,Strategy,170,-2035,0.8898305084745762,No,On Budget
+PJT-1423,Terry Group,Ops Delta,2025-02-04,2025-04-21,11207,10864,141,159,Completed,Report,60,Audit,76,-343,1.1276595744680853,No,On Budget
+PJT-1640,Ashley-Pope,Ops Beta,2025-02-05,2025-04-10,8737,10997,134,137,Completed,Report,14,Strategy,64,2260,1.0223880597014925,No,Overrun
+PJT-1954,"Leach, Henry and Woodard",Ops Delta,2025-02-05,2025-03-30,21163,22664,125,140,Completed,Training Deck,21,Tech Advisory,53,1501,1.12,No,Overrun
+PJT-1406,"Cruz, Knight and Goodman",Ops Beta,2025-02-06,2025-06-09,22524,27745,133,168,Completed,Report,21,Audit,123,5221,1.263157894736842,No,Overrun
+PJT-1456,"Hudson, Hendricks and Brown",Ops Alpha,2025-02-07,2025-03-30,9204,7987,100,137,Completed,Training Deck,30,Tech Advisory,51,-1217,1.37,No,On Budget
+PJT-1108,Wolf-Taylor,Ops Gamma,2025-02-07,2025-06-05,9632,7355,87,88,Completed,Training Deck,14,Audit,118,-2277,1.011494252873563,No,On Budget
+PJT-1476,Holt-Gordon,Ops Alpha,2025-02-08,2025-06-02,16691,19076,109,145,Completed,Dashboard,21,Operations Design,114,2385,1.3302752293577982,No,Overrun
+PJT-1845,Hernandez-Morton,Ops Alpha,2025-02-09,2025-07-12,12305,10923,53,47,Completed,Report,21,Operations Design,153,-1382,0.8867924528301887,No,On Budget
+PJT-1709,Gray-Carter,Ops Alpha,2025-02-09,2025-07-24,5795,4425,72,67,Completed,Process Map,45,Audit,165,-1370,0.9305555555555556,No,On Budget
+PJT-1732,"Patton, Ortiz and Good",Ops Beta,2025-02-10,2026-08-16,13463,12061,151,189,Delayed,Dashboard,14,Tech Advisory,552,-1402,1.2516556291390728,No,On Budget
+PJT-1983,Page-Dyer,Ops Alpha,2025-02-12,2025-07-04,5793,8108,82,101,Completed,Training Deck,21,Operations Design,142,2315,1.2317073170731707,No,Overrun
+PJT-1317,Ramos-Adams,Ops Gamma,2025-02-12,2025-06-04,9021,9941,145,141,Completed,Training Deck,14,Tech Advisory,112,920,0.9724137931034482,No,Overrun
+PJT-1347,Smith and Sons,Ops Delta,2025-02-12,2025-04-11,17747,22285,155,186,Completed,Report,30,Audit,58,4538,1.2,No,Overrun
+PJT-1749,Dixon and Sons,Ops Gamma,2025-02-12,2025-03-11,19623,17231,103,129,Cancelled,Dashboard,30,Audit,27,-2392,1.2524271844660195,Yes,On Budget
+PJT-1306,Rice Ltd,Ops Alpha,2025-02-13,2025-07-10,10776,10470,125,157,Completed,Report,14,Tech Advisory,147,-306,1.256,No,On Budget
+PJT-1412,Douglas Group,Ops Beta,2025-02-13,2026-03-04,12197,14621,66,58,In Progress,Report,21,Audit,384,2424,0.8787878787878787,No,Overrun
+PJT-1758,"White, Roberts and Weber",Ops Gamma,2025-02-15,2025-05-26,23851,21338,150,130,Completed,Process Map,14,Operations Design,100,-2513,0.8666666666666667,No,On Budget
+PJT-1049,"Banks, Clarke and Sanders",Ops Beta,2025-02-19,2025-02-06,9578,13208,65,98,Cancelled,Report,30,Strategy,-13,3630,1.5076923076923077,Yes,Overrun
+PJT-1614,"Mayer, Escobar and Morgan",Ops Beta,2025-02-22,2025-04-02,6232,6196,104,99,Completed,Training Deck,45,Audit,39,-36,0.9519230769230768,Yes,On Budget
+PJT-1083,Clark LLC,Ops Delta,2025-02-22,2025-07-24,5037,2208,141,159,Completed,Process Map,21,Operations Design,152,-2829,1.1276595744680853,No,On Budget
+PJT-1274,Villa Ltd,Ops Gamma,2025-02-23,2025-04-06,7144,6163,82,87,Completed,Training Deck,45,Strategy,42,-981,1.0609756097560976,Yes,On Budget
+PJT-1642,Freeman-Ramirez,Ops Delta,2025-02-24,2025-06-02,8974,6570,152,152,Completed,Report,60,Tech Advisory,98,-2404,1.0,No,On Budget
+PJT-1811,"Price, Smith and Grimes",Ops Alpha,2025-02-25,2025-07-17,20609,19834,105,117,Completed,Process Map,30,Tech Advisory,142,-775,1.1142857142857143,No,On Budget
+PJT-1918,"Fischer, Guerrero and Brown",Ops Beta,2025-02-26,2026-01-03,17483,16152,43,46,In Progress,Report,45,Audit,311,-1331,1.069767441860465,No,On Budget
+PJT-1472,Mcguire LLC,Ops Beta,2025-02-26,2026-12-27,23825,24279,98,104,Delayed,Report,45,Audit,669,454,1.0612244897959184,No,Overrun
+PJT-1460,"Martinez, Frazier and Osborne",Ops Delta,2025-02-27,2025-04-26,11699,14508,40,35,Completed,Report,21,Audit,58,2809,0.875,No,Overrun
+PJT-1236,Hall and Sons,Ops Alpha,2025-02-28,2026-01-28,22747,23473,153,141,Delayed,Dashboard,45,Tech Advisory,334,726,0.9215686274509804,No,Overrun
+PJT-1480,"Walker, Thomas and Adams",Ops Delta,2025-02-28,2025-05-05,14316,17720,128,168,Completed,Training Deck,21,Audit,66,3404,1.3125,No,Overrun
+PJT-1127,Taylor Inc,Ops Gamma,2025-02-28,2026-03-05,10283,11840,63,68,In Progress,Process Map,21,Strategy,370,1557,1.0793650793650793,No,Overrun
+PJT-1142,"Sawyer, Freeman and Santana",Ops Gamma,2025-03-01,2026-05-07,12837,16053,82,100,Delayed,Process Map,45,Tech Advisory,432,3216,1.2195121951219512,No,Overrun
+PJT-1462,Mckinney-Alvarez,Ops Beta,2025-03-02,2025-07-20,20386,25114,131,152,Completed,Report,21,Tech Advisory,140,4728,1.1603053435114503,No,Overrun
+PJT-1667,Fuentes-Gray,Ops Delta,2025-03-02,2025-05-07,18928,18951,137,126,Completed,Dashboard,60,Strategy,66,23,0.9197080291970802,No,Overrun
+PJT-1681,Hernandez Inc,Ops Delta,2025-03-06,2026-02-20,18359,18817,145,151,In Progress,Dashboard,21,Tech Advisory,351,458,1.0413793103448277,No,Overrun
+PJT-1799,Kelley LLC,Ops Gamma,2025-03-06,2026-03-20,19373,19857,77,73,Delayed,Dashboard,21,Strategy,379,484,0.948051948051948,No,Overrun
+PJT-1957,Burton-Jones,Ops Alpha,2025-03-07,2025-07-24,6051,11421,121,109,Completed,Process Map,21,Operations Design,139,5370,0.9008264462809916,No,Overrun
+PJT-1073,Sutton Ltd,Ops Gamma,2025-03-07,2026-03-11,13525,17180,134,161,In Progress,Training Deck,30,Tech Advisory,369,3655,1.2014925373134329,No,Overrun
+PJT-1281,"Garcia, Walton and Benjamin",Ops Beta,2025-03-08,2025-07-11,8570,6685,64,86,Completed,Training Deck,30,Operations Design,125,-1885,1.34375,No,On Budget
+PJT-1737,"Valencia, Nelson and Edwards",Ops Delta,2025-03-09,2025-04-20,6726,10430,71,80,Completed,Report,21,Audit,42,3704,1.1267605633802815,No,Overrun
+PJT-1355,"Walters, Tyler and Arias",Ops Alpha,2025-03-09,2025-03-17,17998,20497,122,160,Cancelled,Report,30,Strategy,8,2499,1.3114754098360657,Yes,Overrun
+PJT-1851,Smith PLC,Ops Delta,2025-03-09,2025-07-24,16322,18746,66,60,Completed,Training Deck,21,Audit,137,2424,0.909090909090909,No,Overrun
+PJT-1784,Garza Ltd,Ops Beta,2025-03-10,2025-05-26,15262,16005,82,76,Completed,Process Map,14,Strategy,77,743,0.926829268292683,No,Overrun
+PJT-1065,"Johnson, Ford and Riley",Ops Gamma,2025-03-10,2026-05-05,21670,23250,144,164,Delayed,Training Deck,60,Strategy,421,1580,1.1388888888888888,No,Overrun
+PJT-1197,Weeks-Lewis,Ops Delta,2025-03-12,2025-05-21,6047,3233,156,139,Completed,Report,30,Tech Advisory,70,-2814,0.891025641025641,No,On Budget
+PJT-1757,"Carter, Payne and Ball",Ops Gamma,2025-03-12,2025-07-24,12222,14115,113,138,Completed,Training Deck,21,Tech Advisory,134,1893,1.2212389380530972,No,Overrun
+PJT-1130,Nguyen-Harrison,Ops Beta,2025-03-12,2025-06-18,14711,20166,135,118,Completed,Training Deck,60,Audit,98,5455,0.8740740740740741,No,Overrun
+PJT-1991,Davis-Palmer,Ops Delta,2025-03-12,2025-02-15,22642,23176,106,118,Cancelled,Process Map,45,Strategy,-25,534,1.1132075471698113,Yes,Overrun
+PJT-1115,Johnson-Jones,Ops Beta,2025-03-12,2025-07-24,10629,8728,60,73,Completed,Process Map,30,Strategy,134,-1901,1.2166666666666666,No,On Budget
+PJT-1417,"Richmond, Weaver and Lewis",Ops Delta,2025-03-12,2025-07-24,18311,16738,145,149,Completed,Training Deck,30,Tech Advisory,134,-1573,1.0275862068965518,No,On Budget
+PJT-1791,Shields-Conner,Ops Delta,2025-03-13,2025-05-30,6209,7127,55,58,Completed,Dashboard,60,Audit,78,918,1.0545454545454545,No,Overrun
+PJT-1303,"Smith, Cruz and Mathis",Ops Delta,2025-03-13,2025-07-24,24042,22356,78,96,Completed,Dashboard,21,Strategy,133,-1686,1.2307692307692308,No,On Budget
+PJT-1295,Winters-Potts,Ops Beta,2025-03-14,2025-06-08,18307,18687,99,132,Completed,Training Deck,60,Audit,86,380,1.3333333333333333,No,Overrun
+PJT-1191,"Odonnell, Miller and Mcgee",Ops Delta,2025-03-15,2025-07-24,9544,11612,87,122,Completed,Training Deck,14,Operations Design,131,2068,1.4022988505747127,No,Overrun
+PJT-1358,Taylor-Powers,Ops Beta,2025-03-16,2025-04-14,22875,28078,58,78,Cancelled,Training Deck,60,Tech Advisory,29,5203,1.3448275862068966,Yes,Overrun
+PJT-1598,"Coleman, Boyle and Mitchell",Ops Alpha,2025-03-16,2025-02-22,20757,26440,123,132,Cancelled,Training Deck,21,Strategy,-22,5683,1.0731707317073171,Yes,Overrun
+PJT-1486,"Hunt, Davis and Burke",Ops Gamma,2025-03-16,2025-04-16,7380,5846,148,140,Completed,Training Deck,14,Operations Design,31,-1534,0.945945945945946,No,On Budget
+PJT-1822,Barajas-Daniels,Ops Delta,2025-03-16,2025-12-09,13165,11851,51,39,In Progress,Process Map,60,Audit,268,-1314,0.7647058823529411,No,On Budget
+PJT-1604,Moody-Valdez,Ops Delta,2025-03-17,2025-07-24,11742,17178,110,94,Completed,Report,21,Strategy,129,5436,0.8545454545454545,No,Overrun
+PJT-1593,Koch-Thompson,Ops Delta,2025-03-17,2025-07-16,6089,10376,144,156,Completed,Report,30,Audit,121,4287,1.0833333333333333,No,Overrun
+PJT-1569,"Brooks, King and Walter",Ops Gamma,2025-03-17,2025-07-24,20246,26222,122,111,Completed,Process Map,45,Operations Design,129,5976,0.9098360655737704,No,Overrun
+PJT-1937,Graham PLC,Ops Alpha,2025-03-18,2025-05-29,5462,5657,104,114,Completed,Dashboard,30,Audit,72,195,1.0961538461538465,No,Overrun
+PJT-1290,Harper-Hutchinson,Ops Delta,2025-03-18,2025-07-24,19836,25169,128,140,Completed,Dashboard,30,Tech Advisory,128,5333,1.09375,No,Overrun
+PJT-1426,Sullivan-Mendoza,Ops Gamma,2025-03-19,2025-07-24,6955,12116,160,173,Completed,Report,45,Audit,127,5161,1.08125,No,Overrun
+PJT-1296,"Sims, Johnson and Galvan",Ops Gamma,2025-03-20,2025-07-24,14203,16182,45,28,Completed,Training Deck,21,Tech Advisory,126,1979,0.6222222222222222,No,Overrun
+PJT-1804,Lee-Rivera,Ops Alpha,2025-03-20,2025-04-23,14726,19907,67,53,Completed,Dashboard,14,Operations Design,34,5181,0.7910447761194029,No,Overrun
+PJT-1304,"Johnson, Clark and Smith",Ops Beta,2025-03-20,2025-07-24,19401,24255,51,33,Completed,Training Deck,45,Audit,126,4854,0.6470588235294118,No,Overrun
+PJT-1535,Lee and Sons,Ops Gamma,2025-03-25,2025-05-06,17178,22943,138,163,Completed,Training Deck,45,Audit,42,5765,1.181159420289855,Yes,Overrun
+PJT-1907,Price Ltd,Ops Beta,2025-03-25,2025-07-12,8500,10230,50,77,Completed,Process Map,14,Tech Advisory,109,1730,1.54,No,Overrun
+PJT-1047,Brown-Bennett,Ops Gamma,2025-03-27,2025-07-17,5604,10888,44,24,Completed,Dashboard,30,Tech Advisory,112,5284,0.5454545454545454,No,Overrun
+PJT-1326,"Blankenship, Lee and Jackson",Ops Delta,2025-03-28,2025-06-18,9707,11174,120,109,Completed,Report,14,Operations Design,82,1467,0.9083333333333332,No,Overrun
+PJT-1534,Watkins-Williams,Ops Alpha,2025-03-29,2025-07-24,19329,24251,119,123,Completed,Dashboard,14,Tech Advisory,117,4922,1.0336134453781514,No,Overrun
+PJT-1781,Pineda Group,Ops Delta,2025-04-01,2025-07-24,24152,21844,53,64,Completed,Dashboard,60,Tech Advisory,114,-2308,1.2075471698113207,No,On Budget
+PJT-1429,"Davis, Sims and Roberts",Ops Beta,2025-04-02,2026-05-28,12921,14691,120,148,In Progress,Report,30,Tech Advisory,421,1770,1.2333333333333334,No,Overrun
+PJT-1647,Gordon-Williamson,Ops Beta,2025-04-02,2025-06-27,19431,17921,137,165,Completed,Dashboard,30,Audit,86,-1510,1.2043795620437956,No,On Budget
+PJT-1308,Gonzalez Group,Ops Delta,2025-04-03,2025-05-20,6966,9397,50,81,Completed,Training Deck,60,Tech Advisory,47,2431,1.62,Yes,Overrun
+PJT-1748,"Stanley, Armstrong and Ochoa",Ops Gamma,2025-04-03,2025-05-26,12859,18169,120,110,Completed,Process Map,45,Operations Design,53,5310,0.9166666666666666,No,Overrun
+PJT-1932,"Burton, Mitchell and Castillo",Ops Alpha,2025-04-04,2025-07-24,22520,20530,127,116,Completed,Training Deck,14,Strategy,111,-1990,0.9133858267716536,No,On Budget
+PJT-1106,Lewis Inc,Ops Delta,2025-04-04,2025-05-26,6322,8133,157,160,Completed,Report,45,Strategy,52,1811,1.0191082802547773,No,Overrun
+PJT-1346,"Peterson, Green and Thomas",Ops Gamma,2025-04-05,2025-06-17,10311,15969,151,178,Completed,Dashboard,21,Tech Advisory,73,5658,1.1788079470198676,No,Overrun
+PJT-1061,"Ingram, Velazquez and Butler",Ops Beta,2025-04-07,2025-07-15,14975,14161,123,150,Completed,Report,30,Tech Advisory,99,-814,1.2195121951219512,No,On Budget
+PJT-1367,Hunter-Hanna,Ops Gamma,2025-04-07,2025-05-05,20617,21241,106,123,Cancelled,Report,30,Operations Design,28,624,1.160377358490566,Yes,Overrun
+PJT-1218,"Wright, Allen and Lopez",Ops Beta,2025-04-09,2026-01-13,17225,16514,159,178,In Progress,Report,14,Tech Advisory,279,-711,1.119496855345912,No,On Budget
+PJT-1720,Jimenez Inc,Ops Delta,2025-04-10,2025-07-24,24197,27398,147,133,Completed,Report,30,Tech Advisory,105,3201,0.9047619047619048,No,Overrun
+PJT-1715,"Grant, Gross and Carpenter",Ops Beta,2025-04-11,2025-07-24,21154,23631,57,50,Completed,Training Deck,21,Tech Advisory,104,2477,0.8771929824561403,No,Overrun
+PJT-1293,"Vaughn, Murphy and Huang",Ops Beta,2025-04-15,2025-07-24,12920,10016,70,95,Completed,Process Map,45,Strategy,100,-2904,1.3571428571428572,No,On Budget
+PJT-1116,Hill Group,Ops Gamma,2025-04-15,2025-07-24,15306,13180,156,166,Completed,Process Map,14,Audit,100,-2126,1.064102564102564,No,On Budget
+PJT-1743,Michael LLC,Ops Beta,2025-04-15,2025-07-10,14429,16745,105,93,Completed,Process Map,45,Operations Design,86,2316,0.8857142857142856,No,Overrun
+PJT-1611,Martinez LLC,Ops Beta,2025-04-15,2025-07-24,9089,8711,115,145,Completed,Report,14,Tech Advisory,100,-378,1.2608695652173914,No,On Budget
+PJT-1011,"Bryant, Kelley and Blackburn",Ops Beta,2025-04-16,2025-07-24,21269,19589,157,192,Completed,Process Map,45,Operations Design,99,-1680,1.2229299363057324,No,On Budget
+PJT-1686,Thompson Group,Ops Beta,2025-04-17,2025-07-24,7232,9130,133,154,Completed,Training Deck,14,Strategy,98,1898,1.1578947368421053,No,Overrun
+PJT-1299,Thomas Group,Ops Delta,2025-04-18,2025-07-24,16773,15263,81,61,Completed,Training Deck,60,Strategy,97,-1510,0.7530864197530864,No,On Budget
+PJT-1790,Sanders Inc,Ops Gamma,2025-04-18,2025-11-10,5554,7851,51,59,In Progress,Process Map,60,Tech Advisory,206,2297,1.156862745098039,No,Overrun
+PJT-1536,"Smith, Peters and Stein",Ops Alpha,2025-04-19,2025-07-24,14128,13307,121,160,Completed,Dashboard,14,Audit,96,-821,1.322314049586777,No,On Budget
+PJT-1596,"Gentry, Garner and Zimmerman",Ops Beta,2025-04-20,2026-05-14,12246,11885,156,139,Delayed,Training Deck,30,Audit,389,-361,0.891025641025641,No,On Budget
+PJT-1966,"Bentley, Johnson and Mason",Ops Beta,2025-04-20,2025-07-24,24832,23426,70,79,Completed,Dashboard,14,Audit,95,-1406,1.1285714285714286,No,On Budget
+PJT-1484,Mooney and Sons,Ops Gamma,2025-04-21,2025-04-03,10676,14965,129,153,Cancelled,Report,45,Tech Advisory,-18,4289,1.1860465116279073,Yes,Overrun
+PJT-1114,"West, Dickerson and Hernandez",Ops Beta,2025-04-21,2025-05-25,9669,13168,46,61,Completed,Training Deck,14,Strategy,34,3499,1.326086956521739,No,Overrun
+PJT-1659,"Hoover, Macdonald and Marshall",Ops Gamma,2025-04-22,2025-07-18,22062,19444,155,187,Completed,Dashboard,21,Tech Advisory,87,-2618,1.206451612903226,No,On Budget
+PJT-1657,Collins-Campos,Ops Beta,2025-04-23,2026-02-27,23726,24366,140,169,In Progress,Training Deck,60,Strategy,310,640,1.2071428571428573,No,Overrun
+PJT-1718,Williams Ltd,Ops Beta,2025-04-25,2025-07-03,18623,22095,120,131,Completed,Report,30,Operations Design,69,3472,1.0916666666666666,No,Overrun
+PJT-1386,Jones-Brown,Ops Alpha,2025-04-25,2026-02-26,20211,25222,123,126,In Progress,Dashboard,60,Operations Design,307,5011,1.024390243902439,No,Overrun
+PJT-1131,Hamilton-Garcia,Ops Alpha,2025-04-26,2025-06-25,19163,23006,77,96,Completed,Report,21,Strategy,60,3843,1.2467532467532467,No,Overrun
+PJT-1508,"Smith, Prince and Hall",Ops Alpha,2025-04-28,2025-12-29,7628,12040,94,84,In Progress,Training Deck,21,Strategy,245,4412,0.8936170212765957,No,Overrun
+PJT-1631,Johnson-Daniels,Ops Alpha,2025-04-28,2025-07-24,21953,26757,139,142,Completed,Process Map,45,Operations Design,87,4804,1.0215827338129495,No,Overrun
+PJT-1322,Williams and Sons,Ops Delta,2025-04-28,2025-06-07,6161,4383,151,133,Completed,Process Map,45,Tech Advisory,40,-1778,0.8807947019867549,Yes,On Budget
+PJT-1653,Richard-Pitts,Ops Delta,2025-04-29,2025-07-24,10646,15137,73,67,Completed,Training Deck,45,Audit,86,4491,0.9178082191780822,No,Overrun
+PJT-1478,Valencia Inc,Ops Alpha,2025-04-29,2025-07-24,6749,12570,67,80,Completed,Process Map,21,Audit,86,5821,1.1940298507462686,No,Overrun
+PJT-1198,Good-Turner,Ops Gamma,2025-04-30,2025-06-04,20936,18915,61,96,Completed,Process Map,60,Tech Advisory,35,-2021,1.5737704918032789,Yes,On Budget
+PJT-1600,"Jones, Rice and Sanchez",Ops Gamma,2025-04-30,2025-06-17,21301,23683,52,67,Completed,Report,30,Operations Design,48,2382,1.2884615384615383,No,Overrun
+PJT-1017,Cline PLC,Ops Gamma,2025-04-30,2025-07-21,11814,14978,49,84,Completed,Training Deck,14,Operations Design,82,3164,1.7142857142857142,No,Overrun
+PJT-1418,Monroe LLC,Ops Gamma,2025-04-30,2026-06-27,5535,4347,102,120,Delayed,Process Map,30,Tech Advisory,423,-1188,1.1764705882352942,No,On Budget
+PJT-1917,Lamb Group,Ops Alpha,2025-05-01,2025-07-24,5637,10980,65,50,Completed,Training Deck,30,Strategy,84,5343,0.7692307692307692,No,Overrun
+PJT-1542,Dennis Ltd,Ops Delta,2025-05-02,2025-07-24,13123,10576,83,114,Completed,Process Map,60,Strategy,83,-2547,1.3734939759036144,No,On Budget
+PJT-1315,"Burton, Lopez and Graham",Ops Alpha,2025-05-03,2025-12-15,6367,3615,46,49,In Progress,Dashboard,21,Tech Advisory,226,-2752,1.065217391304348,No,On Budget
+PJT-1617,"Davis, Miller and Santiago",Ops Delta,2025-05-06,2025-07-24,6913,8580,144,164,Completed,Training Deck,21,Audit,79,1667,1.1388888888888888,No,Overrun
+PJT-1342,Ayers PLC,Ops Gamma,2025-05-06,2025-06-10,10026,12446,150,165,Completed,Training Deck,60,Tech Advisory,35,2420,1.1,Yes,Overrun
+PJT-1288,"Austin, Marks and Brown",Ops Alpha,2025-05-06,2025-07-24,13010,11831,129,112,Completed,Training Deck,60,Strategy,79,-1179,0.8682170542635658,No,On Budget
+PJT-1675,"Phelps, Gonzales and Robinson",Ops Beta,2025-05-06,2025-07-24,17178,15886,122,124,Completed,Report,21,Strategy,79,-1292,1.0163934426229508,No,On Budget
+PJT-1230,Johnson Group,Ops Gamma,2025-05-09,2025-07-24,17029,14629,112,145,Completed,Training Deck,21,Audit,76,-2400,1.2946428571428572,No,On Budget
+PJT-1076,"Kelley, Rodriguez and Hill",Ops Alpha,2025-05-09,2026-11-08,23665,23976,87,83,Delayed,Process Map,21,Tech Advisory,548,311,0.954022988505747,No,Overrun
+PJT-1897,Hayes LLC,Ops Delta,2025-05-10,2025-07-24,8716,7986,59,55,Completed,Dashboard,45,Tech Advisory,75,-730,0.9322033898305084,No,On Budget
+PJT-1944,"Baker, Turner and Moore",Ops Delta,2025-05-10,2025-06-16,18706,21060,95,120,Completed,Training Deck,45,Audit,37,2354,1.263157894736842,Yes,Overrun
+PJT-1265,Morrow-Carroll,Ops Beta,2025-05-11,2025-06-09,22415,27841,112,109,Cancelled,Dashboard,60,Tech Advisory,29,5426,0.9732142857142856,Yes,Overrun
+PJT-1393,Harris Inc,Ops Alpha,2025-05-11,2026-05-09,12624,14846,77,105,In Progress,Dashboard,45,Operations Design,363,2222,1.3636363636363635,No,Overrun
+PJT-1354,Brown Ltd,Ops Alpha,2025-05-12,2026-03-23,16523,15121,59,71,In Progress,Process Map,30,Tech Advisory,315,-1402,1.2033898305084745,No,On Budget
+PJT-1450,Bradley Group,Ops Alpha,2025-05-12,2025-07-16,13249,11418,82,104,Completed,Dashboard,60,Tech Advisory,65,-1831,1.2682926829268293,No,On Budget
+PJT-1628,"Spears, Dean and Bernard",Ops Alpha,2025-05-12,2025-12-24,24338,26553,151,150,In Progress,Process Map,14,Strategy,226,2215,0.9933774834437084,No,Overrun
+PJT-1102,Hill-Mendoza,Ops Beta,2025-05-13,2025-12-05,12698,18521,98,117,In Progress,Report,45,Operations Design,206,5823,1.1938775510204085,No,Overrun
+PJT-1742,Monroe-Hopkins,Ops Beta,2025-05-13,2025-07-24,16238,19400,152,156,Completed,Report,45,Tech Advisory,72,3162,1.0263157894736843,No,Overrun
+PJT-1503,"Lewis, Martinez and King",Ops Delta,2025-05-13,2025-07-24,21125,21602,149,189,Completed,Dashboard,60,Strategy,72,477,1.2684563758389262,No,Overrun
+PJT-1785,"Jenkins, Mayer and Lewis",Ops Alpha,2025-05-14,2025-07-24,11912,15596,101,136,Completed,Dashboard,45,Strategy,71,3684,1.3465346534653466,No,Overrun
+PJT-1633,Lambert-Myers,Ops Gamma,2025-05-15,2026-06-04,16808,17205,86,71,In Progress,Process Map,45,Operations Design,385,397,0.8255813953488372,No,Overrun
+PJT-1993,Murray Inc,Ops Gamma,2025-05-15,2025-07-24,7006,5276,84,93,Completed,Process Map,21,Strategy,70,-1730,1.1071428571428572,No,On Budget
+PJT-1074,Roberson-Brown,Ops Delta,2025-05-16,2025-07-24,7463,7868,122,112,Completed,Process Map,21,Strategy,69,405,0.918032786885246,No,Overrun
+PJT-1328,Moore-Foster,Ops Delta,2025-05-16,2026-05-15,16891,18504,121,107,In Progress,Dashboard,60,Strategy,364,1613,0.884297520661157,No,Overrun
+PJT-1351,Turner PLC,Ops Beta,2025-05-16,2025-07-24,14833,16462,136,124,Completed,Report,30,Tech Advisory,69,1629,0.9117647058823528,No,Overrun
+PJT-1063,Tran-Hall,Ops Alpha,2025-05-17,2025-07-24,20497,17783,79,64,Completed,Report,21,Tech Advisory,68,-2714,0.810126582278481,No,On Budget
+PJT-1762,"Hayes, Mendez and Mayo",Ops Alpha,2025-05-17,2025-07-03,11329,10733,84,122,Completed,Training Deck,30,Audit,47,-596,1.4523809523809523,No,On Budget
+PJT-1075,"Floyd, King and Ford",Ops Delta,2025-05-19,2025-07-24,22949,23101,94,82,Completed,Dashboard,45,Operations Design,66,152,0.8723404255319149,No,Overrun
+PJT-1183,Ramos and Sons,Ops Beta,2025-05-19,2025-07-24,5934,3270,121,142,Completed,Training Deck,30,Audit,66,-2664,1.1735537190082646,No,On Budget
+PJT-1184,Johns and Sons,Ops Delta,2025-05-20,2025-06-20,18618,17697,44,37,Completed,Training Deck,21,Operations Design,31,-921,0.8409090909090909,No,On Budget
+PJT-1226,"Woods, Myers and Melton",Ops Gamma,2025-05-21,2025-07-24,12152,13687,156,162,Completed,Dashboard,14,Strategy,64,1535,1.0384615384615383,No,Overrun
+PJT-1649,Olson LLC,Ops Gamma,2025-05-21,2025-07-22,8283,13648,131,121,Completed,Report,30,Operations Design,62,5365,0.9236641221374045,No,Overrun
+PJT-1329,Manning-Torres,Ops Alpha,2025-05-22,2025-07-24,21675,22692,134,137,Completed,Process Map,30,Operations Design,63,1017,1.0223880597014925,No,Overrun
+PJT-1974,"Garza, Peterson and Hill",Ops Gamma,2025-05-24,2026-01-10,19567,20388,64,101,In Progress,Report,30,Audit,231,821,1.578125,No,Overrun
+PJT-1489,"Rodriguez, Clayton and Bowen",Ops Gamma,2025-05-24,2026-08-06,22139,20965,86,76,Delayed,Dashboard,30,Operations Design,439,-1174,0.8837209302325582,No,On Budget
+PJT-1256,"White, Murphy and Owens",Ops Gamma,2025-05-24,2025-04-29,15676,16023,147,142,Cancelled,Report,60,Audit,-25,347,0.965986394557823,Yes,Overrun
+PJT-1095,Roberts-Green,Ops Delta,2025-05-25,2025-07-24,7050,5065,44,53,Completed,Report,45,Operations Design,60,-1985,1.2045454545454546,No,On Budget
+PJT-1224,Alvarado Inc,Ops Beta,2025-05-26,2026-01-12,10314,8255,77,83,In Progress,Training Deck,45,Strategy,231,-2059,1.077922077922078,No,On Budget
+PJT-1212,Holt-Martinez,Ops Alpha,2025-05-27,2025-07-24,7947,9160,158,145,Completed,Dashboard,45,Audit,58,1213,0.9177215189873416,No,Overrun
+PJT-1292,"Bright, Wilson and Harvey",Ops Gamma,2025-05-27,2025-07-24,16378,20122,61,63,Completed,Training Deck,14,Strategy,58,3744,1.0327868852459017,No,Overrun
+PJT-1895,Robertson LLC,Ops Beta,2025-05-28,2025-07-24,24089,28629,118,130,Completed,Report,21,Strategy,57,4540,1.1016949152542372,No,Overrun
+PJT-1602,Hudson and Sons,Ops Alpha,2025-05-28,2025-07-24,14313,18771,98,85,Completed,Training Deck,21,Tech Advisory,57,4458,0.8673469387755101,No,Overrun
+PJT-1268,"Mendez, Jones and Nelson",Ops Beta,2025-05-28,2026-05-11,13736,12365,61,43,Delayed,Report,30,Operations Design,348,-1371,0.7049180327868853,No,On Budget
+PJT-1684,Mcdonald and Sons,Ops Beta,2025-05-28,2025-07-24,14708,12066,124,104,Completed,Training Deck,45,Strategy,57,-2642,0.8387096774193548,No,On Budget
+PJT-1810,James and Sons,Ops Beta,2025-05-28,2025-07-24,21913,27279,150,170,Completed,Report,21,Strategy,57,5366,1.1333333333333333,No,Overrun
+PJT-1441,"Fleming, Lindsey and Gomez",Ops Beta,2025-05-28,2025-07-24,18539,16633,127,111,Completed,Dashboard,30,Tech Advisory,57,-1906,0.874015748031496,No,On Budget
+PJT-1760,Patton-Hughes,Ops Beta,2025-05-30,2026-04-15,13486,15272,139,119,In Progress,Dashboard,45,Tech Advisory,320,1786,0.856115107913669,No,Overrun
+PJT-1339,"Reilly, Cruz and Riley",Ops Alpha,2025-05-30,2025-07-24,21199,24745,82,111,Completed,Process Map,60,Audit,55,3546,1.353658536585366,Yes,Overrun
+PJT-1532,Welch Ltd,Ops Gamma,2025-05-31,2026-07-20,9956,9827,105,100,Delayed,Dashboard,30,Tech Advisory,415,-129,0.9523809523809524,No,On Budget
+PJT-1424,Deleon LLC,Ops Beta,2025-05-31,2026-04-22,13218,15990,98,114,In Progress,Process Map,21,Strategy,326,2772,1.1632653061224487,No,Overrun
+PJT-1190,Orozco-Stewart,Ops Alpha,2025-06-02,2025-07-24,20003,19852,125,145,Completed,Dashboard,14,Audit,52,-151,1.16,No,On Budget
+PJT-1594,Arnold-Kemp,Ops Alpha,2025-06-03,2025-07-24,7637,9404,116,126,Completed,Dashboard,45,Strategy,51,1767,1.0862068965517242,No,Overrun
+PJT-1277,Chavez-Diaz,Ops Delta,2025-06-04,2025-07-24,12093,15731,87,89,Completed,Dashboard,21,Operations Design,50,3638,1.0229885057471264,No,Overrun
+PJT-1607,"Wong, Riley and Stevens",Ops Beta,2025-06-04,2025-07-24,8985,10366,53,46,Completed,Training Deck,21,Tech Advisory,50,1381,0.8679245283018868,No,Overrun
+PJT-1625,"Ryan, Wagner and Moore",Ops Alpha,2025-06-06,2026-03-10,16402,16196,132,129,In Progress,Training Deck,60,Tech Advisory,277,-206,0.9772727272727272,No,On Budget
+PJT-1540,"Byrd, Clark and Powell",Ops Gamma,2025-06-07,2025-07-24,8833,7335,98,113,Completed,Process Map,21,Tech Advisory,47,-1498,1.153061224489796,No,On Budget
+PJT-1204,Vargas-Mendoza,Ops Delta,2025-06-07,2025-07-24,6886,10365,79,97,Completed,Dashboard,21,Operations Design,47,3479,1.2278481012658229,No,Overrun
+PJT-1001,"Chambers, Delacruz and Davenport",Ops Alpha,2025-06-07,2025-07-24,12886,11372,93,77,Completed,Report,45,Audit,47,-1514,0.8279569892473118,No,On Budget
+PJT-1577,"Chang, Russell and Ramos",Ops Delta,2025-06-11,2025-07-24,8509,7866,133,159,Completed,Report,14,Strategy,43,-643,1.1954887218045114,No,On Budget
+PJT-1606,Richardson and Sons,Ops Gamma,2025-06-11,2025-07-24,21881,25692,128,108,Completed,Dashboard,60,Audit,43,3811,0.84375,Yes,Overrun
+PJT-1818,Jones-Alvarado,Ops Gamma,2025-06-12,2025-07-24,13960,13007,135,163,Completed,Training Deck,21,Strategy,42,-953,1.2074074074074077,No,On Budget
+PJT-1526,Diaz LLC,Ops Gamma,2025-06-13,2025-07-24,7364,12104,79,110,Completed,Dashboard,21,Strategy,41,4740,1.3924050632911391,No,Overrun
+PJT-1164,Shelton-Dixon,Ops Beta,2025-06-14,2025-07-23,10947,9982,149,143,Completed,Training Deck,60,Operations Design,39,-965,0.959731543624161,Yes,On Budget
+PJT-1013,Reynolds-George,Ops Beta,2025-06-14,2025-07-24,12645,9842,59,53,Completed,Dashboard,21,Operations Design,40,-2803,0.8983050847457626,No,On Budget
+PJT-1244,Smith-Campbell,Ops Delta,2025-06-15,2025-07-24,19417,18447,159,148,Completed,Training Deck,60,Tech Advisory,39,-970,0.9308176100628932,Yes,On Budget
+PJT-1745,Morales and Sons,Ops Gamma,2025-06-15,2026-01-07,12000,15996,87,123,In Progress,Process Map,45,Tech Advisory,206,3996,1.4137931034482758,No,Overrun
+PJT-1876,Peterson LLC,Ops Delta,2025-06-16,2025-07-24,14107,13565,60,48,Completed,Dashboard,21,Strategy,38,-542,0.8,No,On Budget
+PJT-1088,Vazquez PLC,Ops Delta,2025-06-16,2025-05-29,14664,13449,137,173,Cancelled,Process Map,30,Strategy,-18,-1215,1.2627737226277371,Yes,On Budget
+PJT-1208,Knox-Snyder,Ops Alpha,2025-06-18,2026-05-12,17178,21770,150,136,In Progress,Dashboard,30,Operations Design,328,4592,0.9066666666666666,No,Overrun
+PJT-1879,Madden-Carson,Ops Alpha,2025-06-18,2025-07-15,18797,24474,159,176,Cancelled,Training Deck,21,Tech Advisory,27,5677,1.106918238993711,No,Overrun
+PJT-1196,Adams-Haynes,Ops Beta,2025-06-18,2026-04-07,16988,16360,158,141,In Progress,Report,21,Operations Design,293,-628,0.8924050632911392,No,On Budget
+PJT-1662,Henry and Sons,Ops Beta,2025-06-19,2025-07-01,7863,8220,78,116,Cancelled,Process Map,30,Operations Design,12,357,1.4871794871794872,Yes,Overrun
+PJT-1150,"Hayes, Reyes and Espinoza",Ops Alpha,2025-06-21,2026-06-07,22625,23173,130,113,In Progress,Report,45,Operations Design,351,548,0.8692307692307693,No,Overrun
+PJT-1123,Riley Inc,Ops Beta,2025-06-23,2025-07-24,21760,20070,139,165,Completed,Process Map,30,Strategy,31,-1690,1.1870503597122302,No,On Budget
+PJT-1436,Odom-Moore,Ops Alpha,2025-06-25,2026-02-02,17961,23633,86,111,In Progress,Report,45,Operations Design,222,5672,1.2906976744186047,No,Overrun
+PJT-1447,"Patterson, Lawrence and Miller",Ops Delta,2025-06-25,2025-07-24,16144,18567,120,159,Completed,Dashboard,30,Strategy,29,2423,1.325,Yes,Overrun
+PJT-1733,Green-Ross,Ops Gamma,2025-06-27,2025-11-16,17864,17244,80,105,In Progress,Process Map,21,Operations Design,142,-620,1.3125,No,On Budget
+PJT-1754,Palmer and Sons,Ops Beta,2025-06-27,2026-05-01,19853,22547,60,92,In Progress,Dashboard,21,Tech Advisory,308,2694,1.5333333333333334,No,Overrun
+PJT-1651,Moore LLC,Ops Alpha,2025-06-27,2025-07-24,16994,22710,147,134,Completed,Dashboard,30,Operations Design,27,5716,0.91156462585034,Yes,Overrun
+PJT-1502,"Wilson, Williams and Page",Ops Alpha,2025-06-29,2026-06-30,5413,8309,126,116,Delayed,Dashboard,14,Audit,366,2896,0.9206349206349204,No,Overrun
+PJT-1405,"Parker, Woods and Lynch",Ops Beta,2025-06-29,2026-12-21,13396,16407,45,57,Delayed,Training Deck,60,Tech Advisory,540,3011,1.2666666666666666,No,Overrun
+PJT-1052,Chapman Inc,Ops Gamma,2025-06-30,2025-07-24,15143,15712,71,53,Completed,Report,30,Operations Design,24,569,0.7464788732394366,Yes,Overrun
+PJT-1282,"Tucker, Ruiz and Hernandez",Ops Beta,2025-06-30,2026-05-07,14455,13521,51,45,In Progress,Process Map,30,Operations Design,311,-934,0.8823529411764705,No,On Budget
+PJT-1280,"Bryan, Estrada and Dixon",Ops Gamma,2025-07-02,2025-07-24,23601,22977,124,149,Completed,Process Map,14,Audit,22,-624,1.2016129032258065,No,On Budget
+PJT-1144,Frank LLC,Ops Beta,2025-07-02,2025-07-24,8495,8146,43,30,Completed,Dashboard,14,Audit,22,-349,0.6976744186046511,No,On Budget
+PJT-1222,Noble-Thomas,Ops Delta,2025-07-06,2025-07-24,20808,19678,98,135,Completed,Report,30,Strategy,18,-1130,1.3775510204081634,Yes,On Budget
+PJT-1163,"Hernandez, Swanson and Davis",Ops Alpha,2025-07-07,2026-05-02,18261,15351,117,144,In Progress,Process Map,30,Tech Advisory,299,-2910,1.2307692307692308,No,On Budget
+PJT-1820,"Velasquez, Moss and Jenkins",Ops Gamma,2025-07-07,2025-07-24,16668,19607,127,162,Completed,Dashboard,45,Audit,17,2939,1.2755905511811023,Yes,Overrun
+PJT-1482,Carter Inc,Ops Gamma,2025-07-10,2025-07-24,22553,19791,133,117,Completed,Report,14,Strategy,14,-2762,0.8796992481203006,Yes,On Budget
+PJT-1568,"Davis, Figueroa and Griffin",Ops Beta,2025-07-10,2025-07-24,17564,15704,85,109,Completed,Training Deck,14,Tech Advisory,14,-1860,1.2823529411764707,Yes,On Budget
+PJT-1452,"Mcdaniel, Gordon and Moore",Ops Alpha,2025-07-13,2026-06-04,11478,11701,96,125,In Progress,Dashboard,14,Operations Design,326,223,1.3020833333333333,No,Overrun
+PJT-1622,Simmons-Perez,Ops Beta,2025-07-13,2025-07-24,21005,22150,88,100,Completed,Process Map,14,Tech Advisory,11,1145,1.1363636363636365,Yes,Overrun
+PJT-1922,Smith LLC,Ops Gamma,2025-07-14,2026-07-03,12080,11413,130,112,In Progress,Report,45,Tech Advisory,354,-667,0.8615384615384615,No,On Budget
+PJT-1312,Short Ltd,Ops Beta,2025-07-15,2025-07-24,13242,18258,64,77,Completed,Process Map,14,Strategy,9,5016,1.203125,Yes,Overrun
+PJT-1514,"Warner, Greene and Horne",Ops Delta,2025-07-15,2025-07-24,12631,16686,99,99,Completed,Dashboard,21,Tech Advisory,9,4055,1.0,Yes,Overrun
+PJT-1883,Ferrell-Jackson,Ops Delta,2025-07-15,2026-07-02,21400,18824,103,105,In Progress,Dashboard,45,Operations Design,352,-2576,1.019417475728155,No,On Budget
+PJT-1028,Hull and Sons,Ops Beta,2025-07-15,2026-05-24,8367,13994,142,168,In Progress,Dashboard,14,Tech Advisory,313,5627,1.1830985915492958,No,Overrun
+PJT-1162,Griffith Ltd,Ops Alpha,2025-07-17,2025-07-24,19304,19948,149,179,Completed,Training Deck,45,Tech Advisory,7,644,1.2013422818791946,Yes,Overrun
+PJT-1703,Andrews Ltd,Ops Delta,2025-07-17,2025-07-24,23407,25089,87,109,Completed,Process Map,21,Tech Advisory,7,1682,1.2528735632183907,Yes,Overrun
+PJT-1055,"Wagner, Brown and Hurst",Ops Alpha,2025-07-18,2026-02-20,10087,13468,149,177,In Progress,Process Map,60,Strategy,217,3381,1.1879194630872485,No,Overrun
+PJT-1023,Madden and Sons,Ops Gamma,2025-07-19,2025-07-24,16453,19427,84,92,Completed,Report,60,Strategy,5,2974,1.0952380952380951,Yes,Overrun
+PJT-1975,"Atkins, Cox and Brown",Ops Alpha,2025-07-19,2025-07-24,22974,27270,51,82,Completed,Dashboard,60,Strategy,5,4296,1.607843137254902,Yes,Overrun
+PJT-1104,Hall-Cox,Ops Beta,2025-07-20,2025-07-24,23949,24033,76,112,Completed,Process Map,21,Operations Design,4,84,1.4736842105263157,Yes,Overrun
+PJT-1362,"Burgess, Walker and Ramirez",Ops Delta,2025-07-21,2025-07-24,17549,17026,109,115,Completed,Process Map,30,Tech Advisory,3,-523,1.0550458715596327,Yes,On Budget
+PJT-1841,Perry-Taylor,Ops Gamma,2025-07-22,2025-07-24,23314,23576,92,111,Completed,Report,30,Audit,2,262,1.2065217391304348,Yes,Overrun
+PJT-1856,Lee Group,Ops Delta,2025-07-22,2026-02-10,16673,13944,135,143,Delayed,Process Map,45,Strategy,203,-2729,1.0592592592592591,No,On Budget
+PJT-1238,Fry and Sons,Ops Alpha,2025-07-22,2026-06-17,15979,20115,91,86,In Progress,Training Deck,30,Tech Advisory,330,4136,0.945054945054945,No,Overrun
+PJT-1678,Byrd Ltd,Ops Gamma,2025-07-23,2026-04-19,18551,17420,87,82,In Progress,Report,21,Audit,270,-1131,0.9425287356321838,No,On Budget
+PJT-1467,Coffey Group,Ops Delta,2025-07-26,2025-07-27,23215,21617,148,129,Completed,Report,14,Audit,1,-1598,0.8716216216216216,Yes,On Budget
+PJT-1451,Taylor-Stephenson,Ops Delta,2025-07-27,2025-07-28,11223,10056,64,65,Completed,Training Deck,45,Strategy,1,-1167,1.015625,Yes,On Budget
+PJT-1621,"Hernandez, Dunn and Sanchez",Ops Alpha,2025-07-27,2025-07-28,19113,17245,128,162,Completed,Report,45,Audit,1,-1868,1.265625,Yes,On Budget
+PJT-1217,"Benson, Ortiz and Barnes",Ops Delta,2025-07-29,2026-07-11,5413,10079,157,180,In Progress,Dashboard,21,Audit,347,4666,1.1464968152866242,No,Overrun
+PJT-1786,"Zimmerman, Gilmore and Carter",Ops Delta,2025-07-29,2026-02-04,23205,23628,45,47,In Progress,Report,21,Strategy,190,423,1.0444444444444445,No,Overrun
+PJT-1627,Villanueva and Sons,Ops Beta,2025-07-30,2026-06-15,17471,15977,54,85,In Progress,Report,14,Strategy,320,-1494,1.5740740740740742,No,On Budget
+PJT-1030,Morris and Sons,Ops Delta,2025-07-30,2026-07-14,16592,21098,156,183,In Progress,Process Map,14,Strategy,349,4506,1.1730769230769231,No,Overrun
+PJT-1999,"Reynolds, Smith and Fox",Ops Delta,2025-07-31,2026-01-22,9218,11850,153,180,In Progress,Training Deck,30,Audit,175,2632,1.1764705882352942,No,Overrun
+PJT-1831,Burton-Berg,Ops Alpha,2025-08-01,2025-08-02,23384,26767,93,92,Completed,Training Deck,60,Strategy,1,3383,0.989247311827957,Yes,Overrun
+PJT-1870,"Chung, Walker and Hendrix",Ops Alpha,2025-08-03,2025-08-04,9418,13209,149,149,Completed,Training Deck,21,Operations Design,1,3791,1.0,Yes,Overrun
+PJT-1524,Parker and Sons,Ops Beta,2025-08-03,2025-08-04,6714,8022,48,67,Completed,Training Deck,14,Operations Design,1,1308,1.3958333333333333,Yes,Overrun
+PJT-1069,Smith-Blackburn,Ops Alpha,2025-08-04,2025-08-05,6581,8178,136,133,Completed,Training Deck,45,Strategy,1,1597,0.9779411764705882,Yes,Overrun
+PJT-1563,"Hunter, Mason and Davis",Ops Delta,2025-08-04,2026-06-24,5056,9307,102,142,Delayed,Report,14,Tech Advisory,324,4251,1.392156862745098,No,Overrun
+PJT-1291,"Parrish, Edwards and Wise",Ops Beta,2025-08-04,2025-08-05,23321,24600,45,85,Completed,Dashboard,21,Strategy,1,1279,1.8888888888888888,Yes,Overrun
+PJT-1341,Johnson Inc,Ops Alpha,2025-08-05,2025-08-06,22350,20822,66,55,Completed,Training Deck,21,Tech Advisory,1,-1528,0.8333333333333333,Yes,On Budget
+PJT-1632,"Smith, Ramos and Mccall",Ops Gamma,2025-08-05,2026-07-02,20813,23066,144,140,In Progress,Dashboard,14,Tech Advisory,331,2253,0.9722222222222222,No,Overrun
+PJT-1888,Harvey-Brown,Ops Beta,2025-08-07,2026-09-02,22509,20600,132,121,Delayed,Training Deck,14,Operations Design,391,-1909,0.9166666666666666,No,On Budget
+PJT-1321,Taylor and Sons,Ops Beta,2025-08-07,2025-08-08,13805,18080,108,132,Completed,Training Deck,30,Strategy,1,4275,1.2222222222222223,Yes,Overrun
+PJT-1521,"Maxwell, Collier and Coleman",Ops Alpha,2025-08-09,2026-10-18,10719,12062,62,56,Delayed,Dashboard,14,Audit,435,1343,0.9032258064516128,No,Overrun
+PJT-1636,Goodwin LLC,Ops Delta,2025-08-11,2025-08-12,18766,22962,154,155,Completed,Dashboard,21,Operations Design,1,4196,1.0064935064935066,Yes,Overrun
+PJT-1331,"Murphy, Oneal and Hernandez",Ops Gamma,2025-08-12,2025-08-13,19848,23483,66,46,Completed,Training Deck,21,Strategy,1,3635,0.696969696969697,Yes,Overrun
+PJT-1906,"Reeves, Dudley and Martin",Ops Alpha,2025-08-13,2025-08-14,18806,24113,65,84,Completed,Report,60,Audit,1,5307,1.2923076923076924,Yes,Overrun
+PJT-1398,Garcia PLC,Ops Alpha,2025-08-15,2025-08-16,12444,14356,100,97,Completed,Report,21,Audit,1,1912,0.97,Yes,Overrun
+PJT-1334,Collins-Lopez,Ops Gamma,2025-08-15,2025-12-25,22907,20285,154,150,In Progress,Training Deck,30,Strategy,132,-2622,0.974025974025974,No,On Budget
+PJT-1655,Harper LLC,Ops Beta,2025-08-17,2025-08-18,13477,18697,128,119,Completed,Dashboard,21,Operations Design,1,5220,0.9296875,Yes,Overrun
+PJT-1463,"West, Young and Crane",Ops Delta,2025-08-18,2025-08-19,12494,9574,142,178,Completed,Dashboard,21,Audit,1,-2920,1.2535211267605637,Yes,On Budget
+PJT-1753,"Curtis, Bernard and Hernandez",Ops Alpha,2025-08-18,2025-08-19,18206,19780,81,63,Completed,Dashboard,45,Operations Design,1,1574,0.7777777777777777,Yes,Overrun
+PJT-1401,"Solomon, Garcia and Stanton",Ops Alpha,2025-08-18,2025-08-19,6176,3728,90,99,Completed,Report,60,Tech Advisory,1,-2448,1.1,Yes,On Budget
+PJT-1995,"Jones, Padilla and Wright",Ops Delta,2025-08-19,2025-08-20,8617,7049,127,107,Completed,Training Deck,30,Tech Advisory,1,-1568,0.84251968503937,Yes,On Budget
+PJT-1410,Gonzalez-Davis,Ops Alpha,2025-08-19,2025-08-20,10724,12698,119,148,Completed,Process Map,21,Strategy,1,1974,1.2436974789915969,Yes,Overrun
+PJT-1458,"Berry, Thompson and Walter",Ops Beta,2025-08-20,2026-06-02,8641,9147,57,37,In Progress,Process Map,21,Audit,286,506,0.6491228070175438,No,Overrun
+PJT-1644,Singh and Sons,Ops Gamma,2025-08-20,2025-08-21,18840,19830,123,157,Completed,Dashboard,21,Tech Advisory,1,990,1.2764227642276422,Yes,Overrun
+PJT-1170,Roman PLC,Ops Delta,2025-08-21,2025-08-22,18716,22606,41,25,Completed,Training Deck,14,Operations Design,1,3890,0.6097560975609756,Yes,Overrun
+PJT-1782,Mcdonald Inc,Ops Delta,2025-08-21,2025-08-22,18237,17390,139,151,Completed,Process Map,21,Operations Design,1,-847,1.0863309352517985,Yes,On Budget
+PJT-1159,Jones PLC,Ops Beta,2025-08-22,2025-08-23,10273,11143,106,108,Completed,Dashboard,60,Operations Design,1,870,1.018867924528302,Yes,Overrun
+PJT-1987,Johnson and Sons,Ops Beta,2025-08-23,2026-07-01,16913,13973,99,136,In Progress,Training Deck,21,Operations Design,312,-2940,1.3737373737373737,No,On Budget
+PJT-1495,Stewart Ltd,Ops Beta,2025-08-23,2025-08-24,17327,16130,151,190,Completed,Process Map,60,Audit,1,-1197,1.2582781456953642,Yes,On Budget
+PJT-1705,"Robinson, Shepard and Carr",Ops Alpha,2025-08-24,2025-08-25,13770,18293,146,149,Completed,Training Deck,21,Operations Design,1,4523,1.0205479452054795,Yes,Overrun
+PJT-1671,"Daniel, Foley and Norris",Ops Alpha,2025-08-26,2026-07-02,19312,19410,95,128,In Progress,Dashboard,45,Tech Advisory,310,98,1.3473684210526315,No,Overrun
+PJT-1373,Ortiz Group,Ops Alpha,2025-08-26,2025-08-27,13508,11453,40,56,Completed,Training Deck,21,Operations Design,1,-2055,1.4,Yes,On Budget
+PJT-1297,Davis-Smith,Ops Alpha,2025-08-27,2025-08-28,23651,26597,96,105,Completed,Report,30,Audit,1,2946,1.09375,Yes,Overrun
+PJT-1109,Hughes-Clark,Ops Beta,2025-08-27,2025-08-28,17183,17216,92,115,Completed,Report,30,Strategy,1,33,1.25,Yes,Overrun
+PJT-1289,"Middleton, Huff and Thompson",Ops Gamma,2025-08-27,2025-08-28,17898,18515,128,155,Completed,Report,45,Operations Design,1,617,1.2109375,Yes,Overrun
+PJT-1990,Williams-Simon,Ops Alpha,2025-08-29,2025-08-30,22694,22888,44,75,Completed,Training Deck,21,Strategy,1,194,1.7045454545454546,Yes,Overrun
+PJT-1969,Dougherty and Sons,Ops Alpha,2025-08-29,2025-08-30,8199,6711,85,88,Completed,Dashboard,45,Operations Design,1,-1488,1.0352941176470587,Yes,On Budget
+PJT-1156,"Russell, Phelps and Willis",Ops Beta,2025-08-29,2025-08-30,24836,22391,136,160,Completed,Training Deck,60,Strategy,1,-2445,1.1764705882352942,Yes,On Budget
+PJT-1186,Holland-Glenn,Ops Alpha,2025-08-29,2025-08-30,21178,24792,85,117,Completed,Training Deck,30,Operations Design,1,3614,1.376470588235294,Yes,Overrun
+PJT-1092,Miller-Chan,Ops Gamma,2025-08-31,2025-09-01,7563,9147,53,33,Completed,Process Map,21,Audit,1,1584,0.6226415094339622,Yes,Overrun
+PJT-1915,Golden Group,Ops Alpha,2025-08-31,2025-09-01,6030,7987,72,106,Completed,Process Map,60,Tech Advisory,1,1957,1.4722222222222223,Yes,Overrun
+PJT-1316,Hendricks-Martinez,Ops Gamma,2025-08-31,2025-09-01,7873,8176,94,132,Completed,Training Deck,21,Strategy,1,303,1.4042553191489362,Yes,Overrun
+PJT-1971,Vega-Meyer,Ops Delta,2025-09-01,2025-09-02,18750,22290,90,70,Completed,Process Map,45,Tech Advisory,1,3540,0.7777777777777777,Yes,Overrun
+PJT-1200,Griffin-Ruiz,Ops Gamma,2025-09-02,2026-08-15,24657,27097,47,66,Delayed,Report,30,Strategy,347,2440,1.4042553191489362,No,Overrun
+PJT-1468,Garcia-Mendoza,Ops Gamma,2025-09-02,2025-09-03,23346,23762,125,105,Completed,Process Map,45,Strategy,1,416,0.84,Yes,Overrun
+PJT-1004,"Scott, Mcmillan and White",Ops Beta,2025-09-03,2025-09-04,7057,5033,110,135,Completed,Process Map,14,Tech Advisory,1,-2024,1.2272727272727273,Yes,On Budget
+PJT-1697,"Castro, Stephenson and Salazar",Ops Delta,2025-09-04,2025-09-05,15660,17560,98,115,Completed,Report,30,Audit,1,1900,1.173469387755102,Yes,Overrun
+PJT-1801,Whitaker-Roberts,Ops Delta,2025-09-04,2026-04-30,6586,10557,139,142,In Progress,Training Deck,21,Strategy,238,3971,1.0215827338129495,No,Overrun
+PJT-1002,Fisher PLC,Ops Beta,2025-09-05,2025-09-06,24187,27686,47,63,Completed,Dashboard,60,Audit,1,3499,1.3404255319148937,Yes,Overrun
+PJT-1711,Martinez LLC,Ops Delta,2025-09-05,2025-09-06,10058,15901,144,149,Completed,Training Deck,21,Tech Advisory,1,5843,1.0347222222222223,Yes,Overrun
+PJT-1145,Foster Group,Ops Alpha,2025-09-05,2026-05-29,6397,4508,128,149,In Progress,Report,21,Operations Design,266,-1889,1.1640625,No,On Budget
+PJT-1702,Russell-Smith,Ops Alpha,2025-09-07,2025-09-08,22323,26197,122,143,Completed,Dashboard,45,Tech Advisory,1,3874,1.1721311475409837,Yes,Overrun
+PJT-1165,Smith PLC,Ops Alpha,2025-09-09,2026-06-21,10126,11222,140,145,In Progress,Process Map,21,Tech Advisory,285,1096,1.0357142857142858,No,Overrun
+PJT-1730,Brown and Sons,Ops Delta,2025-09-09,2025-09-10,7330,6882,81,82,Completed,Training Deck,14,Audit,1,-448,1.0123456790123455,Yes,On Budget
+PJT-1972,Sellers-Mcdonald,Ops Delta,2025-09-10,2025-09-11,12009,14718,138,118,Completed,Training Deck,45,Strategy,1,2709,0.855072463768116,Yes,Overrun
+PJT-1584,Jones PLC,Ops Beta,2025-09-11,2025-09-12,10132,7207,128,132,Completed,Report,21,Operations Design,1,-2925,1.03125,Yes,On Budget
+PJT-1793,"Clark, Hamilton and Gibson",Ops Delta,2025-09-12,2025-09-13,16974,15847,63,94,Completed,Process Map,21,Strategy,1,-1127,1.492063492063492,Yes,On Budget
+PJT-1693,Kirby and Sons,Ops Gamma,2025-09-13,2025-09-14,5887,5362,51,32,Completed,Report,45,Audit,1,-525,0.6274509803921569,Yes,On Budget
+PJT-1213,Cox and Sons,Ops Delta,2025-09-13,2025-08-15,17154,18006,148,138,Cancelled,Dashboard,45,Strategy,-29,852,0.9324324324324323,Yes,Overrun
+PJT-1612,Acevedo PLC,Ops Delta,2025-09-14,2025-09-15,6903,7772,136,116,Completed,Dashboard,60,Audit,1,869,0.8529411764705882,Yes,Overrun
+PJT-1713,King PLC,Ops Alpha,2025-09-14,2025-09-15,6249,8709,104,90,Completed,Training Deck,30,Operations Design,1,2460,0.8653846153846154,Yes,Overrun
+PJT-1769,Nichols PLC,Ops Beta,2025-09-15,2025-09-16,22152,23054,65,89,Completed,Process Map,14,Operations Design,1,902,1.3692307692307693,Yes,Overrun
+PJT-1795,Lopez-Kennedy,Ops Alpha,2025-09-15,2025-09-16,8989,9739,71,83,Completed,Dashboard,45,Operations Design,1,750,1.1690140845070425,Yes,Overrun
+PJT-1446,"Rios, Reynolds and Watson",Ops Gamma,2025-09-16,2025-09-17,23183,20711,97,114,Completed,Process Map,14,Audit,1,-2472,1.1752577319587627,Yes,On Budget
+PJT-1941,Lee-Mcbride,Ops Beta,2025-09-18,2025-09-19,7266,12997,86,120,Completed,Process Map,45,Tech Advisory,1,5731,1.3953488372093024,Yes,Overrun
+PJT-1493,"Morales, Blevins and Wood",Ops Delta,2025-09-18,2025-09-19,6989,5927,94,102,Completed,Training Deck,21,Operations Design,1,-1062,1.0851063829787233,Yes,On Budget
+PJT-1176,"Hill, Rodriguez and Pratt",Ops Beta,2025-09-18,2026-02-06,23500,25819,47,32,In Progress,Dashboard,45,Operations Design,141,2319,0.6808510638297872,No,Overrun
+PJT-1585,"Thompson, Harmon and Mcdonald",Ops Delta,2025-09-18,2025-10-01,18395,20863,88,114,Cancelled,Dashboard,60,Operations Design,13,2468,1.2954545454545454,Yes,Overrun
+PJT-1515,Browning and Sons,Ops Delta,2025-09-19,2026-08-19,16785,20012,87,114,In Progress,Training Deck,21,Strategy,334,3227,1.3103448275862069,No,Overrun
+PJT-1152,Ferguson-Cox,Ops Delta,2025-09-19,2025-09-20,21880,23149,115,117,Completed,Dashboard,45,Operations Design,1,1269,1.017391304347826,Yes,Overrun
+PJT-1394,Hanson-Daniel,Ops Gamma,2025-09-19,2025-09-20,9977,10758,147,140,Completed,Report,60,Operations Design,1,781,0.9523809523809524,Yes,Overrun
+PJT-1964,Castillo PLC,Ops Gamma,2025-09-21,2025-09-22,24660,25564,137,152,Completed,Report,60,Audit,1,904,1.1094890510948905,Yes,Overrun
+PJT-1869,Chapman Group,Ops Alpha,2025-09-22,2025-09-23,22766,24008,60,40,Completed,Dashboard,45,Tech Advisory,1,1242,0.6666666666666666,Yes,Overrun
+PJT-1663,Sutton-White,Ops Alpha,2025-09-23,2025-09-24,7997,12927,69,68,Completed,Dashboard,30,Tech Advisory,1,4930,0.9855072463768116,Yes,Overrun
+PJT-1309,White Ltd,Ops Gamma,2025-09-24,2026-11-21,16252,21942,78,113,Delayed,Report,21,Strategy,423,5690,1.448717948717949,No,Overrun
+PJT-1205,"Arnold, Grant and Ellis",Ops Alpha,2025-09-24,2026-09-10,22568,25386,109,94,In Progress,Dashboard,45,Tech Advisory,351,2818,0.8623853211009174,No,Overrun
+PJT-1475,Martin-Williams,Ops Delta,2025-09-24,2026-07-06,15681,17173,137,156,In Progress,Report,45,Tech Advisory,285,1492,1.1386861313868613,No,Overrun
+PJT-1068,"Stewart, Thomas and Kennedy",Ops Alpha,2025-09-26,2025-09-27,14497,15645,155,182,Completed,Process Map,14,Tech Advisory,1,1148,1.1741935483870969,Yes,Overrun
+PJT-1819,Stanton-Herrera,Ops Delta,2025-09-26,2025-09-27,15524,20933,83,82,Completed,Training Deck,14,Audit,1,5409,0.9879518072289156,Yes,Overrun
+PJT-1823,White-Zimmerman,Ops Beta,2025-09-27,2025-09-28,12762,12263,41,67,Completed,Dashboard,21,Strategy,1,-499,1.6341463414634143,Yes,On Budget
+PJT-1603,Rivera-Garcia,Ops Beta,2025-09-28,2025-09-29,24818,24937,86,78,Completed,Dashboard,21,Audit,1,119,0.9069767441860463,Yes,Overrun
+PJT-1729,Rivera Group,Ops Gamma,2025-09-30,2026-12-12,21156,19014,74,104,Delayed,Dashboard,60,Audit,438,-2142,1.4054054054054057,No,On Budget
+PJT-1122,"Jones, Butler and Gomez",Ops Alpha,2025-09-30,2025-10-01,8005,12246,95,98,Completed,Report,30,Audit,1,4241,1.0315789473684212,Yes,Overrun
+PJT-1285,Marshall Ltd,Ops Gamma,2025-09-30,2025-10-01,12182,9844,156,174,Completed,Dashboard,30,Tech Advisory,1,-2338,1.1153846153846154,Yes,On Budget
+PJT-1520,Mccullough LLC,Ops Alpha,2025-10-01,2025-10-02,18508,19971,116,130,Completed,Report,14,Strategy,1,1463,1.1206896551724137,Yes,Overrun
+PJT-1670,"Smith, Gutierrez and Rowland",Ops Gamma,2025-10-01,2026-07-19,23458,22513,110,128,In Progress,Dashboard,60,Operations Design,291,-945,1.1636363636363636,No,On Budget
+PJT-1396,Sims Inc,Ops Delta,2025-10-02,2026-06-07,16528,15528,54,36,In Progress,Dashboard,45,Audit,248,-1000,0.6666666666666666,No,On Budget
+PJT-1830,Clark Group,Ops Delta,2025-10-05,2025-10-06,12268,14859,68,63,Completed,Training Deck,21,Operations Design,1,2591,0.926470588235294,Yes,Overrun
+PJT-1989,Russo PLC,Ops Alpha,2025-10-06,2026-05-22,14973,16299,153,141,In Progress,Process Map,45,Audit,228,1326,0.9215686274509804,No,Overrun
+PJT-1459,Martinez-Harmon,Ops Alpha,2025-10-06,2026-07-26,11683,17435,139,121,Delayed,Training Deck,45,Operations Design,293,5752,0.8705035971223021,No,Overrun
+PJT-1827,Curry Inc,Ops Alpha,2025-10-06,2025-10-07,9035,13719,45,83,Completed,Process Map,45,Operations Design,1,4684,1.8444444444444448,Yes,Overrun
+PJT-1924,"Marshall, Cole and Pham",Ops Gamma,2025-10-07,2027-01-14,20076,21590,130,124,Delayed,Training Deck,30,Strategy,464,1514,0.953846153846154,No,Overrun
+PJT-1761,Hall Group,Ops Beta,2025-10-07,2025-09-21,11023,11262,102,120,Cancelled,Process Map,60,Operations Design,-16,239,1.1764705882352942,Yes,Overrun
+PJT-1874,Wiggins PLC,Ops Gamma,2025-10-07,2025-10-08,16346,15247,61,69,Completed,Process Map,14,Operations Design,1,-1099,1.1311475409836065,Yes,On Budget
+PJT-1821,Moore-Simmons,Ops Gamma,2025-10-07,2025-10-08,19109,16751,128,120,Completed,Training Deck,14,Strategy,1,-2358,0.9375,Yes,On Budget
+PJT-1033,Williams Ltd,Ops Alpha,2025-10-07,2025-10-08,8202,13520,75,57,Completed,Report,21,Audit,1,5318,0.76,Yes,Overrun
+PJT-1036,Alvarado PLC,Ops Delta,2025-10-08,2025-10-09,19035,17233,125,120,Completed,Training Deck,14,Audit,1,-1802,0.96,Yes,On Budget
+PJT-1020,Hall-Guerrero,Ops Beta,2025-10-09,2026-05-19,14767,13258,137,150,In Progress,Training Deck,14,Operations Design,222,-1509,1.094890510948905,No,On Budget
+PJT-1880,Good LLC,Ops Delta,2025-10-10,2026-12-30,10316,16141,147,171,Delayed,Report,60,Operations Design,446,5825,1.1632653061224487,No,Overrun
+PJT-1911,Wood-Sandoval,Ops Alpha,2025-10-10,2025-10-11,21713,19189,72,60,Completed,Dashboard,14,Tech Advisory,1,-2524,0.8333333333333333,Yes,On Budget
+PJT-1160,Bauer LLC,Ops Alpha,2025-10-10,2026-08-26,9946,9376,65,69,In Progress,Training Deck,14,Tech Advisory,320,-570,1.0615384615384615,No,On Budget
+PJT-1324,Duffy and Sons,Ops Beta,2025-10-11,2026-03-13,10561,13475,45,38,In Progress,Training Deck,60,Tech Advisory,153,2914,0.8444444444444444,No,Overrun
+PJT-1890,Andrade-Marks,Ops Delta,2025-10-12,2026-09-21,22944,21837,102,129,Delayed,Process Map,21,Audit,344,-1107,1.2647058823529411,No,On Budget
+PJT-1660,White-Novak,Ops Alpha,2025-10-12,2025-10-13,10979,11305,70,105,Completed,Training Deck,60,Audit,1,326,1.5,Yes,Overrun
+PJT-1119,"Moore, Perry and Johnson",Ops Alpha,2025-10-12,2025-10-13,19933,21950,89,107,Completed,Training Deck,14,Strategy,1,2017,1.202247191011236,Yes,Overrun
+PJT-1891,Little Ltd,Ops Delta,2025-10-14,2025-10-15,8842,7488,141,125,Completed,Dashboard,30,Tech Advisory,1,-1354,0.8865248226950354,Yes,On Budget
+PJT-1708,Conley Inc,Ops Delta,2025-10-14,2025-10-15,20281,17488,68,72,Completed,Process Map,45,Audit,1,-2793,1.0588235294117647,Yes,On Budget
+PJT-1926,Berg-Marshall,Ops Gamma,2025-10-15,2025-10-16,8111,13077,53,38,Completed,Training Deck,30,Audit,1,4966,0.7169811320754716,Yes,Overrun
+PJT-1777,Olson Group,Ops Beta,2025-10-16,2025-10-17,7081,5431,94,86,Completed,Report,60,Strategy,1,-1650,0.9148936170212764,Yes,On Budget
+PJT-1689,"Moore, Oliver and Jones",Ops Delta,2025-10-16,2025-10-17,14135,12929,136,151,Completed,Process Map,60,Operations Design,1,-1206,1.1102941176470589,Yes,On Budget
+PJT-1437,Mccormick-Huffman,Ops Delta,2025-10-17,2025-10-18,23562,25568,108,140,Completed,Training Deck,14,Operations Design,1,2006,1.2962962962962965,Yes,Overrun
+PJT-1262,Hamilton Inc,Ops Delta,2025-10-18,2025-10-19,21764,22168,107,105,Completed,Dashboard,21,Tech Advisory,1,404,0.9813084112149532,Yes,Overrun
+PJT-1893,"Stephens, Morgan and Rodriguez",Ops Delta,2025-10-18,2025-10-19,13721,18398,68,78,Completed,Process Map,21,Operations Design,1,4677,1.1470588235294117,Yes,Overrun
+PJT-1829,Thomas-Smith,Ops Gamma,2025-10-19,2025-10-20,7466,11238,145,152,Completed,Training Deck,21,Strategy,1,3772,1.0482758620689656,Yes,Overrun
+PJT-1925,Snyder Ltd,Ops Beta,2025-10-21,2026-06-21,17416,15508,101,104,In Progress,Process Map,30,Audit,243,-1908,1.0297029702970295,No,On Budget
+PJT-1840,Johnson-Lucero,Ops Alpha,2025-10-22,2026-08-22,20034,24396,134,164,In Progress,Dashboard,14,Operations Design,304,4362,1.2238805970149254,No,Overrun
+PJT-1062,Hickman LLC,Ops Gamma,2025-10-23,2025-10-24,14530,19992,126,137,Completed,Process Map,21,Tech Advisory,1,5462,1.0873015873015872,Yes,Overrun
+PJT-1873,Vazquez Ltd,Ops Alpha,2025-10-24,2025-10-25,11217,14409,119,133,Completed,Report,21,Strategy,1,3192,1.1176470588235294,Yes,Overrun
+PJT-1154,Williams-Edwards,Ops Gamma,2025-10-25,2026-12-29,7823,11739,158,163,Delayed,Report,45,Operations Design,430,3916,1.0316455696202531,No,Overrun
+PJT-1554,"Wilson, Kelley and Perez",Ops Alpha,2025-10-26,2025-10-27,5774,4920,112,119,Completed,Report,60,Strategy,1,-854,1.0625,Yes,On Budget
+PJT-1710,Williams-Petersen,Ops Beta,2025-10-27,2026-11-15,17197,14718,67,50,Delayed,Report,30,Audit,384,-2479,0.746268656716418,No,On Budget
+PJT-1492,Robinson-Williams,Ops Delta,2025-10-27,2025-10-28,23196,28259,54,63,Completed,Report,14,Tech Advisory,1,5063,1.1666666666666667,Yes,Overrun
+PJT-1953,"Garcia, Lopez and Robinson",Ops Delta,2025-10-27,2025-10-28,14393,15800,64,67,Completed,Process Map,21,Strategy,1,1407,1.046875,Yes,Overrun
+PJT-1239,Ashley-Bryant,Ops Alpha,2025-10-27,2027-03-26,16580,17664,58,81,Delayed,Report,60,Operations Design,515,1084,1.396551724137931,No,Overrun
+PJT-1439,Mahoney-Smith,Ops Beta,2025-10-29,2025-10-30,8861,12477,132,152,Completed,Training Deck,21,Tech Advisory,1,3616,1.1515151515151516,Yes,Overrun
+PJT-1320,Blair LLC,Ops Alpha,2025-10-29,2025-10-30,13467,13502,49,80,Completed,Training Deck,14,Tech Advisory,1,35,1.6326530612244898,Yes,Overrun
+PJT-1120,"White, Watkins and Burke",Ops Delta,2025-10-30,2025-10-31,19363,19291,97,109,Completed,Process Map,30,Tech Advisory,1,-72,1.1237113402061856,Yes,On Budget
+PJT-1240,Robles-Stewart,Ops Alpha,2025-10-31,2025-11-01,19189,19478,48,48,Completed,Report,21,Strategy,1,289,1.0,Yes,Overrun
+PJT-1516,Rose-Ramirez,Ops Beta,2025-11-01,2025-11-02,8705,6289,152,149,Completed,Process Map,21,Tech Advisory,1,-2416,0.9802631578947368,Yes,On Budget
+PJT-1009,Vincent-Pena,Ops Alpha,2025-11-01,2026-05-27,19602,21264,122,138,In Progress,Training Deck,30,Audit,207,1662,1.1311475409836065,No,Overrun
+PJT-1241,Glenn-Wood,Ops Beta,2025-11-02,2026-05-01,19867,17633,139,178,In Progress,Report,45,Audit,180,-2234,1.2805755395683454,No,On Budget
+PJT-1664,"Wiggins, Rodriguez and Wheeler",Ops Delta,2025-11-03,2025-11-04,12223,13829,146,138,Completed,Dashboard,45,Strategy,1,1606,0.9452054794520548,Yes,Overrun
+PJT-1500,Weber-Campbell,Ops Gamma,2025-11-03,2025-11-04,10954,11671,124,161,Completed,Process Map,30,Audit,1,717,1.2983870967741935,Yes,Overrun
+PJT-1046,"Haas, Perez and Cuevas",Ops Gamma,2025-11-04,2025-11-05,11745,13495,107,135,Completed,Dashboard,30,Operations Design,1,1750,1.2616822429906542,Yes,Overrun
+PJT-1057,Sparks-Shaw,Ops Beta,2025-11-05,2025-11-06,16819,15537,45,33,Completed,Process Map,14,Audit,1,-1282,0.7333333333333332,Yes,On Budget
+PJT-1848,Williams Inc,Ops Alpha,2025-11-06,2025-11-07,7751,11505,149,137,Completed,Process Map,30,Tech Advisory,1,3754,0.919463087248322,Yes,Overrun
+PJT-1158,Randall-Warren,Ops Delta,2025-11-06,2026-08-28,13764,15703,104,96,In Progress,Dashboard,21,Strategy,295,1939,0.9230769230769232,No,Overrun
+PJT-1337,"Reynolds, Hardy and Lane",Ops Alpha,2025-11-07,2026-12-07,5491,7781,108,129,Delayed,Dashboard,30,Operations Design,395,2290,1.1944444444444444,No,Overrun
+PJT-1209,Burch-Bishop,Ops Alpha,2025-11-07,2025-11-08,5674,4215,106,124,Completed,Process Map,30,Strategy,1,-1459,1.1698113207547167,Yes,On Budget
+PJT-1862,Bartlett Group,Ops Delta,2025-11-08,2025-11-09,11527,13508,145,156,Completed,Dashboard,60,Operations Design,1,1981,1.0758620689655172,Yes,Overrun
+PJT-1792,"Moore, Jackson and Smith",Ops Gamma,2025-11-08,2025-11-09,12706,13655,156,139,Completed,Process Map,30,Tech Advisory,1,949,0.891025641025641,Yes,Overrun
+PJT-1166,Leblanc-Johnson,Ops Alpha,2025-11-09,2026-05-27,10998,13372,106,129,In Progress,Process Map,45,Tech Advisory,199,2374,1.2169811320754718,No,Overrun
+PJT-1704,Morris-Clark,Ops Beta,2025-11-10,2025-11-11,16063,20691,105,134,Completed,Report,21,Strategy,1,4628,1.276190476190476,Yes,Overrun
+PJT-1234,"Gregory, Huber and Lambert",Ops Alpha,2025-11-10,2025-11-11,24641,29242,42,75,Completed,Process Map,30,Audit,1,4601,1.7857142857142858,Yes,Overrun
+PJT-1129,Harrington-Munoz,Ops Delta,2025-11-10,2025-11-11,23918,23313,88,91,Completed,Report,30,Tech Advisory,1,-605,1.0340909090909092,Yes,On Budget
+PJT-1313,Martin Ltd,Ops Alpha,2025-11-11,2026-08-24,18370,16573,112,97,In Progress,Dashboard,60,Audit,286,-1797,0.8660714285714286,No,On Budget
+PJT-1273,Martin PLC,Ops Beta,2025-11-12,2025-11-13,5250,7012,88,79,Completed,Training Deck,30,Audit,1,1762,0.8977272727272727,Yes,Overrun
+PJT-1855,"Brown, Johnson and Moon",Ops Beta,2025-11-12,2025-11-13,14799,12024,47,29,Completed,Report,60,Audit,1,-2775,0.6170212765957446,Yes,On Budget
+PJT-1494,"Lee, Guerrero and Tran",Ops Delta,2025-11-12,2025-11-13,23179,21117,159,160,Completed,Dashboard,21,Tech Advisory,1,-2062,1.0062893081761006,Yes,On Budget
+PJT-1247,Smith PLC,Ops Alpha,2025-11-13,2025-11-14,21791,27735,68,60,Completed,Process Map,30,Audit,1,5944,0.8823529411764705,Yes,Overrun
+PJT-1340,Mayer-Frank,Ops Alpha,2025-11-13,2025-11-14,6835,10636,123,123,Completed,Training Deck,60,Strategy,1,3801,1.0,Yes,Overrun
+PJT-1420,Adams and Sons,Ops Delta,2025-11-14,2025-11-15,7882,9322,77,78,Completed,Process Map,14,Tech Advisory,1,1440,1.0129870129870129,Yes,Overrun
+PJT-1254,"Ramirez, Howell and Campbell",Ops Gamma,2025-11-15,2025-11-16,17599,19874,111,129,Completed,Process Map,60,Tech Advisory,1,2275,1.162162162162162,Yes,Overrun
+PJT-1302,White Group,Ops Gamma,2025-11-17,2026-12-23,8513,12119,47,29,Delayed,Dashboard,21,Tech Advisory,401,3606,0.6170212765957446,No,Overrun
+PJT-1365,Shaffer-Sullivan,Ops Gamma,2025-11-18,2025-11-19,20420,25777,40,50,Completed,Process Map,60,Strategy,1,5357,1.25,Yes,Overrun
+PJT-1079,"Strickland, Houston and Riley",Ops Alpha,2025-11-18,2025-11-19,20508,25533,94,119,Completed,Process Map,14,Tech Advisory,1,5025,1.2659574468085106,Yes,Overrun
+PJT-1945,Rivera Inc,Ops Beta,2025-11-18,2025-11-19,11336,14025,158,160,Completed,Training Deck,60,Strategy,1,2689,1.0126582278481011,Yes,Overrun
+PJT-1008,Schultz Inc,Ops Gamma,2025-11-18,2026-07-23,19948,18074,103,120,In Progress,Training Deck,60,Tech Advisory,247,-1874,1.1650485436893203,No,On Budget
+PJT-1986,Austin-Ruiz,Ops Delta,2025-11-19,2025-11-20,7390,12749,111,138,Completed,Training Deck,45,Tech Advisory,1,5359,1.2432432432432432,Yes,Overrun
+PJT-1566,"Bush, Andrews and Wheeler",Ops Alpha,2025-11-19,2025-11-20,9078,14344,115,115,Completed,Process Map,21,Tech Advisory,1,5266,1.0,Yes,Overrun
+PJT-1618,"Compton, Kelly and Cunningham",Ops Alpha,2025-11-20,2026-10-19,10508,11258,105,110,In Progress,Process Map,21,Operations Design,333,750,1.0476190476190477,No,Overrun
+PJT-1712,Carter Inc,Ops Beta,2025-11-20,2027-05-01,16005,20110,130,146,Delayed,Training Deck,14,Operations Design,527,4105,1.1230769230769233,No,Overrun
+PJT-1435,Fleming-Hansen,Ops Delta,2025-11-21,2025-11-22,15313,13033,139,176,Completed,Process Map,21,Tech Advisory,1,-2280,1.266187050359712,Yes,On Budget
+PJT-1345,Austin-Clark,Ops Alpha,2025-11-22,2025-11-23,6971,12871,57,44,Completed,Dashboard,60,Operations Design,1,5900,0.7719298245614034,Yes,Overrun
+PJT-1912,Gonzales Inc,Ops Delta,2025-11-22,2027-02-26,9473,11405,82,78,Delayed,Training Deck,30,Strategy,461,1932,0.951219512195122,No,Overrun
+PJT-1672,Harding-Zavala,Ops Beta,2025-11-23,2025-11-24,19221,22577,80,74,Completed,Report,21,Strategy,1,3356,0.925,Yes,Overrun
+PJT-1867,Jones PLC,Ops Gamma,2025-11-23,2025-11-24,14904,15474,47,81,Completed,Process Map,45,Operations Design,1,570,1.7234042553191489,Yes,Overrun
+PJT-1443,"Wilson, Mitchell and Allen",Ops Gamma,2025-11-24,2025-11-25,9301,12597,152,150,Completed,Training Deck,45,Audit,1,3296,0.986842105263158,Yes,Overrun
+PJT-1389,Ramos and Sons,Ops Delta,2025-11-25,2025-11-26,6891,6842,152,145,Completed,Report,21,Audit,1,-49,0.9539473684210528,Yes,On Budget
+PJT-1237,Davila-Diaz,Ops Delta,2025-11-26,2025-11-27,17738,21627,160,180,Completed,Report,14,Tech Advisory,1,3889,1.125,Yes,Overrun
+PJT-1498,Beltran LLC,Ops Alpha,2025-11-27,2025-11-28,10897,16245,101,97,Completed,Report,45,Tech Advisory,1,5348,0.9603960396039604,Yes,Overrun
+PJT-1565,Austin-Stewart,Ops Beta,2025-11-28,2025-11-29,19286,21253,85,104,Completed,Dashboard,45,Tech Advisory,1,1967,1.223529411764706,Yes,Overrun
+PJT-1576,Smith-Mejia,Ops Alpha,2025-11-29,2025-11-30,9606,9012,66,49,Completed,Dashboard,21,Audit,1,-594,0.7424242424242424,Yes,On Budget
+PJT-1794,Kelley-Figueroa,Ops Alpha,2025-11-30,2026-05-17,19584,24341,48,74,In Progress,Dashboard,21,Audit,168,4757,1.5416666666666667,No,Overrun
+PJT-1590,"Davis, Sawyer and Watson",Ops Delta,2025-11-30,2025-12-01,21182,23085,52,34,Completed,Training Deck,30,Operations Design,1,1903,0.6538461538461539,Yes,Overrun
+PJT-1774,Smith and Sons,Ops Beta,2025-12-01,2026-03-20,8354,8474,83,72,In Progress,Training Deck,14,Operations Design,109,120,0.8674698795180723,No,Overrun
+PJT-1967,"Ramirez, Rodriguez and Carroll",Ops Alpha,2025-12-02,2026-10-14,17257,20980,51,39,In Progress,Report,21,Operations Design,316,3723,0.7647058823529411,No,Overrun
+PJT-1353,"Coffey, Nguyen and Patterson",Ops Gamma,2025-12-03,2026-06-04,9580,11455,63,70,In Progress,Report,45,Strategy,183,1875,1.1111111111111112,No,Overrun
+PJT-1842,"Ramos, Townsend and Johnson",Ops Beta,2025-12-06,2025-12-07,18486,20334,63,69,Completed,Report,30,Audit,1,1848,1.0952380952380951,Yes,Overrun
+PJT-1433,"Bryan, Fuller and Woodward",Ops Gamma,2025-12-07,2025-12-08,20556,20789,79,116,Completed,Process Map,30,Tech Advisory,1,233,1.4683544303797469,Yes,Overrun
+PJT-1096,Shepherd PLC,Ops Gamma,2025-12-07,2027-05-26,13590,15775,118,100,Delayed,Training Deck,30,Audit,535,2185,0.847457627118644,No,Overrun
+PJT-1547,"Thompson, Singleton and Wright",Ops Gamma,2025-12-08,2026-12-06,17473,21632,123,123,In Progress,Dashboard,60,Strategy,363,4159,1.0,No,Overrun
+PJT-1349,Todd-Deleon,Ops Delta,2025-12-08,2026-09-26,5680,6977,43,39,In Progress,Dashboard,21,Strategy,292,1297,0.9069767441860463,No,Overrun
+PJT-1072,Daniels Ltd,Ops Beta,2025-12-09,2025-12-10,23025,22110,102,85,Completed,Process Map,30,Operations Design,1,-915,0.8333333333333333,Yes,On Budget
+PJT-1768,Miller PLC,Ops Delta,2025-12-10,2025-12-11,13003,14230,156,144,Completed,Report,30,Strategy,1,1227,0.9230769230769232,Yes,Overrun
+PJT-1064,Webb-Mcbride,Ops Gamma,2025-12-10,2025-12-11,11904,10126,157,197,Completed,Dashboard,21,Operations Design,1,-1778,1.2547770700636942,Yes,On Budget
+PJT-1445,Mcintosh-Sanders,Ops Alpha,2025-12-11,2025-12-12,15654,16232,55,88,Completed,Dashboard,14,Tech Advisory,1,578,1.6,Yes,Overrun
+PJT-1287,"Lin, Mcbride and Waller",Ops Delta,2025-12-13,2026-06-14,23850,26568,158,165,Delayed,Report,30,Operations Design,183,2718,1.0443037974683544,No,Overrun
+PJT-1026,Martin-Rose,Ops Delta,2025-12-15,2025-12-16,7782,7384,135,175,Completed,Dashboard,45,Audit,1,-398,1.2962962962962965,Yes,On Budget
+PJT-1488,Webster Group,Ops Alpha,2025-12-17,2025-12-18,9262,12084,41,38,Completed,Dashboard,30,Strategy,1,2822,0.926829268292683,Yes,Overrun
+PJT-1943,Gonzales-Williams,Ops Delta,2025-12-18,2025-12-09,9506,7246,92,131,Cancelled,Dashboard,14,Operations Design,-9,-2260,1.423913043478261,Yes,On Budget
+PJT-1430,Frederick-Peters,Ops Delta,2025-12-19,2025-12-18,17467,22544,143,183,Cancelled,Training Deck,14,Operations Design,-1,5077,1.2797202797202798,Yes,Overrun
+PJT-1669,Woods and Sons,Ops Gamma,2025-12-19,2025-12-20,12135,14307,114,147,Completed,Report,60,Operations Design,1,2172,1.2894736842105263,Yes,Overrun
+PJT-1118,Miller PLC,Ops Delta,2025-12-20,2025-12-21,9032,8480,89,91,Completed,Dashboard,21,Audit,1,-552,1.0224719101123596,Yes,On Budget
+PJT-1343,"Jones, Forbes and Lopez",Ops Alpha,2025-12-21,2025-12-22,23005,27429,123,152,Completed,Training Deck,30,Operations Design,1,4424,1.2357723577235773,Yes,Overrun
+PJT-1950,Ross-Tucker,Ops Delta,2025-12-22,2025-12-23,8003,10975,96,123,Completed,Training Deck,60,Audit,1,2972,1.28125,Yes,Overrun
+PJT-1700,"Nelson, Johnson and Stevens",Ops Delta,2025-12-22,2025-12-23,9420,15392,142,135,Completed,Report,60,Audit,1,5972,0.9507042253521126,Yes,Overrun
+PJT-1978,"Robinson, Butler and Espinoza",Ops Delta,2025-12-23,2025-12-24,9976,9734,130,152,Completed,Dashboard,60,Audit,1,-242,1.1692307692307693,Yes,On Budget
+PJT-1887,Fisher-Smith,Ops Beta,2025-12-23,2025-12-24,15840,19153,68,73,Completed,Process Map,30,Audit,1,3313,1.0735294117647058,Yes,Overrun
+PJT-1411,Gomez-Williams,Ops Alpha,2025-12-24,2026-09-19,6056,4498,140,146,In Progress,Dashboard,45,Strategy,269,-1558,1.0428571428571427,No,On Budget
+PJT-1249,Rogers PLC,Ops Alpha,2025-12-24,2025-12-25,24854,27555,110,94,Completed,Report,21,Tech Advisory,1,2701,0.8545454545454545,Yes,Overrun
+PJT-1872,Castro Ltd,Ops Delta,2025-12-25,2025-12-26,20865,20089,146,178,Completed,Process Map,21,Audit,1,-776,1.2191780821917808,Yes,On Budget
+PJT-1035,"Steele, Newman and Li",Ops Beta,2025-12-25,2025-12-26,11638,15970,158,173,Completed,Report,30,Tech Advisory,1,4332,1.0949367088607596,Yes,Overrun
+PJT-1370,Edwards-Lewis,Ops Alpha,2025-12-26,2025-12-27,22124,27665,124,155,Completed,Report,30,Operations Design,1,5541,1.25,Yes,Overrun
+PJT-1252,Burns-Sims,Ops Beta,2025-12-28,2025-12-29,23020,21944,40,46,Completed,Dashboard,14,Tech Advisory,1,-1076,1.15,Yes,On Budget
+PJT-1850,"Russell, Casey and Kane",Ops Gamma,2025-12-29,2025-12-30,12759,13818,120,152,Completed,Process Map,60,Tech Advisory,1,1059,1.2666666666666666,Yes,Overrun
+PJT-1448,"Moore, Contreras and Knight",Ops Beta,2025-12-29,2026-12-08,5999,6652,108,133,In Progress,Report,60,Operations Design,344,653,1.2314814814814814,No,Overrun
+PJT-1896,"Waters, Sullivan and Clark",Ops Beta,2025-12-29,2025-12-31,6689,8889,79,77,Cancelled,Report,30,Strategy,2,2200,0.9746835443037974,Yes,Overrun
+PJT-1541,Brooks-Morgan,Ops Beta,2025-12-31,2026-07-10,20244,23686,143,141,In Progress,Dashboard,60,Strategy,191,3442,0.986013986013986,No,Overrun
